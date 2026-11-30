@@ -310,38 +310,38 @@
   },
   {
    "path": "external/suews_g1/g1_summary.json",
-   "bytes": 3504,
-   "sha256": "87f922e1c7724111159a3402e555e8e424fa6624936eb7c0cf201972e9981236"
+   "bytes": 3394,
+   "sha256": "9ce1851b615eb4e11163dcf8a390a1f7bd318c5a3462e13aed33db93877c1645"
   },
   {
    "path": "external/suews_g1/FR-Capitole/config.json",
-   "bytes": 972,
-   "sha256": "c2ad3eb3a01a3011f3c4de5a3573239ed7a8114dd74bff374d5395b22ce33158"
+   "bytes": 925,
+   "sha256": "8a113511f17005132b0c5ef93620ba92f50caebb54b404c59eb630d6c88070a8"
   },
   {
    "path": "external/suews_g1/KR-Ochang/config.json",
-   "bytes": 1096,
-   "sha256": "a8032a68b3bb1aa2939f8ac3d22c4480ba0de98beaa4d9441f281e7028015f88"
+   "bytes": 1049,
+   "sha256": "1377aea129d065229a7d49b9cb4ed3a797cf2dee242aae09b77448762691d6b2"
   },
   {
    "path": "external/suews_g1/PL-Lipowa/config.json",
-   "bytes": 1002,
-   "sha256": "4433ded0233e7cea7adcb2b8d2ebb7a46d7932696e1a9d1829347a2674616fcb"
+   "bytes": 955,
+   "sha256": "6bb0e4c1c9b44de8b6b422b4fcc2fb168688a21c87ba597378b98c3d01f13c3c"
   },
   {
    "path": "external/suews_g1/US-Minneapolis1/config.json",
-   "bytes": 976,
-   "sha256": "32b4bbea8a55fcb011441022950b069bb7dc41d5aadb69bc23c1e30b7766c7d8"
+   "bytes": 929,
+   "sha256": "c7cd16f0d1cd297bcbfc53b007a9e65eaff8e0411fb8e58745e9cc20942c1422"
   },
   {
    "path": "external/suews_g1/US-Minneapolis2/config.json",
-   "bytes": 974,
-   "sha256": "beffa99ce4192f9d30c990facdcc2b23be5d6fe0a412940a7635de75c10e95c8"
+   "bytes": 927,
+   "sha256": "51872d22439a9d0f3a54053a3fc98211f84a755b2fac7a2f6aa04b90028fdb12"
   },
   {
    "path": "external/suews_g1/US-WestPhoenix/config.json",
-   "bytes": 1002,
-   "sha256": "154073f590410c622b19baa92fa0ab49d24725f6eb6d7ec29e72e312c382ae28"
+   "bytes": 955,
+   "sha256": "196a9a05ff560f071e9be0fa89b0fc64e0dbfea3966b44cea28ef2f635273498"
   },
   {
    "path": "results/kg1_radiometric_rerun_2026-11-30.txt",
