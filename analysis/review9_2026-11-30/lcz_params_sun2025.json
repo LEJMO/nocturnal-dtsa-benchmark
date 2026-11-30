@@ -1,0 +1,516 @@
+{
+ "_source": {
+  "notebook": "literature\\sun2025_lcz\\CESM_LCZ.ipynb",
+  "sha256": "2713583209bb6e32a1e9b95eb270683ff3fb454dc8466b6b261ffdb0c61352ee",
+  "repository": "https://github.com/envdes/code_CESM_LCZ (Sun and Zheng, 2025)",
+  "paper": "Sun et al. (2025), JAMES 17, e2025MS004934, Tables A1 and A3",
+  "index": "list position k = LCZ k+1 (LCZ 1-10)"
+ },
+ "table": {
+  "EM_ROOF": [
+   0.91,
+   0.91,
+   0.91,
+   0.91,
+   0.91,
+   0.91,
+   0.88,
+   0.91,
+   0.91,
+   0.91
+  ],
+  "EM_WALL": [
+   0.9,
+   0.9,
+   0.9,
+   0.9,
+   0.9,
+   0.9,
+   0.9,
+   0.9,
+   0.9,
+   0.9
+  ],
+  "EM_IMPROAD": [
+   0.91,
+   0.91,
+   0.91,
+   0.91,
+   0.91,
+   0.91,
+   0.88,
+   0.91,
+   0.91,
+   0.91
+  ],
+  "EM_PERROAD": [
+   0.95,
+   0.95,
+   0.95,
+   0.95,
+   0.95,
+   0.95,
+   0.95,
+   0.95,
+   0.95,
+   0.95
+  ],
+  "TK_IMPROAD": [
+   0.8,
+   0.8,
+   0.8,
+   0.8,
+   0.8,
+   0.8,
+   0.8,
+   0.8,
+   0.8,
+   0.8
+  ],
+  "TK_ROOF": [
+   1.7,
+   1.7,
+   1.09,
+   1.25,
+   1.7,
+   1.09,
+   1.09,
+   1.07,
+   1.09,
+   2.0
+  ],
+  "TK_WALL": [
+   1.27,
+   2.6,
+   1.66,
+   1.45,
+   1.88,
+   1.66,
+   1.0,
+   1.07,
+   1.66,
+   1.42
+  ],
+  "CV_ROOF_MJ": [
+   1.32,
+   1.32,
+   1.32,
+   1.8,
+   1.32,
+   1.32,
+   2.0,
+   2.11,
+   1.32,
+   2.0
+  ],
+  "CV_WALL_MJ": [
+   1.54,
+   1.54,
+   1.54,
+   2.0,
+   1.54,
+   1.54,
+   2.0,
+   2.11,
+   1.54,
+   1.59
+  ],
+  "CV_IMPROAD_MJ": [
+   1.8,
+   1.8,
+   1.8,
+   1.8,
+   1.8,
+   1.8,
+   1.8,
+   1.8,
+   1.8,
+   1.8
+  ],
+  "THICK_ROOF": [
+   0.3,
+   0.3,
+   0.2,
+   0.3,
+   0.25,
+   0.15,
+   0.1,
+   0.12,
+   0.15,
+   0.1
+  ],
+  "THICK_WALL": [
+   0.3,
+   0.25,
+   0.25,
+   0.2,
+   0.2,
+   0.2,
+   0.1,
+   0.2,
+   0.2,
+   0.1
+  ],
+  "T_BUILDING_MIN": [
+   291,
+   287,
+   287,
+   291,
+   287,
+   287,
+   287,
+   287,
+   287,
+   287
+  ],
+  "NLEV_IMPROAD_notebook": [
+   3,
+   2,
+   2,
+   2,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "NLEV_IMPROAD_tableA3": [
+   3,
+   2,
+   2,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ "sites": {
+  "AU-Preston": {
+   "lcz_fractions_pct": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    100,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dominant_lcz": 6,
+   "dominant_pct": 100,
+   "second_pct": 0
+  },
+  "CA-Sunset": {
+   "lcz_fractions_pct": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    100,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dominant_lcz": 6,
+   "dominant_pct": 100,
+   "second_pct": 0
+  },
+  "FI-Kumpula": {
+   "lcz_fractions_pct": [
+    0,
+    0,
+    0,
+    7.2,
+    57.4,
+    5.6,
+    0,
+    29.8,
+    0,
+    0
+   ],
+   "dominant_lcz": 5,
+   "dominant_pct": 57.4,
+   "second_pct": 29.8
+  },
+  "FI-Torni": {
+   "lcz_fractions_pct": [
+    68.7,
+    28.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3.3
+   ],
+   "dominant_lcz": 1,
+   "dominant_pct": 68.7,
+   "second_pct": 28.0
+  },
+  "FR-Capitole": {
+   "lcz_fractions_pct": [
+    0,
+    100,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dominant_lcz": 2,
+   "dominant_pct": 100,
+   "second_pct": 0
+  },
+  "GR-HECKOR": {
+   "lcz_fractions_pct": [
+    0,
+    0,
+    48.2,
+    0,
+    0,
+    3.0,
+    0,
+    48.8,
+    0,
+    0
+   ],
+   "dominant_lcz": 8,
+   "dominant_pct": 48.8,
+   "second_pct": 48.2
+  },
+  "JP-Yoyogi": {
+   "lcz_fractions_pct": [
+    0,
+    81.1,
+    0,
+    0,
+    18.9,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dominant_lcz": 2,
+   "dominant_pct": 81.1,
+   "second_pct": 18.9
+  },
+  "KR-Jungnang": {
+   "lcz_fractions_pct": [
+    0,
+    100,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dominant_lcz": 2,
+   "dominant_pct": 100,
+   "second_pct": 0
+  },
+  "KR-Ochang": {
+   "lcz_fractions_pct": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    99.4,
+    0,
+    0.6
+   ],
+   "dominant_lcz": 8,
+   "dominant_pct": 99.4,
+   "second_pct": 0.6
+  },
+  "NL-Amsterdam": {
+   "lcz_fractions_pct": [
+    0,
+    86.7,
+    0,
+    11.0,
+    2.3,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dominant_lcz": 2,
+   "dominant_pct": 86.7,
+   "second_pct": 11.0
+  },
+  "PL-Lipowa": {
+   "lcz_fractions_pct": [
+    0,
+    0.5,
+    0,
+    9.5,
+    90.0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dominant_lcz": 5,
+   "dominant_pct": 90.0,
+   "second_pct": 9.5
+  },
+  "PL-Narutowicza": {
+   "lcz_fractions_pct": [
+    0,
+    0,
+    0,
+    0,
+    97.2,
+    0,
+    0,
+    2.8,
+    0,
+    0
+   ],
+   "dominant_lcz": 5,
+   "dominant_pct": 97.2,
+   "second_pct": 2.8
+  },
+  "SG-TelokKurau06": {
+   "lcz_fractions_pct": [
+    0,
+    2.8,
+    97.2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dominant_lcz": 3,
+   "dominant_pct": 97.2,
+   "second_pct": 2.8
+  },
+  "UK-KingsCollege": {
+   "lcz_fractions_pct": [
+    6.3,
+    77,
+    0,
+    16.1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.6
+   ],
+   "dominant_lcz": 2,
+   "dominant_pct": 77,
+   "second_pct": 16.1
+  },
+  "UK-Swindon": {
+   "lcz_fractions_pct": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    100,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dominant_lcz": 6,
+   "dominant_pct": 100,
+   "second_pct": 0
+  },
+  "US-Baltimore": {
+   "lcz_fractions_pct": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    100,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dominant_lcz": 6,
+   "dominant_pct": 100,
+   "second_pct": 0
+  },
+  "US-Minneapolis1": {
+   "lcz_fractions_pct": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    100,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dominant_lcz": 6,
+   "dominant_pct": 100,
+   "second_pct": 0
+  },
+  "US-Minneapolis2": {
+   "lcz_fractions_pct": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    100,
+    0,
+    0,
+    0,
+    0
+   ],
+   "dominant_lcz": 6,
+   "dominant_pct": 100,
+   "second_pct": 0
+  },
+  "US-WestPhoenix": {
+   "lcz_fractions_pct": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    99.9,
+    0,
+    0.1,
+    0,
+    0
+   ],
+   "dominant_lcz": 6,
+   "dominant_pct": 99.9,
+   "second_pct": 0.1
+  }
+ }
+}

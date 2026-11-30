@@ -1,0 +1,620 @@
+2026-11-30T15:56:39 START pid=90744 queued=95 campaigns=['r9precip', 'r9lcz', 'r9lczalb', 'r9cols', 'r9best']
+2026-11-30T15:56:45 cpu=42% running=0 paused=0 queued=95
+2026-11-30T15:56:47 started r9precip CA-Sunset (GRID, precip)
+2026-11-30T15:57:18 cpu=76% running=1 paused=0 queued=94
+2026-11-30T15:57:49 cpu=41% running=1 paused=0 queued=94
+2026-11-30T15:57:51 started r9precip PL-Narutowicza (GRID, precip)
+2026-11-30T15:58:21 cpu=39% running=2 paused=0 queued=93
+2026-11-30T15:58:23 started r9precip PL-Lipowa (GRID, precip)
+2026-11-30T15:58:54 cpu=43% running=3 paused=0 queued=92
+2026-11-30T15:58:56 started r9precip US-Baltimore (GRID, precip)
+2026-11-30T15:59:26 cpu=47% running=4 paused=0 queued=91
+2026-11-30T15:59:28 started r9precip JP-Yoyogi (GRID, precip)
+2026-11-30T15:59:59 cpu=40% running=5 paused=0 queued=90
+2026-11-30T16:00:01 started r9precip FI-Kumpula (GRID, precip)
+2026-11-30T16:00:32 cpu=41% running=6 paused=0 queued=89
+2026-11-30T16:00:34 started r9precip FI-Torni (GRID, precip)
+2026-11-30T16:01:05 cpu=36% running=7 paused=0 queued=88
+2026-11-30T16:01:07 started r9precip US-Minneapolis1 (GRID, precip)
+2026-11-30T16:01:37 cpu=38% running=8 paused=0 queued=87
+2026-11-30T16:01:39 started r9precip US-Minneapolis2 (GRID, precip)
+2026-11-30T16:02:10 cpu=38% running=9 paused=0 queued=86
+2026-11-30T16:02:12 started r9precip KR-Jungnang (GRID, precip)
+2026-11-30T16:02:42 cpu=39% running=10 paused=0 queued=85
+2026-11-30T16:02:45 started r9precip KR-Ochang (GRID, precip)
+2026-11-30T16:03:15 cpu=35% running=11 paused=0 queued=84
+2026-11-30T16:03:17 started r9precip UK-Swindon (GRID, precip)
+2026-11-30T16:03:48 cpu=35% running=12 paused=0 queued=83
+2026-11-30T16:03:50 started r9precip NL-Amsterdam (GRID, precip)
+2026-11-30T16:04:20 cpu=32% running=13 paused=0 queued=82
+2026-11-30T16:04:22 started r9precip UK-KingsCollege (GRID, precip)
+2026-11-30T16:04:53 cpu=32% running=14 paused=0 queued=81
+2026-11-30T16:04:55 started r9precip AU-Preston (GRID, precip)
+2026-11-30T16:05:26 cpu=34% running=15 paused=0 queued=80
+2026-11-30T16:05:28 started r9precip US-WestPhoenix (GRID, precip)
+2026-11-30T16:05:58 cpu=34% running=16 paused=0 queued=79
+2026-11-30T16:06:00 started r9precip FR-Capitole (GRID, precip)
+2026-11-30T16:06:31 cpu=27% running=17 paused=0 queued=78
+2026-11-30T16:06:33 started r9precip GR-HECKOR (GRID, precip)
+2026-11-30T16:07:03 cpu=28% running=18 paused=0 queued=77
+2026-11-30T16:07:05 started r9precip SG-TelokKurau06 (GRID, precip)
+2026-11-30T16:07:36 cpu=25% running=19 paused=0 queued=76
+2026-11-30T16:08:07 cpu=18% running=19 paused=0 queued=76
+2026-11-30T16:08:37 cpu=12% running=19 paused=0 queued=76
+2026-11-30T16:09:08 cpu=34% running=19 paused=0 queued=76
+2026-11-30T16:09:39 cpu=85% running=19 paused=0 queued=76
+2026-11-30T16:09:40 paused 2 (cpu 85%)
+2026-11-30T16:10:11 cpu=85% running=17 paused=2 queued=76
+2026-11-30T16:10:13 paused 2 (cpu 85%)
+2026-11-30T16:10:44 cpu=85% running=15 paused=4 queued=76
+2026-11-30T16:10:46 paused 2 (cpu 85%)
+2026-11-30T16:11:17 cpu=87% running=13 paused=6 queued=76
+2026-11-30T16:11:18 paused 3 (cpu 87%)
+2026-11-30T16:11:49 cpu=86% running=10 paused=9 queued=76
+2026-11-30T16:11:51 paused 3 (cpu 86%)
+2026-11-30T16:12:22 cpu=84% running=7 paused=12 queued=76
+2026-11-30T16:12:23 paused 2 (cpu 84%)
+2026-11-30T16:12:54 cpu=35% running=5 paused=14 queued=76
+2026-11-30T16:12:54 unpaused 1 (cpu 35%)
+2026-11-30T16:13:25 cpu=23% running=6 paused=13 queued=76
+2026-11-30T16:13:26 unpaused 1 (cpu 23%)
+2026-11-30T16:13:56 cpu=15% running=7 paused=12 queued=76
+2026-11-30T16:13:57 unpaused 1 (cpu 15%)
+2026-11-30T16:14:27 cpu=14% running=8 paused=11 queued=76
+2026-11-30T16:14:28 unpaused 1 (cpu 14%)
+2026-11-30T16:14:59 cpu=11% running=9 paused=10 queued=76
+2026-11-30T16:14:59 unpaused 1 (cpu 11%)
+2026-11-30T16:15:30 cpu=13% running=19 paused=0 queued=76
+2026-11-30T16:16:00 cpu=11% running=19 paused=0 queued=76
+2026-11-30T16:16:31 cpu=12% running=19 paused=0 queued=76
+2026-11-30T16:17:01 cpu=9% running=19 paused=0 queued=76
+2026-11-30T16:17:32 cpu=8% running=19 paused=0 queued=76
+2026-11-30T16:18:33 cpu=9% running=19 paused=0 queued=76
+2026-11-30T16:19:04 cpu=46% running=19 paused=0 queued=76
+2026-11-30T16:19:29 finished r9precip SG-TelokKurau06 rc=0 outputs=ok
+2026-11-30T16:19:34 cpu=44% running=18 paused=0 queued=76
+2026-11-30T16:19:37 started r9lcz CA-Sunset (GRID, lcz)
+2026-11-30T16:20:02 finished r9precip CA-Sunset rc=0 outputs=ok
+2026-11-30T16:20:02 finished r9precip AU-Preston rc=0 outputs=ok
+2026-11-30T16:20:02 finished r9precip US-WestPhoenix rc=0 outputs=ok
+2026-11-30T16:20:02 finished r9precip FR-Capitole rc=0 outputs=ok
+2026-11-30T16:20:02 finished r9precip GR-HECKOR rc=0 outputs=ok
+2026-11-30T16:20:07 cpu=40% running=14 paused=0 queued=75
+2026-11-30T16:20:09 started r9lcz PL-Narutowicza (GRID, lcz)
+2026-11-30T16:20:34 finished r9precip JP-Yoyogi rc=0 outputs=ok
+2026-11-30T16:20:34 finished r9precip FI-Kumpula rc=0 outputs=ok
+2026-11-30T16:20:34 finished r9precip FI-Torni rc=0 outputs=ok
+2026-11-30T16:20:34 finished r9precip KR-Jungnang rc=0 outputs=ok
+2026-11-30T16:20:35 finished r9precip KR-Ochang rc=0 outputs=ok
+2026-11-30T16:20:35 finished r9precip UK-Swindon rc=0 outputs=ok
+2026-11-30T16:20:35 finished r9precip NL-Amsterdam rc=0 outputs=ok
+2026-11-30T16:20:35 finished r9precip UK-KingsCollege rc=0 outputs=ok
+2026-11-30T16:20:40 cpu=22% running=7 paused=0 queued=74
+2026-11-30T16:20:42 started r9lcz PL-Lipowa (GRID, lcz)
+2026-11-30T16:21:07 finished r9precip PL-Narutowicza rc=0 outputs=ok
+2026-11-30T16:21:07 finished r9precip PL-Lipowa rc=0 outputs=ok
+2026-11-30T16:21:07 finished r9precip US-Baltimore rc=0 outputs=ok
+2026-11-30T16:21:07 finished r9precip US-Minneapolis1 rc=0 outputs=ok
+2026-11-30T16:21:07 finished r9precip US-Minneapolis2 rc=0 outputs=ok
+2026-11-30T16:21:13 cpu=20% running=3 paused=0 queued=73
+2026-11-30T16:21:14 started r9lcz US-Baltimore (GRID, lcz)
+2026-11-30T16:21:45 cpu=25% running=4 paused=0 queued=72
+2026-11-30T16:21:47 started r9lcz JP-Yoyogi (GRID, lcz)
+2026-11-30T16:22:17 cpu=26% running=5 paused=0 queued=71
+2026-11-30T16:22:19 started r9lcz FI-Kumpula (GRID, lcz)
+2026-11-30T16:22:50 cpu=28% running=6 paused=0 queued=70
+2026-11-30T16:22:52 started r9lcz FI-Torni (GRID, lcz)
+2026-11-30T16:23:22 cpu=31% running=7 paused=0 queued=69
+2026-11-30T16:23:24 started r9lcz US-Minneapolis1 (GRID, lcz)
+2026-11-30T16:23:55 cpu=33% running=8 paused=0 queued=68
+2026-11-30T16:23:57 started r9lcz US-Minneapolis2 (GRID, lcz)
+2026-11-30T16:24:27 cpu=33% running=9 paused=0 queued=67
+2026-11-30T16:24:29 started r9lcz KR-Jungnang (GRID, lcz)
+2026-11-30T16:24:54 finished r9lcz CA-Sunset rc=0 outputs=ok
+2026-11-30T16:25:00 cpu=32% running=9 paused=0 queued=66
+2026-11-30T16:25:02 started r9lcz KR-Ochang (GRID, lcz)
+2026-11-30T16:25:27 finished r9lcz PL-Narutowicza rc=0 outputs=ok
+2026-11-30T16:25:32 cpu=33% running=9 paused=0 queued=65
+2026-11-30T16:25:34 started r9lcz UK-Swindon (GRID, lcz)
+2026-11-30T16:25:59 finished r9lcz PL-Lipowa rc=0 outputs=ok
+2026-11-30T16:26:05 cpu=34% running=9 paused=0 queued=64
+2026-11-30T16:26:07 started r9lcz NL-Amsterdam (GRID, lcz)
+2026-11-30T16:26:32 finished r9lcz US-Baltimore rc=0 outputs=ok
+2026-11-30T16:26:32 finished r9lcz JP-Yoyogi rc=0 outputs=ok
+2026-11-30T16:26:32 finished r9lcz FI-Kumpula rc=0 outputs=ok
+2026-11-30T16:26:38 cpu=28% running=7 paused=0 queued=63
+2026-11-30T16:26:40 started r9lcz UK-KingsCollege (GRID, lcz)
+2026-11-30T16:27:05 finished r9lcz FI-Torni rc=0 outputs=ok
+2026-11-30T16:27:05 finished r9lcz US-Minneapolis1 rc=0 outputs=ok
+2026-11-30T16:27:10 cpu=26% running=6 paused=0 queued=62
+2026-11-30T16:27:12 started r9lcz AU-Preston (GRID, lcz)
+2026-11-30T16:27:43 cpu=25% running=7 paused=0 queued=61
+2026-11-30T16:27:45 started r9lcz US-WestPhoenix (GRID, lcz)
+2026-11-30T16:28:10 finished r9lcz US-Minneapolis2 rc=0 outputs=ok
+2026-11-30T16:28:10 finished r9lcz KR-Jungnang rc=0 outputs=ok
+2026-11-30T16:28:15 cpu=26% running=6 paused=0 queued=60
+2026-11-30T16:28:17 started r9lcz FR-Capitole (GRID, lcz)
+2026-11-30T16:28:42 finished r9lcz KR-Ochang rc=0 outputs=ok
+2026-11-30T16:28:42 finished r9lcz UK-Swindon rc=0 outputs=ok
+2026-11-30T16:28:47 cpu=24% running=5 paused=0 queued=59
+2026-11-30T16:28:49 started r9lcz GR-HECKOR (GRID, lcz)
+2026-11-30T16:29:14 finished r9lcz NL-Amsterdam rc=0 outputs=ok
+2026-11-30T16:29:20 cpu=26% running=5 paused=0 queued=58
+2026-11-30T16:29:22 started r9lcz SG-TelokKurau06 (GRID, lcz)
+2026-11-30T16:29:47 finished r9lcz UK-KingsCollege rc=0 outputs=ok
+2026-11-30T16:29:47 finished r9lcz AU-Preston rc=0 outputs=ok
+2026-11-30T16:29:52 cpu=22% running=4 paused=0 queued=57
+2026-11-30T16:29:54 started r9lczalb CA-Sunset (GRID, lcz+alb)
+2026-11-30T16:30:19 finished r9lcz US-WestPhoenix rc=0 outputs=ok
+2026-11-30T16:30:25 cpu=23% running=4 paused=0 queued=56
+2026-11-30T16:30:27 started r9lczalb PL-Narutowicza (GRID, lcz+alb)
+2026-11-30T16:30:52 finished r9lcz FR-Capitole rc=0 outputs=ok
+2026-11-30T16:30:57 cpu=22% running=4 paused=0 queued=55
+2026-11-30T16:30:59 started r9lczalb PL-Lipowa (GRID, lcz+alb)
+2026-11-30T16:31:24 finished r9lcz GR-HECKOR rc=0 outputs=ok
+2026-11-30T16:31:30 cpu=21% running=4 paused=0 queued=54
+2026-11-30T16:31:32 started r9lczalb US-Baltimore (GRID, lcz+alb)
+2026-11-30T16:31:57 finished r9lcz SG-TelokKurau06 rc=0 outputs=ok
+2026-11-30T16:32:02 cpu=23% running=4 paused=0 queued=53
+2026-11-30T16:32:04 started r9lczalb JP-Yoyogi (GRID, lcz+alb)
+2026-11-30T16:32:35 cpu=25% running=5 paused=0 queued=52
+2026-11-30T16:32:36 started r9lczalb FI-Kumpula (GRID, lcz+alb)
+2026-11-30T16:33:07 cpu=26% running=6 paused=0 queued=51
+2026-11-30T16:33:09 started r9lczalb FI-Torni (GRID, lcz+alb)
+2026-11-30T16:33:39 cpu=31% running=7 paused=0 queued=50
+2026-11-30T16:33:41 started r9lczalb US-Minneapolis1 (GRID, lcz+alb)
+2026-11-30T16:34:12 cpu=34% running=8 paused=0 queued=49
+2026-11-30T16:34:14 started r9lczalb US-Minneapolis2 (GRID, lcz+alb)
+2026-11-30T16:34:39 finished r9lczalb CA-Sunset rc=1 outputs=MISSING
+2026-11-30T16:34:39 finished r9lczalb PL-Narutowicza rc=1 outputs=MISSING
+2026-11-30T16:34:39 finished r9lczalb PL-Lipowa rc=1 outputs=MISSING
+2026-11-30T16:34:39 finished r9lczalb US-Baltimore rc=1 outputs=MISSING
+2026-11-30T16:34:39 finished r9lczalb JP-Yoyogi rc=1 outputs=MISSING
+2026-11-30T16:34:39 finished r9lczalb FI-Kumpula rc=1 outputs=MISSING
+2026-11-30T16:34:39 finished r9lczalb FI-Torni rc=1 outputs=MISSING
+2026-11-30T16:34:39 finished r9lczalb US-Minneapolis1 rc=1 outputs=MISSING
+2026-11-30T16:34:39 finished r9lczalb US-Minneapolis2 rc=1 outputs=MISSING
+2026-11-30T16:34:44 cpu=7% running=0 paused=0 queued=48
+2026-11-30T16:34:44 BUILD FAILED r9lczalb KR-Jungnang: <3>WSL (514264 - Relay) ERROR: CreateProcessParseCommon:988: getpwnam(root) failed 5
+
+2026-11-30T16:35:15 cpu=9% running=0 paused=0 queued=47
+2026-11-30T16:35:15 BUILD FAILED r9lczalb KR-Ochang: <3>WSL (514279 - Relay) ERROR: CreateProcessParseCommon:988: getpwnam(root) failed 5
+
+2026-11-30T16:35:45 cpu=8% running=0 paused=0 queued=46
+2026-11-30T16:35:46 BUILD FAILED r9lczalb UK-Swindon: <3>WSL (514293 - Relay) ERROR: CreateProcessParseCommon:988: getpwnam(root) failed 5
+
+2026-11-30T16:36:16 cpu=9% running=0 paused=0 queued=45
+2026-11-30T16:36:16 BUILD FAILED r9lczalb NL-Amsterdam: <3>WSL (514308 - Relay) ERROR: CreateProcessParseCommon:988: getpwnam(root) failed 5
+
+2026-11-30T16:36:46 cpu=6% running=0 paused=0 queued=44
+2026-11-30T16:36:47 BUILD FAILED r9lczalb UK-KingsCollege: <3>WSL (514336 - Relay) ERROR: CreateProcessParseCommon:988: getpwnam(root) failed 5
+
+2026-11-30T16:37:12 STOP file found; exiting (running containers left as they are)
+2026-11-30T17:03:15 START pid=61180 queued=152 campaigns=['r9precip', 'r9lcz', 'r9lczalb', 'r9cols', 'r9best', 'r9p_TK_half', 'r9p_TK_double', 'r9p_CV_half', 'r9p_CV_double', 'r9p_EMIS_low']
+2026-11-30T17:03:16 dockerd check rc=0 0
+2026-11-30T17:03:22 cpu=8% running=0 paused=0 queued=152
+2026-11-30T17:03:36 started r9lczalb CA-Sunset (GRID, lcz+alb)
+2026-11-30T17:03:38 started r9lczalb PL-Narutowicza (GRID, lcz+alb)
+2026-11-30T17:03:40 started r9lczalb PL-Lipowa (GRID, lcz+alb)
+2026-11-30T17:04:11 cpu=11% running=3 paused=0 queued=149
+2026-11-30T17:04:13 started r9lczalb US-Baltimore (GRID, lcz+alb)
+2026-11-30T17:04:15 started r9lczalb JP-Yoyogi (GRID, lcz+alb)
+2026-11-30T17:04:17 started r9lczalb FI-Kumpula (GRID, lcz+alb)
+2026-11-30T17:04:48 cpu=36% running=6 paused=0 queued=146
+2026-11-30T17:04:50 started r9lczalb FI-Torni (GRID, lcz+alb)
+2026-11-30T17:04:52 started r9lczalb US-Minneapolis1 (GRID, lcz+alb)
+2026-11-30T17:04:56 started r9lczalb US-Minneapolis2 (GRID, lcz+alb)
+2026-11-30T17:05:27 cpu=46% running=9 paused=0 queued=143
+2026-11-30T17:05:29 started r9lczalb KR-Jungnang (GRID, lcz+alb)
+2026-11-30T17:05:32 started r9lczalb KR-Ochang (GRID, lcz+alb)
+2026-11-30T17:05:35 started r9lczalb UK-Swindon (GRID, lcz+alb)
+2026-11-30T17:06:06 cpu=87% running=12 paused=0 queued=140
+2026-11-30T17:06:07 paused 3 (cpu 87%)
+2026-11-30T17:06:38 cpu=28% running=9 paused=3 queued=140
+2026-11-30T17:06:39 unpaused 1 (cpu 28%)
+2026-11-30T17:07:10 cpu=42% running=10 paused=2 queued=140
+2026-11-30T17:07:10 unpaused 1 (cpu 42%)
+2026-11-30T17:07:41 cpu=40% running=11 paused=1 queued=140
+2026-11-30T17:07:42 unpaused 1 (cpu 40%)
+2026-11-30T17:08:13 cpu=41% running=12 paused=0 queued=140
+2026-11-30T17:08:15 started r9lczalb NL-Amsterdam (GRID, lcz+alb)
+2026-11-30T17:08:17 started r9lczalb UK-KingsCollege (GRID, lcz+alb)
+2026-11-30T17:08:20 started r9lczalb AU-Preston (GRID, lcz+alb)
+2026-11-30T17:08:45 finished r9lczalb FI-Kumpula rc=0 outputs=ok
+2026-11-30T17:08:50 cpu=41% running=14 paused=0 queued=137
+2026-11-30T17:08:53 started r9lczalb US-WestPhoenix (GRID, lcz+alb)
+2026-11-30T17:08:55 started r9lczalb FR-Capitole (GRID, lcz+alb)
+2026-11-30T17:08:58 started r9lczalb GR-HECKOR (GRID, lcz+alb)
+2026-11-30T17:09:23 finished r9lczalb FI-Torni rc=0 outputs=ok
+2026-11-30T17:09:23 finished r9lczalb US-Minneapolis1 rc=0 outputs=ok
+2026-11-30T17:09:23 finished r9lczalb US-Minneapolis2 rc=0 outputs=ok
+2026-11-30T17:09:29 cpu=47% running=14 paused=0 queued=134
+2026-11-30T17:09:31 started r9lczalb SG-TelokKurau06 (GRID, lcz+alb)
+2026-11-30T17:09:33 started r9cols CA-Sunset (GRID,COLS, none)
+2026-11-30T17:09:34 started r9cols PL-Narutowicza (GRID,COLS, none)
+2026-11-30T17:09:59 finished r9lczalb JP-Yoyogi rc=0 outputs=ok
+2026-11-30T17:09:59 finished r9lczalb UK-Swindon rc=0 outputs=ok
+2026-11-30T17:10:05 cpu=49% running=15 paused=0 queued=131
+2026-11-30T17:10:07 started r9cols PL-Lipowa (GRID,COLS, none)
+2026-11-30T17:10:09 started r9cols US-Baltimore (GRID,COLS, none)
+2026-11-30T17:10:10 started r9cols JP-Yoyogi (GRID,COLS, none)
+2026-11-30T17:10:35 finished r9lczalb CA-Sunset rc=0 outputs=ok
+2026-11-30T17:10:35 finished r9lczalb PL-Narutowicza rc=0 outputs=ok
+2026-11-30T17:10:35 finished r9lczalb PL-Lipowa rc=0 outputs=ok
+2026-11-30T17:10:35 finished r9lczalb US-Baltimore rc=0 outputs=ok
+2026-11-30T17:10:35 finished r9lczalb KR-Ochang rc=0 outputs=ok
+2026-11-30T17:10:41 cpu=45% running=13 paused=0 queued=128
+2026-11-30T17:10:42 started r9cols FI-Kumpula (GRID,COLS, none)
+2026-11-30T17:10:44 started r9cols FI-Torni (GRID,COLS, none)
+2026-11-30T17:10:45 started r9cols US-Minneapolis1 (GRID,COLS, none)
+2026-11-30T17:11:10 finished r9lczalb KR-Jungnang rc=0 outputs=ok
+2026-11-30T17:11:16 cpu=53% running=15 paused=0 queued=125
+2026-11-30T17:11:18 started r9cols US-Minneapolis2 (GRID,COLS, none)
+2026-11-30T17:11:19 started r9cols KR-Jungnang (GRID,COLS, none)
+2026-11-30T17:11:21 started r9cols KR-Ochang (GRID,COLS, none)
+2026-11-30T17:11:46 finished r9lczalb AU-Preston rc=0 outputs=ok
+2026-11-30T17:11:52 cpu=52% running=17 paused=0 queued=122
+2026-11-30T17:11:53 started r9cols UK-Swindon (GRID,COLS, none)
+2026-11-30T17:11:54 started r9cols NL-Amsterdam (GRID,COLS, none)
+2026-11-30T17:12:19 finished r9lczalb NL-Amsterdam rc=0 outputs=ok
+2026-11-30T17:12:19 finished r9lczalb UK-KingsCollege rc=0 outputs=ok
+2026-11-30T17:12:25 cpu=53% running=17 paused=0 queued=120
+2026-11-30T17:12:27 started r9cols UK-KingsCollege (GRID,COLS, none)
+2026-11-30T17:12:28 started r9cols AU-Preston (GRID,COLS, none)
+2026-11-30T17:12:53 finished r9lczalb US-WestPhoenix rc=0 outputs=ok
+2026-11-30T17:12:53 finished r9lczalb FR-Capitole rc=0 outputs=ok
+2026-11-30T17:12:53 finished r9lczalb GR-HECKOR rc=0 outputs=ok
+2026-11-30T17:12:59 cpu=51% running=16 paused=0 queued=118
+2026-11-30T17:13:01 started r9cols US-WestPhoenix (GRID,COLS, none)
+2026-11-30T17:13:03 started r9cols FR-Capitole (GRID,COLS, none)
+2026-11-30T17:13:05 started r9cols GR-HECKOR (GRID,COLS, none)
+2026-11-30T17:13:30 finished r9lczalb SG-TelokKurau06 rc=0 outputs=ok
+2026-11-30T17:13:36 cpu=40% running=18 paused=0 queued=115
+2026-11-30T17:13:37 started r9cols SG-TelokKurau06 (GRID,COLS, none)
+2026-11-30T17:14:08 cpu=64% running=19 paused=0 queued=114
+2026-11-30T17:14:39 cpu=56% running=19 paused=0 queued=114
+2026-11-30T17:15:10 cpu=45% running=19 paused=0 queued=114
+2026-11-30T17:15:41 cpu=46% running=19 paused=0 queued=114
+2026-11-30T17:16:12 cpu=34% running=19 paused=0 queued=114
+2026-11-30T17:16:37 finished r9cols FI-Kumpula rc=0 outputs=ok
+2026-11-30T17:16:37 finished r9cols FI-Torni rc=0 outputs=ok
+2026-11-30T17:16:37 finished r9cols US-Minneapolis1 rc=0 outputs=ok
+2026-11-30T17:16:37 finished r9cols KR-Jungnang rc=0 outputs=ok
+2026-11-30T17:16:37 finished r9cols KR-Ochang rc=0 outputs=ok
+2026-11-30T17:16:37 finished r9cols UK-Swindon rc=0 outputs=ok
+2026-11-30T17:16:37 finished r9cols NL-Amsterdam rc=0 outputs=ok
+2026-11-30T17:16:37 finished r9cols AU-Preston rc=0 outputs=ok
+2026-11-30T17:16:43 cpu=16% running=11 paused=0 queued=114
+2026-11-30T17:16:45 started r9best CA-Sunset (GRID, lcz+alb+precip)
+2026-11-30T17:16:48 started r9best PL-Narutowicza (GRID, lcz+alb+precip)
+2026-11-30T17:16:50 started r9best PL-Lipowa (GRID, lcz+alb+precip)
+2026-11-30T17:17:16 finished r9cols PL-Narutowicza rc=0 outputs=ok
+2026-11-30T17:17:16 finished r9cols JP-Yoyogi rc=0 outputs=ok
+2026-11-30T17:17:16 finished r9cols US-Minneapolis2 rc=0 outputs=ok
+2026-11-30T17:17:16 finished r9cols UK-KingsCollege rc=0 outputs=ok
+2026-11-30T17:17:16 finished r9cols US-WestPhoenix rc=0 outputs=ok
+2026-11-30T17:17:16 finished r9cols FR-Capitole rc=0 outputs=ok
+2026-11-30T17:17:16 finished r9cols GR-HECKOR rc=0 outputs=ok
+2026-11-30T17:17:16 finished r9cols SG-TelokKurau06 rc=0 outputs=ok
+2026-11-30T17:17:21 cpu=16% running=6 paused=0 queued=111
+2026-11-30T17:17:24 started r9best US-Baltimore (GRID, lcz+alb+precip)
+2026-11-30T17:17:26 started r9best JP-Yoyogi (GRID, lcz+alb+precip)
+2026-11-30T17:17:29 started r9best FI-Kumpula (GRID, lcz+alb+precip)
+2026-11-30T17:17:54 finished r9cols CA-Sunset rc=0 outputs=ok
+2026-11-30T17:17:54 finished r9cols PL-Lipowa rc=0 outputs=ok
+2026-11-30T17:17:54 finished r9cols US-Baltimore rc=0 outputs=ok
+2026-11-30T17:18:00 cpu=86% running=6 paused=0 queued=108
+2026-11-30T17:18:01 paused 2 (cpu 86%)
+2026-11-30T17:18:32 cpu=18% running=4 paused=2 queued=108
+2026-11-30T17:18:33 unpaused 1 (cpu 18%)
+2026-11-30T17:19:04 cpu=26% running=5 paused=1 queued=108
+2026-11-30T17:19:05 unpaused 1 (cpu 26%)
+2026-11-30T17:19:35 cpu=22% running=6 paused=0 queued=108
+2026-11-30T17:19:38 started r9best FI-Torni (GRID, lcz+alb+precip)
+2026-11-30T17:19:40 started r9best US-Minneapolis1 (GRID, lcz+alb+precip)
+2026-11-30T17:19:43 started r9best US-Minneapolis2 (GRID, lcz+alb+precip)
+2026-11-30T17:20:13 cpu=33% running=9 paused=0 queued=105
+2026-11-30T17:20:16 started r9best KR-Jungnang (GRID, lcz+alb+precip)
+2026-11-30T17:20:18 started r9best KR-Ochang (GRID, lcz+alb+precip)
+2026-11-30T17:20:22 started r9best UK-Swindon (GRID, lcz+alb+precip)
+2026-11-30T17:20:52 cpu=53% running=12 paused=0 queued=102
+2026-11-30T17:20:55 started r9best NL-Amsterdam (GRID, lcz+alb+precip)
+2026-11-30T17:20:58 started r9best UK-KingsCollege (GRID, lcz+alb+precip)
+2026-11-30T17:21:01 started r9best AU-Preston (GRID, lcz+alb+precip)
+2026-11-30T17:21:32 cpu=56% running=15 paused=0 queued=99
+2026-11-30T17:21:34 started r9best US-WestPhoenix (GRID, lcz+alb+precip)
+2026-11-30T17:21:37 started r9best FR-Capitole (GRID, lcz+alb+precip)
+2026-11-30T17:21:40 started r9best GR-HECKOR (GRID, lcz+alb+precip)
+2026-11-30T17:22:11 cpu=46% running=18 paused=0 queued=96
+2026-11-30T17:22:13 started r9best SG-TelokKurau06 (GRID, lcz+alb+precip)
+2026-11-30T17:22:38 finished r9best FI-Kumpula rc=0 outputs=ok
+2026-11-30T17:22:44 cpu=54% running=18 paused=0 queued=95
+2026-11-30T17:22:48 started r9p_TK_half CA-Sunset (GRID, TK_half)
+2026-11-30T17:23:13 finished r9best CA-Sunset rc=0 outputs=ok
+2026-11-30T17:23:13 finished r9best PL-Narutowicza rc=0 outputs=ok
+2026-11-30T17:23:13 finished r9best PL-Lipowa rc=0 outputs=ok
+2026-11-30T17:23:13 finished r9best US-Baltimore rc=0 outputs=ok
+2026-11-30T17:23:19 cpu=43% running=15 paused=0 queued=94
+2026-11-30T17:23:21 started r9p_TK_half PL-Narutowicza (GRID, TK_half)
+2026-11-30T17:23:24 started r9p_TK_half PL-Lipowa (GRID, TK_half)
+2026-11-30T17:23:26 started r9p_TK_half US-Baltimore (GRID, TK_half)
+2026-11-30T17:23:51 finished r9best JP-Yoyogi rc=0 outputs=ok
+2026-11-30T17:23:57 cpu=71% running=17 paused=0 queued=91
+2026-11-30T17:23:59 started r9p_TK_half JP-Yoyogi (GRID, TK_half)
+2026-11-30T17:24:02 started r9p_TK_half FI-Kumpula (GRID, TK_half)
+2026-11-30T17:24:27 finished r9best FI-Torni rc=0 outputs=ok
+2026-11-30T17:24:27 finished r9best UK-Swindon rc=0 outputs=ok
+2026-11-30T17:24:33 cpu=32% running=17 paused=0 queued=89
+2026-11-30T17:24:35 started r9p_TK_half FI-Torni (GRID, TK_half)
+2026-11-30T17:24:39 started r9p_TK_half US-Minneapolis1 (GRID, TK_half)
+2026-11-30T17:25:04 finished r9best US-Minneapolis1 rc=0 outputs=ok
+2026-11-30T17:25:04 finished r9best US-Minneapolis2 rc=0 outputs=ok
+2026-11-30T17:25:04 finished r9best KR-Jungnang rc=0 outputs=ok
+2026-11-30T17:25:04 finished r9best KR-Ochang rc=0 outputs=ok
+2026-11-30T17:25:04 finished r9best NL-Amsterdam rc=0 outputs=ok
+2026-11-30T17:25:04 finished r9best UK-KingsCollege rc=0 outputs=ok
+2026-11-30T17:25:04 finished r9best AU-Preston rc=0 outputs=ok
+2026-11-30T17:25:10 cpu=36% running=12 paused=0 queued=87
+2026-11-30T17:25:12 started r9p_TK_half US-Minneapolis2 (GRID, TK_half)
+2026-11-30T17:25:15 started r9p_TK_half KR-Jungnang (GRID, TK_half)
+2026-11-30T17:25:17 started r9p_TK_half KR-Ochang (GRID, TK_half)
+2026-11-30T17:25:42 finished r9best US-WestPhoenix rc=0 outputs=ok
+2026-11-30T17:25:42 finished r9best FR-Capitole rc=0 outputs=ok
+2026-11-30T17:25:42 finished r9best GR-HECKOR rc=0 outputs=ok
+2026-11-30T17:25:42 finished r9best SG-TelokKurau06 rc=0 outputs=ok
+2026-11-30T17:25:48 cpu=77% running=11 paused=0 queued=84
+2026-11-30T17:26:19 cpu=84% running=11 paused=0 queued=84
+2026-11-30T17:26:21 paused 1 (cpu 84%)
+2026-11-30T17:26:52 cpu=30% running=10 paused=1 queued=84
+2026-11-30T17:26:53 unpaused 1 (cpu 30%)
+2026-11-30T17:27:24 cpu=34% running=11 paused=0 queued=84
+2026-11-30T17:27:26 started r9p_TK_half UK-Swindon (GRID, TK_half)
+2026-11-30T17:27:28 started r9p_TK_half NL-Amsterdam (GRID, TK_half)
+2026-11-30T17:27:31 started r9p_TK_half UK-KingsCollege (GRID, TK_half)
+2026-11-30T17:28:02 cpu=37% running=14 paused=0 queued=81
+2026-11-30T17:28:04 started r9p_TK_half AU-Preston (GRID, TK_half)
+2026-11-30T17:28:07 started r9p_TK_half US-WestPhoenix (GRID, TK_half)
+2026-11-30T17:28:09 started r9p_TK_half FR-Capitole (GRID, TK_half)
+2026-11-30T17:28:40 cpu=68% running=17 paused=0 queued=78
+2026-11-30T17:28:43 started r9p_TK_half GR-HECKOR (GRID, TK_half)
+2026-11-30T17:28:46 started r9p_TK_half SG-TelokKurau06 (GRID, TK_half)
+2026-11-30T17:29:11 finished r9p_TK_half CA-Sunset rc=0 outputs=ok
+2026-11-30T17:29:11 finished r9p_TK_half FI-Kumpula rc=0 outputs=ok
+2026-11-30T17:29:11 finished r9p_TK_half FI-Torni rc=0 outputs=ok
+2026-11-30T17:29:11 finished r9p_TK_half US-Minneapolis1 rc=0 outputs=ok
+2026-11-30T17:29:11 finished r9p_TK_half KR-Jungnang rc=0 outputs=ok
+2026-11-30T17:29:17 cpu=85% running=14 paused=0 queued=76
+2026-11-30T17:29:19 paused 2 (cpu 85%)
+2026-11-30T17:29:44 finished r9p_TK_half JP-Yoyogi rc=0 outputs=ok
+2026-11-30T17:29:44 finished r9p_TK_half US-Minneapolis2 rc=0 outputs=ok
+2026-11-30T17:29:44 finished r9p_TK_half KR-Ochang rc=0 outputs=ok
+2026-11-30T17:29:50 cpu=18% running=9 paused=2 queued=76
+2026-11-30T17:29:51 unpaused 1 (cpu 18%)
+2026-11-30T17:30:16 finished r9p_TK_half PL-Narutowicza rc=0 outputs=ok
+2026-11-30T17:30:16 finished r9p_TK_half PL-Lipowa rc=0 outputs=ok
+2026-11-30T17:30:16 finished r9p_TK_half US-Baltimore rc=0 outputs=ok
+2026-11-30T17:30:22 cpu=32% running=7 paused=1 queued=76
+2026-11-30T17:30:22 unpaused 1 (cpu 32%)
+2026-11-30T17:30:53 cpu=39% running=8 paused=0 queued=76
+2026-11-30T17:30:56 started r9p_TK_double CA-Sunset (GRID, TK_double)
+2026-11-30T17:30:58 started r9p_TK_double PL-Narutowicza (GRID, TK_double)
+2026-11-30T17:31:01 started r9p_TK_double PL-Lipowa (GRID, TK_double)
+2026-11-30T17:31:26 finished r9p_TK_half UK-Swindon rc=0 outputs=ok
+2026-11-30T17:31:26 finished r9p_TK_half NL-Amsterdam rc=0 outputs=ok
+2026-11-30T17:31:26 finished r9p_TK_half UK-KingsCollege rc=0 outputs=ok
+2026-11-30T17:31:26 finished r9p_TK_half AU-Preston rc=0 outputs=ok
+2026-11-30T17:31:26 finished r9p_TK_half US-WestPhoenix rc=0 outputs=ok
+2026-11-30T17:31:26 finished r9p_TK_half FR-Capitole rc=0 outputs=ok
+2026-11-30T17:31:32 cpu=26% running=5 paused=0 queued=73
+2026-11-30T17:31:34 started r9p_TK_double US-Baltimore (GRID, TK_double)
+2026-11-30T17:31:37 started r9p_TK_double JP-Yoyogi (GRID, TK_double)
+2026-11-30T17:31:39 started r9p_TK_double FI-Kumpula (GRID, TK_double)
+2026-11-30T17:32:10 cpu=35% running=8 paused=0 queued=70
+2026-11-30T17:32:13 started r9p_TK_double FI-Torni (GRID, TK_double)
+2026-11-30T17:32:15 started r9p_TK_double US-Minneapolis1 (GRID, TK_double)
+2026-11-30T17:32:18 started r9p_TK_double US-Minneapolis2 (GRID, TK_double)
+2026-11-30T17:32:43 finished r9p_TK_half SG-TelokKurau06 rc=0 outputs=ok
+2026-11-30T17:32:49 cpu=36% running=10 paused=0 queued=67
+2026-11-30T17:32:51 started r9p_TK_double KR-Jungnang (GRID, TK_double)
+2026-11-30T17:32:54 started r9p_TK_double KR-Ochang (GRID, TK_double)
+2026-11-30T17:32:57 started r9p_TK_double UK-Swindon (GRID, TK_double)
+2026-11-30T17:33:22 finished r9p_TK_half GR-HECKOR rc=0 outputs=ok
+2026-11-30T17:33:28 cpu=45% running=12 paused=0 queued=64
+2026-11-30T17:33:30 started r9p_TK_double NL-Amsterdam (GRID, TK_double)
+2026-11-30T17:33:33 started r9p_TK_double UK-KingsCollege (GRID, TK_double)
+2026-11-30T17:33:35 started r9p_TK_double AU-Preston (GRID, TK_double)
+2026-11-30T17:34:06 cpu=53% running=15 paused=0 queued=61
+2026-11-30T17:34:08 started r9p_TK_double US-WestPhoenix (GRID, TK_double)
+2026-11-30T17:34:10 started r9p_TK_double FR-Capitole (GRID, TK_double)
+2026-11-30T17:34:14 started r9p_TK_double GR-HECKOR (GRID, TK_double)
+2026-11-30T17:34:45 cpu=83% running=18 paused=0 queued=58
+2026-11-30T17:34:46 paused 1 (cpu 83%)
+2026-11-30T17:35:17 cpu=80% running=17 paused=1 queued=58
+2026-11-30T17:35:48 cpu=43% running=17 paused=1 queued=58
+2026-11-30T17:35:49 unpaused 1 (cpu 43%)
+2026-11-30T17:36:14 finished r9p_TK_double FI-Kumpula rc=0 outputs=ok
+2026-11-30T17:36:20 cpu=67% running=17 paused=0 queued=58
+2026-11-30T17:36:22 started r9p_TK_double SG-TelokKurau06 (GRID, TK_double)
+2026-11-30T17:36:25 started r9p_CV_half CA-Sunset (GRID, CV_half)
+2026-11-30T17:36:50 finished r9p_TK_double KR-Ochang rc=0 outputs=ok
+2026-11-30T17:36:50 finished r9p_TK_double UK-Swindon rc=0 outputs=ok
+2026-11-30T17:36:55 cpu=20% running=17 paused=0 queued=56
+2026-11-30T17:36:59 started r9p_CV_half PL-Narutowicza (GRID, CV_half)
+2026-11-30T17:37:02 started r9p_CV_half PL-Lipowa (GRID, CV_half)
+2026-11-30T17:37:27 finished r9p_TK_double CA-Sunset rc=0 outputs=ok
+2026-11-30T17:37:27 finished r9p_TK_double PL-Narutowicza rc=0 outputs=ok
+2026-11-30T17:37:27 finished r9p_TK_double PL-Lipowa rc=0 outputs=ok
+2026-11-30T17:37:27 finished r9p_TK_double JP-Yoyogi rc=0 outputs=ok
+2026-11-30T17:37:27 finished r9p_TK_double FI-Torni rc=0 outputs=ok
+2026-11-30T17:37:27 finished r9p_TK_double US-Minneapolis1 rc=0 outputs=ok
+2026-11-30T17:37:27 finished r9p_TK_double US-Minneapolis2 rc=0 outputs=ok
+2026-11-30T17:37:27 finished r9p_TK_double KR-Jungnang rc=0 outputs=ok
+2026-11-30T17:37:27 finished r9p_TK_double NL-Amsterdam rc=0 outputs=ok
+2026-11-30T17:37:27 finished r9p_TK_double UK-KingsCollege rc=0 outputs=ok
+2026-11-30T17:37:27 finished r9p_TK_double AU-Preston rc=0 outputs=ok
+2026-11-30T17:37:27 finished r9p_TK_double US-WestPhoenix rc=0 outputs=ok
+2026-11-30T17:37:27 finished r9p_TK_double FR-Capitole rc=0 outputs=ok
+2026-11-30T17:37:33 cpu=22% running=6 paused=0 queued=54
+2026-11-30T17:37:35 started r9p_CV_half US-Baltimore (GRID, CV_half)
+2026-11-30T17:37:37 started r9p_CV_half JP-Yoyogi (GRID, CV_half)
+2026-11-30T17:37:39 started r9p_CV_half FI-Kumpula (GRID, CV_half)
+2026-11-30T17:38:04 finished r9p_TK_double US-Baltimore rc=0 outputs=ok
+2026-11-30T17:38:10 cpu=72% running=8 paused=0 queued=51
+2026-11-30T17:38:12 started r9p_CV_half FI-Torni (GRID, CV_half)
+2026-11-30T17:38:16 started r9p_CV_half US-Minneapolis1 (GRID, CV_half)
+2026-11-30T17:38:18 started r9p_CV_half US-Minneapolis2 (GRID, CV_half)
+2026-11-30T17:38:43 finished r9p_TK_double GR-HECKOR rc=0 outputs=ok
+2026-11-30T17:38:48 cpu=44% running=10 paused=0 queued=48
+2026-11-30T17:38:50 started r9p_CV_half KR-Jungnang (GRID, CV_half)
+2026-11-30T17:38:54 started r9p_CV_half KR-Ochang (GRID, CV_half)
+2026-11-30T17:38:56 started r9p_CV_half UK-Swindon (GRID, CV_half)
+2026-11-30T17:39:27 cpu=59% running=13 paused=0 queued=45
+2026-11-30T17:39:29 started r9p_CV_half NL-Amsterdam (GRID, CV_half)
+2026-11-30T17:39:31 started r9p_CV_half UK-KingsCollege (GRID, CV_half)
+2026-11-30T17:39:34 started r9p_CV_half AU-Preston (GRID, CV_half)
+2026-11-30T17:39:59 finished r9p_TK_double SG-TelokKurau06 rc=0 outputs=ok
+2026-11-30T17:40:05 cpu=70% running=15 paused=0 queued=42
+2026-11-30T17:40:07 started r9p_CV_half US-WestPhoenix (GRID, CV_half)
+2026-11-30T17:40:10 started r9p_CV_half FR-Capitole (GRID, CV_half)
+2026-11-30T17:40:12 started r9p_CV_half GR-HECKOR (GRID, CV_half)
+2026-11-30T17:40:43 cpu=86% running=18 paused=0 queued=39
+2026-11-30T17:40:45 paused 3 (cpu 86%)
+2026-11-30T17:41:16 cpu=38% running=15 paused=3 queued=39
+2026-11-30T17:41:16 unpaused 1 (cpu 38%)
+2026-11-30T17:41:47 cpu=54% running=16 paused=2 queued=39
+2026-11-30T17:41:48 unpaused 1 (cpu 54%)
+2026-11-30T17:42:13 finished r9p_CV_half FI-Kumpula rc=0 outputs=ok
+2026-11-30T17:42:19 cpu=62% running=16 paused=1 queued=39
+2026-11-30T17:42:20 unpaused 1 (cpu 62%)
+2026-11-30T17:42:45 finished r9p_CV_half US-Minneapolis1 rc=0 outputs=ok
+2026-11-30T17:42:45 finished r9p_CV_half UK-Swindon rc=0 outputs=ok
+2026-11-30T17:42:51 cpu=22% running=15 paused=0 queued=39
+2026-11-30T17:42:54 started r9p_CV_half SG-TelokKurau06 (GRID, CV_half)
+2026-11-30T17:42:56 started r9p_CV_double CA-Sunset (GRID, CV_double)
+2026-11-30T17:42:59 started r9p_CV_double PL-Narutowicza (GRID, CV_double)
+2026-11-30T17:43:24 finished r9p_CV_half CA-Sunset rc=0 outputs=ok
+2026-11-30T17:43:24 finished r9p_CV_half PL-Narutowicza rc=0 outputs=ok
+2026-11-30T17:43:24 finished r9p_CV_half PL-Lipowa rc=0 outputs=ok
+2026-11-30T17:43:24 finished r9p_CV_half JP-Yoyogi rc=0 outputs=ok
+2026-11-30T17:43:24 finished r9p_CV_half FI-Torni rc=0 outputs=ok
+2026-11-30T17:43:24 finished r9p_CV_half US-Minneapolis2 rc=0 outputs=ok
+2026-11-30T17:43:24 finished r9p_CV_half KR-Jungnang rc=0 outputs=ok
+2026-11-30T17:43:24 finished r9p_CV_half KR-Ochang rc=0 outputs=ok
+2026-11-30T17:43:24 finished r9p_CV_half NL-Amsterdam rc=0 outputs=ok
+2026-11-30T17:43:24 finished r9p_CV_half UK-KingsCollege rc=0 outputs=ok
+2026-11-30T17:43:24 finished r9p_CV_half AU-Preston rc=0 outputs=ok
+2026-11-30T17:43:30 cpu=18% running=7 paused=0 queued=36
+2026-11-30T17:43:32 started r9p_CV_double PL-Lipowa (GRID, CV_double)
+2026-11-30T17:43:34 started r9p_CV_double US-Baltimore (GRID, CV_double)
+2026-11-30T17:43:37 started r9p_CV_double JP-Yoyogi (GRID, CV_double)
+2026-11-30T17:44:02 finished r9p_CV_half US-Baltimore rc=0 outputs=ok
+2026-11-30T17:44:02 finished r9p_CV_half GR-HECKOR rc=0 outputs=ok
+2026-11-30T17:44:08 cpu=71% running=8 paused=0 queued=33
+2026-11-30T17:44:10 started r9p_CV_double FI-Kumpula (GRID, CV_double)
+2026-11-30T17:44:12 started r9p_CV_double FI-Torni (GRID, CV_double)
+2026-11-30T17:44:15 started r9p_CV_double US-Minneapolis1 (GRID, CV_double)
+2026-11-30T17:44:40 finished r9p_CV_half FR-Capitole rc=0 outputs=ok
+2026-11-30T17:44:46 cpu=45% running=10 paused=0 queued=30
+2026-11-30T17:44:48 started r9p_CV_double US-Minneapolis2 (GRID, CV_double)
+2026-11-30T17:44:51 started r9p_CV_double KR-Jungnang (GRID, CV_double)
+2026-11-30T17:44:53 started r9p_CV_double KR-Ochang (GRID, CV_double)
+2026-11-30T17:45:18 finished r9p_CV_half US-WestPhoenix rc=0 outputs=ok
+2026-11-30T17:45:24 cpu=78% running=12 paused=0 queued=27
+2026-11-30T17:45:55 cpu=75% running=12 paused=0 queued=27
+2026-11-30T17:46:20 finished r9p_CV_half SG-TelokKurau06 rc=0 outputs=ok
+2026-11-30T17:46:26 cpu=30% running=11 paused=0 queued=27
+2026-11-30T17:46:28 started r9p_CV_double UK-Swindon (GRID, CV_double)
+2026-11-30T17:46:30 started r9p_CV_double NL-Amsterdam (GRID, CV_double)
+2026-11-30T17:46:33 started r9p_CV_double UK-KingsCollege (GRID, CV_double)
+2026-11-30T17:47:04 cpu=42% running=14 paused=0 queued=24
+2026-11-30T17:47:06 started r9p_CV_double AU-Preston (GRID, CV_double)
+2026-11-30T17:47:09 started r9p_CV_double US-WestPhoenix (GRID, CV_double)
+2026-11-30T17:47:12 started r9p_CV_double FR-Capitole (GRID, CV_double)
+2026-11-30T17:47:43 cpu=69% running=17 paused=0 queued=21
+2026-11-30T17:47:45 started r9p_CV_double GR-HECKOR (GRID, CV_double)
+2026-11-30T17:47:48 started r9p_CV_double SG-TelokKurau06 (GRID, CV_double)
+2026-11-30T17:48:19 cpu=78% running=19 paused=0 queued=19
+2026-11-30T17:48:50 cpu=22% running=19 paused=0 queued=19
+2026-11-30T17:49:15 finished r9p_CV_double CA-Sunset rc=0 outputs=ok
+2026-11-30T17:49:15 finished r9p_CV_double PL-Narutowicza rc=0 outputs=ok
+2026-11-30T17:49:15 finished r9p_CV_double JP-Yoyogi rc=0 outputs=ok
+2026-11-30T17:49:15 finished r9p_CV_double FI-Kumpula rc=0 outputs=ok
+2026-11-30T17:49:15 finished r9p_CV_double FI-Torni rc=0 outputs=ok
+2026-11-30T17:49:15 finished r9p_CV_double US-Minneapolis1 rc=0 outputs=ok
+2026-11-30T17:49:15 finished r9p_CV_double KR-Jungnang rc=0 outputs=ok
+2026-11-30T17:49:15 finished r9p_CV_double KR-Ochang rc=0 outputs=ok
+2026-11-30T17:49:21 cpu=44% running=11 paused=0 queued=19
+2026-11-30T17:49:23 started r9p_EMIS_low CA-Sunset (GRID, EMIS_low)
+2026-11-30T17:49:25 started r9p_EMIS_low PL-Narutowicza (GRID, EMIS_low)
+2026-11-30T17:49:28 started r9p_EMIS_low PL-Lipowa (GRID, EMIS_low)
+2026-11-30T17:49:53 finished r9p_CV_double PL-Lipowa rc=0 outputs=ok
+2026-11-30T17:49:53 finished r9p_CV_double US-Baltimore rc=0 outputs=ok
+2026-11-30T17:49:53 finished r9p_CV_double US-Minneapolis2 rc=0 outputs=ok
+2026-11-30T17:49:59 cpu=39% running=11 paused=0 queued=16
+2026-11-30T17:50:01 started r9p_EMIS_low US-Baltimore (GRID, EMIS_low)
+2026-11-30T17:50:04 started r9p_EMIS_low JP-Yoyogi (GRID, EMIS_low)
+2026-11-30T17:50:06 started r9p_EMIS_low FI-Kumpula (GRID, EMIS_low)
+2026-11-30T17:50:31 finished r9p_CV_double UK-Swindon rc=0 outputs=ok
+2026-11-30T17:50:31 finished r9p_CV_double NL-Amsterdam rc=0 outputs=ok
+2026-11-30T17:50:31 finished r9p_CV_double UK-KingsCollege rc=0 outputs=ok
+2026-11-30T17:50:31 finished r9p_CV_double AU-Preston rc=0 outputs=ok
+2026-11-30T17:50:31 finished r9p_CV_double US-WestPhoenix rc=0 outputs=ok
+2026-11-30T17:50:31 finished r9p_CV_double FR-Capitole rc=0 outputs=ok
+2026-11-30T17:50:37 cpu=72% running=8 paused=0 queued=13
+2026-11-30T17:51:08 cpu=36% running=8 paused=0 queued=13
+2026-11-30T17:51:10 started r9p_EMIS_low FI-Torni (GRID, EMIS_low)
+2026-11-30T17:51:13 started r9p_EMIS_low US-Minneapolis1 (GRID, EMIS_low)
+2026-11-30T17:51:16 started r9p_EMIS_low US-Minneapolis2 (GRID, EMIS_low)
+2026-11-30T17:51:41 finished r9p_CV_double GR-HECKOR rc=0 outputs=ok
+2026-11-30T17:51:41 finished r9p_CV_double SG-TelokKurau06 rc=0 outputs=ok
+2026-11-30T17:51:47 cpu=31% running=9 paused=0 queued=10
+2026-11-30T17:51:49 started r9p_EMIS_low KR-Jungnang (GRID, EMIS_low)
+2026-11-30T17:51:51 started r9p_EMIS_low KR-Ochang (GRID, EMIS_low)
+2026-11-30T17:51:53 started r9p_EMIS_low UK-Swindon (GRID, EMIS_low)
+2026-11-30T17:52:24 cpu=49% running=12 paused=0 queued=7
+2026-11-30T17:52:26 started r9p_EMIS_low NL-Amsterdam (GRID, EMIS_low)
+2026-11-30T17:52:29 started r9p_EMIS_low UK-KingsCollege (GRID, EMIS_low)
+2026-11-30T17:52:32 started r9p_EMIS_low AU-Preston (GRID, EMIS_low)
+2026-11-30T17:53:03 cpu=50% running=15 paused=0 queued=4
+2026-11-30T17:53:05 started r9p_EMIS_low US-WestPhoenix (GRID, EMIS_low)
+2026-11-30T17:53:07 started r9p_EMIS_low FR-Capitole (GRID, EMIS_low)
+2026-11-30T17:53:10 started r9p_EMIS_low GR-HECKOR (GRID, EMIS_low)
+2026-11-30T17:53:41 cpu=55% running=18 paused=0 queued=1
+2026-11-30T17:53:44 started r9p_EMIS_low SG-TelokKurau06 (GRID, EMIS_low)
+2026-11-30T17:54:15 cpu=94% running=19 paused=0 queued=0
+2026-11-30T17:54:16 paused 6 (cpu 94%)
+2026-11-30T17:54:41 finished r9p_EMIS_low FI-Kumpula rc=0 outputs=ok
+2026-11-30T17:54:47 cpu=28% running=12 paused=6 queued=0
+2026-11-30T17:54:48 unpaused 1 (cpu 28%)
+2026-11-30T17:55:19 cpu=41% running=13 paused=5 queued=0
+2026-11-30T17:55:21 unpaused 1 (cpu 41%)
+2026-11-30T17:55:46 finished r9p_EMIS_low CA-Sunset rc=0 outputs=ok
+2026-11-30T17:55:46 finished r9p_EMIS_low PL-Narutowicza rc=0 outputs=ok
+2026-11-30T17:55:46 finished r9p_EMIS_low PL-Lipowa rc=0 outputs=ok
+2026-11-30T17:55:46 finished r9p_EMIS_low JP-Yoyogi rc=0 outputs=ok
+2026-11-30T17:55:46 finished r9p_EMIS_low FI-Torni rc=0 outputs=ok
+2026-11-30T17:55:46 finished r9p_EMIS_low US-Minneapolis1 rc=0 outputs=ok
+2026-11-30T17:55:46 finished r9p_EMIS_low US-Minneapolis2 rc=0 outputs=ok
+2026-11-30T17:55:46 finished r9p_EMIS_low UK-Swindon rc=0 outputs=ok
+2026-11-30T17:55:52 cpu=12% running=6 paused=4 queued=0
+2026-11-30T17:55:53 unpaused 1 (cpu 12%)
+2026-11-30T17:56:18 finished r9p_EMIS_low US-Baltimore rc=0 outputs=ok
+2026-11-30T17:56:18 finished r9p_EMIS_low KR-Jungnang rc=0 outputs=ok
+2026-11-30T17:56:18 finished r9p_EMIS_low KR-Ochang rc=0 outputs=ok
+2026-11-30T17:56:18 finished r9p_EMIS_low NL-Amsterdam rc=0 outputs=ok
+2026-11-30T17:56:23 cpu=10% running=3 paused=3 queued=0
+2026-11-30T17:56:24 unpaused 1 (cpu 10%)
+2026-11-30T17:56:55 cpu=11% running=4 paused=2 queued=0
+2026-11-30T17:56:56 unpaused 1 (cpu 11%)
+2026-11-30T17:57:21 finished r9p_EMIS_low SG-TelokKurau06 rc=0 outputs=ok
+2026-11-30T17:57:27 cpu=10% running=4 paused=1 queued=0
+2026-11-30T17:57:27 unpaused 1 (cpu 10%)
+2026-11-30T17:57:52 finished r9p_EMIS_low FR-Capitole rc=0 outputs=ok
+2026-11-30T17:57:52 finished r9p_EMIS_low GR-HECKOR rc=0 outputs=ok
+2026-11-30T17:57:58 cpu=9% running=3 paused=0 queued=0
+2026-11-30T17:58:23 finished r9p_EMIS_low AU-Preston rc=0 outputs=ok
+2026-11-30T17:58:23 finished r9p_EMIS_low US-WestPhoenix rc=0 outputs=ok
+2026-11-30T17:58:29 cpu=5% running=1 paused=0 queued=0
+2026-11-30T17:59:00 cpu=6% running=1 paused=0 queued=0
+2026-11-30T17:59:25 finished r9p_EMIS_low UK-KingsCollege rc=0 outputs=ok
+2026-11-30T17:59:25 queue empty and nothing running; done

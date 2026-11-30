@@ -1,0 +1,12 @@
+{
+ "site": "US-Minneapolis2",
+ "spec": "precip",
+ "surf": {},
+ "forcing": {
+  "native_step_s": 1800,
+  "n_spin": 17520,
+  "old_mm_per_yr_record": 512.4761206239066,
+  "new_mm_per_yr_record": 642.1908884243867,
+  "snow_mm_per_yr": 129.7147678004801
+ }
+}

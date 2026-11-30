@@ -1,0 +1,12 @@
+{
+ "site": "GR-HECKOR",
+ "spec": "precip",
+ "surf": {},
+ "forcing": {
+  "native_step_s": 1800,
+  "n_spin": 17520,
+  "old_mm_per_yr_record": 420.2131730428341,
+  "new_mm_per_yr_record": 420.2131730428341,
+  "snow_mm_per_yr": 0.0
+ }
+}

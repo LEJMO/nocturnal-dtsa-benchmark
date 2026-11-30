@@ -1,0 +1,12 @@
+{
+ "site": "US-WestPhoenix",
+ "spec": "precip",
+ "surf": {},
+ "forcing": {
+  "native_step_s": 1800,
+  "n_spin": 17520,
+  "old_mm_per_yr_record": 106.51714852719466,
+  "new_mm_per_yr_record": 106.51714852719466,
+  "snow_mm_per_yr": 0.0
+ }
+}

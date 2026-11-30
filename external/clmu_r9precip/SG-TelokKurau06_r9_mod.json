@@ -1,0 +1,12 @@
+{
+ "site": "SG-TelokKurau06",
+ "spec": "precip",
+ "surf": {},
+ "forcing": {
+  "native_step_s": 1800,
+  "n_spin": 16080,
+  "old_mm_per_yr_record": 2777.589967947959,
+  "new_mm_per_yr_record": 2777.589967947959,
+  "snow_mm_per_yr": 0.0
+ }
+}

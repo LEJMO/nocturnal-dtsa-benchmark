@@ -1,0 +1,47 @@
+{
+  "site": "US-Baltimore",
+  "RUN_STARTDATE": "2001-01-01",
+  "START_TOD": "18000",
+  "STOP_OPTION": "ndays",
+  "STOP_N": "2191",
+  "zbot": 37.2,
+  "morphology": {
+    "CANYON_HWR": 0.11,
+    "HT_ROOF": 5.6,
+    "WTLUNIT_ROOF": 0.16,
+    "WTROAD_PERV": 0.817857142857143,
+    "WIND_HGT_CANYON": 2.8
+  },
+  "n_corpus": 87647,
+  "n_spin": 17520,
+  "n_forcing": 105263,
+  "forcing_span": [
+    "2001-01-01 05:00:00",
+    "2007-01-03 04:00:00"
+  ],
+  "eval_night_notpresp": 37771,
+  "surf_changed": [
+    "LATIXY",
+    "LONGXY",
+    "CANYON_HWR",
+    "HT_ROOF",
+    "WTLUNIT_ROOF",
+    "WTROAD_PERV",
+    "WIND_HGT_CANYON"
+  ],
+  "surf_alldiff": [
+    "LONGXY",
+    "LATIXY",
+    "CANYON_HWR",
+    "HT_ROOF",
+    "WIND_HGT_CANYON",
+    "WTLUNIT_ROOF",
+    "WTROAD_PERV"
+  ],
+  "surf_unexpected": []
+}
+OK surfdata audit: only ['LATIXY', 'LONGXY', 'CANYON_HWR', 'HT_ROOF', 'WTLUNIT_ROOF', 'WTROAD_PERV', 'WIND_HGT_CANYON'] changed vs default
+<project>/analysis/review9_2026-11-30/clmu_mod_r9.py:108: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+  var[:] = full.reshape(var.shape)
+{"site": "US-Baltimore", "spec": "precip", "forcing": {"native_step_s": 3600, "n_spin": 17520, "old_mm_per_yr_record": 566.3269200422687, "new_mm_per_yr_record": 1211.9119972049523, "snow_mm_per_yr": 79.30916468377907}} changed: []

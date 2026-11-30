@@ -1,0 +1,25 @@
+TEB   baseline         core beta 0.228 WCR p 0.022 CI [-0.13, 0.58] | all19 p 0.004 | all18 p 0.007
+TEB   albedo           core beta 0.254 WCR p 0.042 CI [-0.1, 0.65] | all19 p 0.007 | all18 p 0.009
+TEB   precip           core beta 0.174 WCR p 0.012 CI [-0.17, 0.52] | all19 p 0.005 | all18 p 0.009
+TEB   lcz              core beta 0.395 WCR p 0.217 CI [-0.05, 0.82] | all19 p 0.027 | all18 p 0.043
+TEB   lcz_alb          core beta 0.427 WCR p 0.260 CI [-0.02, 0.9] | all19 p 0.033 | all18 p 0.050
+TEB   lcz_alb_precip   core beta 0.380 WCR p 0.198 CI [-0.07, 0.84] | all19 p 0.022 | all18 p 0.034
+TEB   probe_TC_half    core beta 0.268 WCR p 0.038 CI [-0.05, 0.64] | all19 p 0.020 | all18 p 0.017
+TEB   probe_TC_double  core beta 0.209 WCR p 0.031 CI [-0.17, 0.62] | all19 p 0.008 | all18 p 0.009
+TEB   probe_TI_half    core beta 0.297 WCR p 0.063 CI [-0.05, 0.7] | all19 p 0.022 | all18 p 0.021
+TEB   probe_TI_double  core beta 0.189 WCR p 0.019 CI [-0.16, 0.56] | all19 p 0.004 | all18 p 0.006
+TEB   probe_ROOF_light core beta 0.309 WCR p 0.150 CI [-0.17, 0.85] | all19 p 0.049 | all18 p 0.048
+TEB   probe_EMIS_low   core beta 0.232 WCR p 0.023 CI [-0.13, 0.59] | all19 p 0.005 | all18 p 0.009
+CLMU5 baseline         core beta 0.182 WCR p 0.098 CI [-0.4, 0.81] | all19 p 0.078 | all18 p 0.062
+CLMU5 albedo           core beta 0.222 WCR p 0.118 CI [-0.34, 0.85] | all19 p 0.073 | all18 p 0.058
+CLMU5 r9precip         core beta 0.129 WCR p 0.067 CI [-0.46, 0.77] | all19 p 0.060 | all18 p 0.050
+CLMU5 r9lcz            core beta 0.140 WCR p 0.006 CI [-0.25, 0.5] | all19 p 0.029 | all18 p 0.023
+CLMU5 r9lczalb         core beta 0.190 WCR p 0.015 CI [-0.19, 0.55] | all19 p 0.010 | all18 p 0.012
+CLMU5 r9best           core beta 0.130 WCR p 0.007 CI [-0.24, 0.48] | all19 p 0.004 | all18 p 0.006
+CLMU5 r9cols           core beta 0.182 WCR p 0.098 CI [-0.4, 0.81] | all19 p 0.078 | all18 p 0.062
+CLMU5 r9p_TK_half      core beta 0.189 WCR p 0.105 CI [-0.4, 0.84] | all19 p 0.080 | all18 p 0.063
+CLMU5 r9p_TK_double    core beta 0.177 WCR p 0.094 CI [-0.4, 0.79] | all19 p 0.075 | all18 p 0.060
+CLMU5 r9p_CV_half      core beta 0.207 WCR p 0.123 CI [-0.4, 0.89] | all19 p 0.083 | all18 p 0.065
+CLMU5 r9p_CV_double    core beta 0.133 WCR p 0.058 CI [-0.44, 0.68] | all19 p 0.066 | all18 p 0.052
+CLMU5 r9p_EMIS_low     core beta 0.209 WCR p 0.117 CI [-0.38, 0.84] | all19 p 0.078 | all18 p 0.063
+wrote results/review9_protocol_inference.json

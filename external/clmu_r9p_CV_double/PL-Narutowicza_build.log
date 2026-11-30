@@ -1,0 +1,46 @@
+{
+  "site": "PL-Narutowicza",
+  "RUN_STARTDATE": "2007-01-01",
+  "START_TOD": "0",
+  "STOP_OPTION": "ndays",
+  "STOP_N": "2192",
+  "zbot": 42.0,
+  "morphology": {
+    "CANYON_HWR": 0.75,
+    "HT_ROOF": 16.0,
+    "WTLUNIT_ROOF": 0.29,
+    "WTROAD_PERV": 0.49295774647887325,
+    "WIND_HGT_CANYON": 8.0
+  },
+  "n_corpus": 87695,
+  "n_spin": 17520,
+  "n_forcing": 105311,
+  "forcing_span": [
+    "2007-01-01 00:00:00",
+    "2013-01-02 23:00:00"
+  ],
+  "eval_night_notpresp": 36791,
+  "surf_changed": [
+    "LATIXY",
+    "LONGXY",
+    "CANYON_HWR",
+    "HT_ROOF",
+    "WTLUNIT_ROOF",
+    "WTROAD_PERV",
+    "WIND_HGT_CANYON"
+  ],
+  "surf_alldiff": [
+    "LONGXY",
+    "LATIXY",
+    "HT_ROOF",
+    "WIND_HGT_CANYON",
+    "WTLUNIT_ROOF",
+    "WTROAD_PERV"
+  ],
+  "surf_unexpected": []
+}
+OK surfdata audit: only ['LATIXY', 'LONGXY', 'CANYON_HWR', 'HT_ROOF', 'WTLUNIT_ROOF', 'WTROAD_PERV', 'WIND_HGT_CANYON'] changed vs default
+<project>/analysis/review9_2026-11-30/clmu_mod_r9.py:41: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+  v[idx] = np.asarray(new, dtype=v.dtype) if np.ndim(new) else np.array(new).astype(v.dtype)
+{"site": "PL-Narutowicza", "spec": "CV_double", "forcing": {}} changed: ['CV_IMPROAD', 'CV_ROOF', 'CV_WALL']

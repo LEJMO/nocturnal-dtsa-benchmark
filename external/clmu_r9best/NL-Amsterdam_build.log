@@ -1,0 +1,50 @@
+{
+  "site": "NL-Amsterdam",
+  "RUN_STARTDATE": "2018-01-01",
+  "START_TOD": "0",
+  "STOP_OPTION": "ndays",
+  "STOP_N": "1017",
+  "zbot": 40.0,
+  "morphology": {
+    "CANYON_HWR": 0.92,
+    "HT_ROOF": 14.2,
+    "WTLUNIT_ROOF": 0.44,
+    "WTROAD_PERV": 0.5714285714285713,
+    "WIND_HGT_CANYON": 7.1
+  },
+  "n_corpus": 31269,
+  "n_spin": 17520,
+  "n_forcing": 48885,
+  "forcing_span": [
+    "2018-01-01 00:00:00",
+    "2020-10-15 10:00:00"
+  ],
+  "eval_night_notpresp": 10354,
+  "surf_changed": [
+    "LATIXY",
+    "LONGXY",
+    "CANYON_HWR",
+    "HT_ROOF",
+    "WTLUNIT_ROOF",
+    "WTROAD_PERV",
+    "WIND_HGT_CANYON"
+  ],
+  "surf_alldiff": [
+    "LONGXY",
+    "LATIXY",
+    "CANYON_HWR",
+    "HT_ROOF",
+    "WIND_HGT_CANYON",
+    "WTLUNIT_ROOF",
+    "WTROAD_PERV"
+  ],
+  "surf_unexpected": []
+}
+OK surfdata audit: only ['LATIXY', 'LONGXY', 'CANYON_HWR', 'HT_ROOF', 'WTLUNIT_ROOF', 'WTROAD_PERV', 'WIND_HGT_CANYON'] changed vs default
+<project>/analysis/review9_2026-11-30/clmu_mod_r9.py:41: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+  v[idx] = np.asarray(new, dtype=v.dtype) if np.ndim(new) else np.array(new).astype(v.dtype)
+<project>/analysis/review9_2026-11-30/clmu_mod_r9.py:108: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+  var[:] = full.reshape(var.shape)
+{"site": "NL-Amsterdam", "spec": "lcz+alb+precip", "forcing": {"native_step_s": 1800, "n_spin": 17520, "old_mm_per_yr_record": 869.4247659895722, "new_mm_per_yr_record": 874.4171936002458, "snow_mm_per_yr": 4.992427610673728}, "lcz": {"dominant_lcz": 2, "nlev_improad": 2}} changed: ['ALB_IMPROAD_DIF', 'ALB_IMPROAD_DIR', 'ALB_PERROAD_DIF', 'ALB_PERROAD_DIR', 'ALB_ROOF_DIF', 'ALB_ROOF_DIR', 'ALB_WALL_DIF', 'ALB_WALL_DIR', 'CV_IMPROAD', 'CV_ROOF', 'CV_WALL', 'EM_IMPROAD', 'EM_PERROAD', 'EM_ROOF', 'EM_WALL', 'NLEV_IMPROAD', 'THICK_ROOF', 'THICK_WALL', 'TK_IMPROAD', 'TK_ROOF', 'TK_WALL']

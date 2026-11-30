@@ -1,0 +1,35 @@
+{
+ "site": "FI-Kumpula",
+ "spec": "EMIS_low",
+ "surf": {
+  "EM_ROOF": [
+   {
+    "idx": "(2, 0, 0)",
+    "old": 0.9,
+    "new": 0.87
+   }
+  ],
+  "EM_WALL": [
+   {
+    "idx": "(2, 0, 0)",
+    "old": 0.9086,
+    "new": 0.8786
+   }
+  ],
+  "EM_IMPROAD": [
+   {
+    "idx": "(2, 0, 0)",
+    "old": 0.91,
+    "new": 0.88
+   }
+  ],
+  "EM_PERROAD": [
+   {
+    "idx": "(2, 0, 0)",
+    "old": 0.95,
+    "new": 0.92
+   }
+  ]
+ },
+ "forcing": {}
+}

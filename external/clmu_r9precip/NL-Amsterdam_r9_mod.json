@@ -1,0 +1,12 @@
+{
+ "site": "NL-Amsterdam",
+ "spec": "precip",
+ "surf": {},
+ "forcing": {
+  "native_step_s": 1800,
+  "n_spin": 17520,
+  "old_mm_per_yr_record": 869.4247659895722,
+  "new_mm_per_yr_record": 874.4171936002458,
+  "snow_mm_per_yr": 4.992427610673728
+ }
+}

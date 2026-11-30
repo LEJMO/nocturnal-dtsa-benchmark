@@ -1,0 +1,12 @@
+{
+ "site": "FI-Kumpula",
+ "spec": "precip",
+ "surf": {},
+ "forcing": {
+  "native_step_s": 1800,
+  "n_spin": 17520,
+  "old_mm_per_yr_record": 427.7469108722318,
+  "new_mm_per_yr_record": 596.2855458239075,
+  "snow_mm_per_yr": 168.5386349516757
+ }
+}

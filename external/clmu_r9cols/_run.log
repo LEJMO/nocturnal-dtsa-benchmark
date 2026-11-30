@@ -1,0 +1,60 @@
+inputs built: AU-Preston CA-Sunset FI-Kumpula FI-Torni FR-Capitole GR-HECKOR JP-Yoyogi KR-Jungnang KR-Ochang NL-Amsterdam PL-Lipowa PL-Narutowicza SG-TelokKurau06 UK-KingsCollege UK-Swindon US-Baltimore US-Minneapolis1 US-Minneapolis2 US-WestPhoenix 2026-11-30T06:11:21Z
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/US-Minneapolis2/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/SG-TelokKurau06/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/US-Baltimore/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/US-WestPhoenix/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/KR-Ochang/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/CA-Sunset/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/GR-HECKOR/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/AU-Preston/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/UK-Swindon/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/PL-Narutowicza/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/US-Minneapolis1/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/KR-Jungnang/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/FI-Torni/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/JP-Yoyogi/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/NL-Amsterdam/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/FI-Kumpula/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/PL-Lipowa/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/FR-Capitole/outputfolder/lnd/hist'
+FileNotFoundError: [Errno 2] No such file or directory: '/root/clmu_work/runs_r9cols/UK-KingsCollege/outputfolder/lnd/hist'
+DONE 2026-11-30T06:16:41Z
+RERUN (tape-2 field list FIRE,TG,FLDS) 2026-11-30T06:39:28Z
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/KR-Ochang/inputfolder/usp
+KR-Ochang OK 283s tapes=2 -> <project>/external/clmu_r9cols/KR-Ochang_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/KR-Jungnang/inputfolder/usp
+KR-Jungnang OK 288s tapes=2 -> <project>/external/clmu_r9cols/KR-Jungnang_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/NL-Amsterdam/inputfolder/usp
+NL-Amsterdam OK 258s tapes=2 -> <project>/external/clmu_r9cols/NL-Amsterdam_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/FI-Kumpula/inputfolder/usp
+FI-Kumpula OK 340s tapes=2 -> <project>/external/clmu_r9cols/FI-Kumpula_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/FI-Torni/inputfolder/usp
+FI-Torni OK 340s tapes=2 -> <project>/external/clmu_r9cols/FI-Torni_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/AU-Preston/inputfolder/usp
+AU-Preston OK 236s tapes=2 -> <project>/external/clmu_r9cols/AU-Preston_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/US-Minneapolis1/inputfolder/usp
+US-Minneapolis1 OK 339s tapes=2 -> <project>/external/clmu_r9cols/US-Minneapolis1_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/UK-Swindon/inputfolder/usp
+UK-Swindon OK 276s tapes=2 -> <project>/external/clmu_r9cols/UK-Swindon_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/GR-HECKOR/inputfolder/usp
+GR-HECKOR OK 212s tapes=2 -> <project>/external/clmu_r9cols/GR-HECKOR_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/SG-TelokKurau06/inputfolder/usp
+SG-TelokKurau06 OK 187s tapes=2 -> <project>/external/clmu_r9cols/SG-TelokKurau06_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/JP-Yoyogi/inputfolder/usp
+JP-Yoyogi OK 392s tapes=2 -> <project>/external/clmu_r9cols/JP-Yoyogi_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/US-WestPhoenix/inputfolder/usp
+US-WestPhoenix OK 226s tapes=2 -> <project>/external/clmu_r9cols/US-WestPhoenix_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/FR-Capitole/inputfolder/usp
+FR-Capitole OK 230s tapes=2 -> <project>/external/clmu_r9cols/FR-Capitole_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/UK-KingsCollege/inputfolder/usp
+UK-KingsCollege OK 267s tapes=2 -> <project>/external/clmu_r9cols/UK-KingsCollege_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/US-Minneapolis2/inputfolder/usp
+US-Minneapolis2 OK 343s tapes=2 -> <project>/external/clmu_r9cols/US-Minneapolis2_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/PL-Narutowicza/inputfolder/usp
+PL-Narutowicza OK 456s tapes=2 -> <project>/external/clmu_r9cols/PL-Narutowicza_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/CA-Sunset/inputfolder/usp
+CA-Sunset OK 457s tapes=2 -> <project>/external/clmu_r9cols/CA-Sunset_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/PL-Lipowa/inputfolder/usp
+PL-Lipowa OK 455s tapes=2 -> <project>/external/clmu_r9cols/PL-Lipowa_r9cols.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9cols/US-Baltimore/inputfolder/usp
+US-Baltimore OK 454s tapes=2 -> <project>/external/clmu_r9cols/US-Baltimore_r9cols.nc

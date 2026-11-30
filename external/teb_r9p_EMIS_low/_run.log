@@ -1,0 +1,22 @@
+driver: <project>/external/teb/build/driver  2083c45ecff02227
+CONTROL bit-identical to LWU_base.txt
+SG-TelokKurau06 OK 16079
+FR-Capitole OK 17999
+GR-HECKOR OK 17568
+US-WestPhoenix OK 18312
+AU-Preston OK 22771
+NL-Amsterdam OK 31268
+UK-KingsCollege OK 30576
+UK-Swindon OK 34304
+KR-Ochang OK 37410
+KR-Jungnang OK 39581
+US-Minneapolis1 OK 52454
+FI-Torni OK 52607
+US-Minneapolis2 OK 52454
+FI-Kumpula OK 52607
+JP-Yoyogi OK 70126
+CA-Sunset OK 87695
+US-Baltimore OK 87646
+PL-Narutowicza OK 87694
+PL-Lipowa OK 87694
+DONE 2026-11-30T06:31:02Z

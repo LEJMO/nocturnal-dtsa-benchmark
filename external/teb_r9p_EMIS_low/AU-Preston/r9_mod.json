@@ -1,0 +1,21 @@
+{
+ "site": "AU-Preston",
+ "spec": "EMIS_low",
+ "edits": [
+  {
+   "key": "ZEMIS_ROOF",
+   "old": 0.97,
+   "new": 0.94
+  },
+  {
+   "key": "ZEMIS_WALL",
+   "old": 0.97,
+   "new": 0.94
+  },
+  {
+   "key": "ZEMIS_ROAD",
+   "old": 0.96,
+   "new": 0.9299999999999999
+  }
+ ]
+}

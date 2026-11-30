@@ -1,0 +1,173 @@
+{
+ "AU-Preston": {
+  "native_step_s": 1800,
+  "n": 22772,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 682.3374832881879,
+  "snow_mm_per_yr": 0.0
+ },
+ "CA-Sunset": {
+  "native_step_s": 1800,
+  "n": 87696,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 902.8562328415599,
+  "snow_mm_per_yr": 97.57847339554019
+ },
+ "FI-Kumpula": {
+  "native_step_s": 1800,
+  "n": 52608,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 427.7469108722318,
+  "snow_mm_per_yr": 168.5386349516757
+ },
+ "FI-Torni": {
+  "native_step_s": 1800,
+  "n": 52608,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 427.7469108722318,
+  "snow_mm_per_yr": 168.5386349516757
+ },
+ "FR-Capitole": {
+  "native_step_s": 1800,
+  "n": 18000,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 625.9222686936331,
+  "snow_mm_per_yr": 0.0
+ },
+ "GR-HECKOR": {
+  "native_step_s": 1800,
+  "n": 17569,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 420.2131730428341,
+  "snow_mm_per_yr": 0.0
+ },
+ "JP-Yoyogi": {
+  "native_step_s": 3600,
+  "n": 70127,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 1780.8544156760468,
+  "snow_mm_per_yr": 60.00085809120816
+ },
+ "KR-Jungnang": {
+  "native_step_s": 1800,
+  "n": 39582,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 1117.3284216252737,
+  "snow_mm_per_yr": 21.773231047107796
+ },
+ "KR-Ochang": {
+  "native_step_s": 1800,
+  "n": 37411,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 594.3208425938952,
+  "snow_mm_per_yr": 21.140157249714957
+ },
+ "NL-Amsterdam": {
+  "native_step_s": 1800,
+  "n": 31269,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 869.4247659895722,
+  "snow_mm_per_yr": 4.992427610673728
+ },
+ "PL-Lipowa": {
+  "native_step_s": 3600,
+  "n": 87695,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 399.137481744548,
+  "snow_mm_per_yr": 78.56495753488495
+ },
+ "PL-Narutowicza": {
+  "native_step_s": 3600,
+  "n": 87695,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 399.13745059862964,
+  "snow_mm_per_yr": 78.56495753488495
+ },
+ "SG-TelokKurau06": {
+  "native_step_s": 1800,
+  "n": 16080,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 2777.589967947959,
+  "snow_mm_per_yr": 0.0
+ },
+ "UK-KingsCollege": {
+  "native_step_s": 1800,
+  "n": 30577,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 757.6448603608889,
+  "snow_mm_per_yr": 27.244339465079495
+ },
+ "UK-Swindon": {
+  "native_step_s": 1800,
+  "n": 34305,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 793.1392468171446,
+  "snow_mm_per_yr": 28.547219839140684
+ },
+ "US-Baltimore": {
+  "native_step_s": 3600,
+  "n": 87647,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 1132.6028325211732,
+  "snow_mm_per_yr": 79.30916468377907
+ },
+ "US-Minneapolis1": {
+  "native_step_s": 1800,
+  "n": 52455,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 512.4761206239066,
+  "snow_mm_per_yr": 129.7147678004801
+ },
+ "US-Minneapolis2": {
+  "native_step_s": 1800,
+  "n": 52455,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 512.4761206239066,
+  "snow_mm_per_yr": 129.7147678004801
+ },
+ "US-WestPhoenix": {
+  "native_step_s": 1800,
+  "n": 18313,
+  "tair_echo_maxabs_K": 0.0,
+  "nan_rain": 0,
+  "nan_snow": 0,
+  "rain_mm_per_yr": 106.51714852719466,
+  "snow_mm_per_yr": 0.0
+ }
+}

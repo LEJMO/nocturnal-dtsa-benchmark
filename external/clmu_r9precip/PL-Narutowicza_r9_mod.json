@@ -1,0 +1,12 @@
+{
+ "site": "PL-Narutowicza",
+ "spec": "precip",
+ "surf": {},
+ "forcing": {
+  "native_step_s": 3600,
+  "n_spin": 17520,
+  "old_mm_per_yr_record": 199.56872529931482,
+  "new_mm_per_yr_record": 477.7024081335146,
+  "snow_mm_per_yr": 78.56495753488495
+ }
+}

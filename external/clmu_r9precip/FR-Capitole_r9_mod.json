@@ -1,0 +1,12 @@
+{
+ "site": "FR-Capitole",
+ "spec": "precip",
+ "surf": {},
+ "forcing": {
+  "native_step_s": 1800,
+  "n_spin": 17520,
+  "old_mm_per_yr_record": 625.9222686936331,
+  "new_mm_per_yr_record": 625.9222686936331,
+  "snow_mm_per_yr": 0.0
+ }
+}

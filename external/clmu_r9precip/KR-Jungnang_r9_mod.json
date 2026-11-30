@@ -1,0 +1,12 @@
+{
+ "site": "KR-Jungnang",
+ "spec": "precip",
+ "surf": {},
+ "forcing": {
+  "native_step_s": 1800,
+  "n_spin": 17520,
+  "old_mm_per_yr_record": 1117.3284216252737,
+  "new_mm_per_yr_record": 1139.1016526723815,
+  "snow_mm_per_yr": 21.773231047107796
+ }
+}

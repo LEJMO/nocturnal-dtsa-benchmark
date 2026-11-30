@@ -1,0 +1,43 @@
+{
+  "site": "SG-TelokKurau06",
+  "RUN_STARTDATE": "2005-05-30",
+  "START_TOD": "59400",
+  "STOP_OPTION": "ndays",
+  "STOP_N": "670",
+  "zbot": 20.7,
+  "morphology": {
+    "CANYON_HWR": 0.61,
+    "HT_ROOF": 9.9,
+    "WTLUNIT_ROOF": 0.39,
+    "WTROAD_PERV": 0.24590163934426235,
+    "WIND_HGT_CANYON": 4.95
+  },
+  "n_corpus": 16080,
+  "n_spin": 16080,
+  "n_forcing": 32256,
+  "forcing_span": [
+    "2005-05-30 16:30:00",
+    "2007-04-02 16:00:00"
+  ],
+  "eval_night_notpresp": 3476,
+  "surf_changed": [
+    "LATIXY",
+    "LONGXY",
+    "CANYON_HWR",
+    "HT_ROOF",
+    "WTLUNIT_ROOF",
+    "WTROAD_PERV",
+    "WIND_HGT_CANYON"
+  ],
+  "surf_alldiff": [
+    "LONGXY",
+    "LATIXY",
+    "CANYON_HWR",
+    "HT_ROOF",
+    "WIND_HGT_CANYON",
+    "WTLUNIT_ROOF",
+    "WTROAD_PERV"
+  ],
+  "surf_unexpected": []
+}
+OK surfdata audit: only ['LATIXY', 'LONGXY', 'CANYON_HWR', 'HT_ROOF', 'WTLUNIT_ROOF', 'WTROAD_PERV', 'WIND_HGT_CANYON'] changed vs default

@@ -1,0 +1,12 @@
+{
+ "site": "KR-Ochang",
+ "spec": "precip",
+ "surf": {},
+ "forcing": {
+  "native_step_s": 1800,
+  "n_spin": 17520,
+  "old_mm_per_yr_record": 594.3208425938952,
+  "new_mm_per_yr_record": 615.4609998436102,
+  "snow_mm_per_yr": 21.140157249714957
+ }
+}

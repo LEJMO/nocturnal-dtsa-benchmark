@@ -1,0 +1,12 @@
+{
+ "site": "JP-Yoyogi",
+ "spec": "precip",
+ "surf": {},
+ "forcing": {
+  "native_step_s": 3600,
+  "n_spin": 17520,
+  "old_mm_per_yr_record": 890.433457927217,
+  "new_mm_per_yr_record": 1840.855273767255,
+  "snow_mm_per_yr": 60.00085809120816
+ }
+}

@@ -1,0 +1,13 @@
+[core16         ] TEB   beta 0.228 pct-CI [-0.043  0.6  ] WCR-CI [-0.13, 0.58]  lam_b 0.600 P(b>=lam_b) 0.0248 WCR p_lower 0.0216
+[core16         ] CLMU5 beta 0.182 pct-CI [-0.282  0.683] WCR-CI [-0.4, 0.81]  lam_b 0.600 P(b>=lam_b) 0.0521 WCR p_lower 0.0984
+[core16         ] s_o 1.069 lam_bound 0.600 budgets low=0.877 low_place=-0.552 central=0.414 central_place=-1.015 high=-1.141 high_place=-2.570
+[excl_mpls17    ] TEB   beta 0.239 pct-CI [0.003 0.529] WCR-CI [-0.1, 0.53]  lam_b 0.503 P(b>=lam_b) 0.0321 WCR p_lower 0.0335
+[excl_mpls17    ] CLMU5 beta 0.233 pct-CI [-0.257  0.504] WCR-CI [-0.35, 0.83]  lam_b 0.503 P(b>=lam_b) 0.0252 WCR p_lower 0.0886
+[excl_mpls17    ] s_o 1.847 lam_bound 0.503 budgets low=0.959 low_place=0.495 central=0.804 central_place=0.339 high=0.282 high_place=-0.183
+[all19          ] TEB   beta 0.234 pct-CI [0.07  0.406] WCR-CI [0.02, 0.43]  lam_b 0.630 P(b>=lam_b) 0.0023 WCR p_lower 0.0037
+[all19          ] CLMU5 beta 0.105 pct-CI [-0.308  0.375] WCR-CI [-0.4, 1.11]  lam_b 0.630 P(b>=lam_b) 0.0022 WCR p_lower 0.0778
+[all19          ] s_o 2.016 lam_bound 0.630 budgets low=0.966 low_place=0.487 central=0.840 central_place=0.361 high=0.414 high_place=-0.065
+[all18_mpls_once] TEB   beta 0.236 pct-CI [0.053 0.427] WCR-CI [0.0, 0.44]  lam_b 0.579 P(b>=lam_b) 0.0041 WCR p_lower 0.0072
+[all18_mpls_once] CLMU5 beta 0.156 pct-CI [-0.29   0.376] WCR-CI [-0.34, 0.87]  lam_b 0.579 P(b>=lam_b) 0.0039 WCR p_lower 0.0617
+[all18_mpls_once] s_o 1.946 lam_bound 0.579 budgets low=0.963 low_place=0.495 central=0.826 central_place=0.357 high=0.363 high_place=-0.106
+wrote results/review9_a4_inference.json

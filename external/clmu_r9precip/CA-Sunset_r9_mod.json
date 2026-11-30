@@ -1,0 +1,12 @@
+{
+ "site": "CA-Sunset",
+ "spec": "precip",
+ "surf": {},
+ "forcing": {
+  "native_step_s": 1800,
+  "n_spin": 17520,
+  "old_mm_per_yr_record": 902.8562328415599,
+  "new_mm_per_yr_record": 1000.4347062371,
+  "snow_mm_per_yr": 97.57847339554019
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "site": "UK-KingsCollege",
+ "spec": "precip",
+ "surf": {},
+ "forcing": {
+  "native_step_s": 1800,
+  "n_spin": 17520,
+  "old_mm_per_yr_record": 757.6448603608889,
+  "new_mm_per_yr_record": 784.8891998259684,
+  "snow_mm_per_yr": 27.244339465079495
+ }
+}

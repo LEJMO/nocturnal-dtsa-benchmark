@@ -1,0 +1,43 @@
+{
+  "site": "US-Baltimore",
+  "RUN_STARTDATE": "2001-01-01",
+  "START_TOD": "18000",
+  "STOP_OPTION": "ndays",
+  "STOP_N": "2191",
+  "zbot": 37.2,
+  "morphology": {
+    "CANYON_HWR": 0.11,
+    "HT_ROOF": 5.6,
+    "WTLUNIT_ROOF": 0.16,
+    "WTROAD_PERV": 0.817857142857143,
+    "WIND_HGT_CANYON": 2.8
+  },
+  "n_corpus": 87647,
+  "n_spin": 17520,
+  "n_forcing": 105263,
+  "forcing_span": [
+    "2001-01-01 05:00:00",
+    "2007-01-03 04:00:00"
+  ],
+  "eval_night_notpresp": 37771,
+  "surf_changed": [
+    "LATIXY",
+    "LONGXY",
+    "CANYON_HWR",
+    "HT_ROOF",
+    "WTLUNIT_ROOF",
+    "WTROAD_PERV",
+    "WIND_HGT_CANYON"
+  ],
+  "surf_alldiff": [
+    "LONGXY",
+    "LATIXY",
+    "CANYON_HWR",
+    "HT_ROOF",
+    "WIND_HGT_CANYON",
+    "WTLUNIT_ROOF",
+    "WTROAD_PERV"
+  ],
+  "surf_unexpected": []
+}
+OK surfdata audit: only ['LATIXY', 'LONGXY', 'CANYON_HWR', 'HT_ROOF', 'WTLUNIT_ROOF', 'WTROAD_PERV', 'WIND_HGT_CANYON'] changed vs default

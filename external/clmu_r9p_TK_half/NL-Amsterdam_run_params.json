@@ -1,0 +1,42 @@
+{
+  "site": "NL-Amsterdam",
+  "RUN_STARTDATE": "2018-01-01",
+  "START_TOD": "0",
+  "STOP_OPTION": "ndays",
+  "STOP_N": "1017",
+  "zbot": 40.0,
+  "morphology": {
+    "CANYON_HWR": 0.92,
+    "HT_ROOF": 14.2,
+    "WTLUNIT_ROOF": 0.44,
+    "WTROAD_PERV": 0.5714285714285713,
+    "WIND_HGT_CANYON": 7.1
+  },
+  "n_corpus": 31269,
+  "n_spin": 17520,
+  "n_forcing": 48885,
+  "forcing_span": [
+    "2018-01-01 00:00:00",
+    "2020-10-15 10:00:00"
+  ],
+  "eval_night_notpresp": 10354,
+  "surf_changed": [
+    "LATIXY",
+    "LONGXY",
+    "CANYON_HWR",
+    "HT_ROOF",
+    "WTLUNIT_ROOF",
+    "WTROAD_PERV",
+    "WIND_HGT_CANYON"
+  ],
+  "surf_alldiff": [
+    "LONGXY",
+    "LATIXY",
+    "CANYON_HWR",
+    "HT_ROOF",
+    "WIND_HGT_CANYON",
+    "WTLUNIT_ROOF",
+    "WTROAD_PERV"
+  ],
+  "surf_unexpected": []
+}

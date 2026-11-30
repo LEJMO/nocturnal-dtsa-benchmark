@@ -1,0 +1,42 @@
+{
+  "site": "JP-Yoyogi",
+  "RUN_STARTDATE": "2015-04-01",
+  "START_TOD": "54000",
+  "STOP_OPTION": "ndays",
+  "STOP_N": "1826",
+  "zbot": 52.0,
+  "morphology": {
+    "CANYON_HWR": 1.2,
+    "HT_ROOF": 9.0,
+    "WTLUNIT_ROOF": 0.41,
+    "WTROAD_PERV": 0.13559322033898297,
+    "WIND_HGT_CANYON": 4.5
+  },
+  "n_corpus": 70127,
+  "n_spin": 17520,
+  "n_forcing": 87743,
+  "forcing_span": [
+    "2015-04-01 15:00:00",
+    "2020-04-02 14:00:00"
+  ],
+  "eval_night_notpresp": 29719,
+  "surf_changed": [
+    "LATIXY",
+    "LONGXY",
+    "CANYON_HWR",
+    "HT_ROOF",
+    "WTLUNIT_ROOF",
+    "WTROAD_PERV",
+    "WIND_HGT_CANYON"
+  ],
+  "surf_alldiff": [
+    "LONGXY",
+    "LATIXY",
+    "CANYON_HWR",
+    "HT_ROOF",
+    "WIND_HGT_CANYON",
+    "WTLUNIT_ROOF",
+    "WTROAD_PERV"
+  ],
+  "surf_unexpected": []
+}

@@ -1,0 +1,39 @@
+inputs built: AU-Preston CA-Sunset FI-Kumpula FI-Torni FR-Capitole GR-HECKOR JP-Yoyogi KR-Jungnang KR-Ochang NL-Amsterdam PL-Lipowa PL-Narutowicza SG-TelokKurau06 UK-KingsCollege UK-Swindon US-Baltimore US-Minneapolis1 US-Minneapolis2 US-WestPhoenix 2026-11-30T06:18:53Z
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/SG-TelokKurau06/inputfolder/usp
+SG-TelokKurau06 OK 738s tapes=1 -> <project>/external/clmu_r9precip/SG-TelokKurau06_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/GR-HECKOR/inputfolder/usp
+GR-HECKOR OK 781s tapes=1 -> <project>/external/clmu_r9precip/GR-HECKOR_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/CA-Sunset/inputfolder/usp
+CA-Sunset OK 1367s tapes=1 -> <project>/external/clmu_r9precip/CA-Sunset_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/FR-Capitole/inputfolder/usp
+FR-Capitole OK 815s tapes=1 -> <project>/external/clmu_r9precip/FR-Capitole_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/US-WestPhoenix/inputfolder/usp
+US-WestPhoenix OK 851s tapes=1 -> <project>/external/clmu_r9precip/US-WestPhoenix_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/AU-Preston/inputfolder/usp
+AU-Preston OK 894s tapes=1 -> <project>/external/clmu_r9precip/AU-Preston_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/NL-Amsterdam/inputfolder/usp
+NL-Amsterdam OK 973s tapes=1 -> <project>/external/clmu_r9precip/NL-Amsterdam_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/UK-KingsCollege/inputfolder/usp
+UK-KingsCollege OK 944s tapes=1 -> <project>/external/clmu_r9precip/UK-KingsCollege_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/UK-Swindon/inputfolder/usp
+UK-Swindon OK 1011s tapes=1 -> <project>/external/clmu_r9precip/UK-Swindon_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/KR-Jungnang/inputfolder/usp
+KR-Jungnang OK 1079s tapes=1 -> <project>/external/clmu_r9precip/KR-Jungnang_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/KR-Ochang/inputfolder/usp
+KR-Ochang OK 1048s tapes=1 -> <project>/external/clmu_r9precip/KR-Ochang_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/FI-Kumpula/inputfolder/usp
+FI-Kumpula OK 1223s tapes=1 -> <project>/external/clmu_r9precip/FI-Kumpula_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/FI-Torni/inputfolder/usp
+FI-Torni OK 1192s tapes=1 -> <project>/external/clmu_r9precip/FI-Torni_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/JP-Yoyogi/inputfolder/usp
+JP-Yoyogi OK 1260s tapes=1 -> <project>/external/clmu_r9precip/JP-Yoyogi_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/US-Minneapolis1/inputfolder/usp
+US-Minneapolis1 OK 1168s tapes=1 -> <project>/external/clmu_r9precip/US-Minneapolis1_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/PL-Narutowicza/inputfolder/usp
+PL-Narutowicza OK 1364s tapes=1 -> <project>/external/clmu_r9precip/PL-Narutowicza_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/US-Minneapolis2/inputfolder/usp
+US-Minneapolis2 OK 1138s tapes=1 -> <project>/external/clmu_r9precip/US-Minneapolis2_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/PL-Lipowa/inputfolder/usp
+PL-Lipowa OK 1346s tapes=1 -> <project>/external/clmu_r9precip/PL-Lipowa_r9precip.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9precip/US-Baltimore/inputfolder/usp
+US-Baltimore OK 1323s tapes=1 -> <project>/external/clmu_r9precip/US-Baltimore_r9precip.nc

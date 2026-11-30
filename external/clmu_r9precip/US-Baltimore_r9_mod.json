@@ -1,0 +1,12 @@
+{
+ "site": "US-Baltimore",
+ "spec": "precip",
+ "surf": {},
+ "forcing": {
+  "native_step_s": 3600,
+  "n_spin": 17520,
+  "old_mm_per_yr_record": 566.3269200422687,
+  "new_mm_per_yr_record": 1211.9119972049523,
+  "snow_mm_per_yr": 79.30916468377907
+ }
+}

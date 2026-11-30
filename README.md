@@ -11,9 +11,10 @@ behind
 Release v1.0.0 accompanied an earlier version of the manuscript under the
 working title *An albedo-organized gradient in nocturnal surface–air
 temperature offsets across cities: a flux-tower benchmark for urban canopy
-schemes*. The analysis code, the statistics package and every number are the
-same in both releases; v1.1.0 adds the material listed under
-[Release v1.1.0](#release-v110).
+schemes*. The analysis code, the statistics package and every number carried
+over from v1.0.0 are unchanged; v1.1.0 adds the material listed under
+[Release v1.1.0](#release-v110), and v1.2.0 adds the protocol experiments and
+re-analyses of the GMD manuscript listed under [Release v1.2.0](#release-v120).
 
 The paper derives the nocturnal apparent radiometric surface temperature from
 tower upward and downward longwave radiation at 19 records of the harmonized
@@ -25,9 +26,44 @@ manuscript and its Supplementary Material is produced by the code in this
 repository from `results/paper_stats_v1.json`, which the code also regenerates
 from the observations and the archived model output.
 
-Archived releases: v1.1.0 (this version; its DOI is listed on the concept
+Archived releases: v1.2.0 (this version; its DOI is listed on the concept
 record) and v1.0.0 <https://doi.org/10.5281/zenodo.23205916>; concept DOI for
-all versions: <https://doi.org/10.5281/zenodo.23205915>.
+all versions: <https://doi.org/10.5281/zenodo.23205915>. v1.1.0 exists as a Git
+tag only and was not deposited separately.
+
+## Release v1.2.0
+
+Added to the repository:
+
+* `analysis/review9_2026-11-30/` — scripts, logs and small data files of the
+  protocol experiments and re-analyses (complete observed precipitation for both
+  schemes; site-specific materials of each record's dominant local climate
+  zone, from the LCZ table of Sun et al. (2025) read out of the authors'
+  archived notebook, <https://doi.org/10.5281/zenodo.17983456>; uniform material
+  perturbations at all 19 records; the observation-error budget and the
+  restricted wild cluster bootstrap test; the radiometer-view reconstruction).
+  `r9common.py` holds the shared conventions, which mirror the frozen
+  evaluation scripts; `make_tables_r9.py` and the `fill_text_*.py` scripts write
+  the new tables and every new number of the manuscript text from the result
+  files.
+* `results/review9_*.json` — results of those analyses.
+* `external/teb_rain19/`, `external/teb_r9*/` — TEB namelists and modification
+  logs of each new campaign; `external/clmu_r9*/` — CLM-Urban run parameters,
+  modification logs and build and run logs.
+* `paper/manuscript_gmd/figures/` and `paper/manuscript_gmd/tables/` — figure
+  generators, figures and tables of the GMD manuscript.
+
+Added to the Zenodo record: `model_output_v1.2.0.tar.gz` with its manifest
+(everything of `model_output_v1.1.0.tar.gz` below, plus the TEB outputs and
+driver logs of the new campaigns, the TEB facet outputs read by the view
+reconstruction, and the CLM-Urban history files, surface datasets and
+precipitation-corrected forcing of the new campaigns, including the
+column-output re-run of the baseline), and the unchanged container image.
+
+The CLM-Urban runs were started by `clmu_scheduler.py`, which keeps the host
+below a CPU-share limit and, because `mpirun -np 1` inside every container pins
+its single rank to CPU 0, widens each model process's CPU affinity; neither
+affects the numerics (one MPI rank).
 
 ## Release v1.1.0
 
@@ -43,7 +79,7 @@ Added to the repository:
   `kg1_radiometric.py`, the source of the emissivity-sensitivity numbers and of
   the SUEWS slope quoted in the manuscript.
 
-Added to the Zenodo record as separate files (too large for the repository):
+Prepared for the Zenodo record as separate files (too large for the repository; v1.1.0 was not deposited, and the v1.2.0 files contain these):
 
 * `model_output_v1.1.0.tar.gz` with `model_output_v1.1.0_manifest.json`
   (SHA-256 of every file): CLM-Urban history files of the baseline,
@@ -268,8 +304,8 @@ the paths of the machine the runs were made on; set them to your own.
 Raw model output is large (about 14 GB for all campaigns) and is not part of
 this repository. The subset that the scripts read — enough to regenerate
 `results/review5_constrained.json` and `results/review5_run_provenance.json`
-— is in `model_output_v1.1.0.tar.gz` on the Zenodo record (see
-[Release v1.1.0](#release-v110)).
+— is in `model_output_v1.2.0.tar.gz` on the Zenodo record (see
+[Release v1.2.0](#release-v120)).
 
 ## Changes relative to the research project
 

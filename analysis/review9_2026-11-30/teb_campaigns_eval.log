@@ -1,0 +1,13 @@
+baseline         d +0.00..+0.00 | core sdr 0.642 r +0.355 beta 0.228 CI [-0.043  0.6  ] P(b>=lam) 0.025 mbe +1.84 | all19 beta 0.234 r +0.626
+albedo           d +0.04..+0.95 | core sdr 0.782 r +0.325 beta 0.254 CI [-0.035  0.69 ] P(b>=lam) 0.051 mbe +2.24 | all19 beta 0.272 r +0.603
+precip           d -0.71..-0.10 | core sdr 0.569 r +0.306 beta 0.174 CI [-0.088  0.534] P(b>=lam) 0.013 mbe +1.55 | all19 beta 0.216 r +0.632
+lcz              d -0.77..+0.79 | core sdr 0.751 r +0.526 beta 0.395 CI [0.068 0.806] P(b>=lam) 0.181 mbe +1.98 | all19 beta 0.318 r +0.712
+lcz_alb          d -0.33..+1.52 | core sdr 0.874 r +0.489 beta 0.427 CI [0.079 0.9  ] P(b>=lam) 0.238 mbe +2.32 | all19 beta 0.355 r +0.691
+lcz_alb_precip   d -0.99..+1.12 | core sdr 0.824 r +0.461 beta 0.380 CI [0.035 0.839] P(b>=lam) 0.173 mbe +2.06 | all19 beta 0.329 r +0.679
+probe_TC_half    d -1.19..-0.22 | core sdr 0.549 r +0.488 beta 0.268 CI [0.03 0.6 ] P(b>=lam) 0.025 mbe +1.06 | all19 beta 0.204 r +0.637
+probe_TC_double  d +0.21..+1.15 | core sdr 0.759 r +0.275 beta 0.209 CI [-0.094  0.656] P(b>=lam) 0.038 mbe +2.56 | all19 beta 0.267 r +0.598
+probe_TI_half    d -1.08..-0.17 | core sdr 0.587 r +0.505 beta 0.297 CI [0.037 0.66 ] P(b>=lam) 0.050 mbe +1.25 | all19 beta 0.232 r +0.669
+probe_TI_double  d +0.13..+0.76 | core sdr 0.722 r +0.262 beta 0.189 CI [-0.098  0.601] P(b>=lam) 0.025 mbe +2.28 | all19 beta 0.239 r +0.574
+probe_ROOF_light d -1.50..-0.06 | core sdr 0.624 r +0.494 beta 0.309 CI [-0.037  0.747] P(b>=lam) 0.102 mbe +1.26 | all19 beta 0.229 r +0.635
+probe_EMIS_low   d -0.25..-0.04 | core sdr 0.635 r +0.366 beta 0.232 CI [-0.047  0.601] P(b>=lam) 0.025 mbe +1.66 | all19 beta 0.231 r +0.625
+wrote results/review9_teb_campaigns.json

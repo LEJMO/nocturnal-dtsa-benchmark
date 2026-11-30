@@ -1,0 +1,192 @@
+Traceback (most recent call last):
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/xarray/backends/file_manager.py", line 219, in _acquire_with_cache_info
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/xarray/backends/lru_cache.py", line 56, in __getitem__
+KeyError: [<class 'netCDF4._netCDF4.Dataset'>, ('/root/clmu_work/runs_r9lczalb/US-Minneapolis2/inputfolder/usp/surfdata.nc',), 'a', (('clobber', True), ('diskless', False), ('format', 'NETCDF4'), ('persist', False)), 'a0f81fc5-540a-4945-8127-b2c18b1a044a']
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<project>/analysis/review9_2026-11-30/clmu_run_r9.py", line 36, in <module>
+    out = usp.run(case_name=case, SURF=f"{indir}/surfdata.nc", FORCING=f"{indir}/forcing.nc",
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/usp.py", line 440, in run
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/usp.py", line 151, in check_surf
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/xarray/core/dataset.py", line 2187, in to_netcdf
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/xarray/backends/writers.py", line 422, in to_netcdf
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/xarray/backends/writers.py", line 78, in get_writable_netcdf_store
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/xarray/backends/netCDF4_.py", line 529, in open
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/xarray/backends/netCDF4_.py", line 429, in __init__
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/xarray/backends/netCDF4_.py", line 538, in ds
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/xarray/backends/netCDF4_.py", line 532, in _acquire
+  File "/usr/lib/python3.12/contextlib.py", line 137, in __enter__
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/xarray/backends/file_manager.py", line 207, in acquire_context
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/xarray/backends/file_manager.py", line 225, in _acquire_with_cache_info
+  File "src/netCDF4/_netCDF4.pyx", line 2521, in netCDF4._netCDF4.Dataset.__init__
+  File "src/netCDF4/_netCDF4.pyx", line 2158, in netCDF4._netCDF4._ensure_nc_success
+PermissionError: [Errno 13] Permission denied: '/root/clmu_work/runs_r9lczalb/US-Minneapolis2/inputfolder/usp/surfdata.nc'
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/PL-Narutowicza/inputfolder/usp
+Traceback (most recent call last):
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/clmu.py", line 336, in run_command
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/CA-Sunset/inputfolder/usp
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/clmu.py", line 336, in run_command
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/FI-Torni/inputfolder/usp
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+subprocess.CalledProcessError: Command 'docker run --rm --hostname clmu-app -v /root/clmu_work/runs_r9lczalb/PL-Narutowicza/inputfolder:/p/clmuapp -v /root/clmu_work/runs_r9lczalb/PL-Narutowicza/outputfolder:/p/scratch/CESMDATAROOT/Archive -v /root/clmu_work/runs_r9lczalb/PL-Narutowicza/logfolder:/p/scratch/CESMDATAROOT/CaseOutputs -v /root/clmu_work/runs_r9lczalb/PL-Narutowicza/scriptsfolder:/p/scripts envdes/clmu-app:1.1 bash -c 'export CASESRPITS=/p/project/clm5.0/cime/scripts && export USER=root && export PROJECT=/p/project && export SCRATCH=/p/scratch && export CESMDATAROOT=/p/scratch/CESMDATAROOT && export CSMDATA=/p/scratch/CESMDATAROOT/inputdata && export CASESCRIPT=/p/project/clm5.0/cime/scripts && export OMPI_ALLOW_RUN_AS_ROOT_CONFIRM=1 && export OMPI_ALLOW_RUN_AS_ROOT=1 && cd $CSMDATA && bash /p/clmuapp/usp/usp.sh --ATMDOM_FILE domain.nc --SURF 'surfdata.nc' --FORCING_FILE 'forcing.nc' --case_name /p/scripts/g1_PL_Narutowicza --RUN_STARTDATE '2007-01-01' --START_TOD '0' --hist_type 'GRID' --hist_nhtfrq 1 --hist_mfilt 1000000000 --STOP_OPTION ndays --STOP_N 2192 --START 2007 --END 2013 --RUN_TYPE coldstart --RUN_REFCASE 'None' --RUN_REFDATE 'None' --RUN_REFTOD '00000' --urban_hac 'OFF' '' returned non-zero exit status 125.
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/FI-Kumpula/inputfolder/usp
+Traceback (most recent call last):
+
+Traceback (most recent call last):
+During handling of the above exception, another exception occurred:
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/clmu.py", line 336, in run_command
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/PL-Lipowa/inputfolder/usp
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/US-Minneapolis1/inputfolder/usp
+subprocess.CalledProcessError: Command 'docker run --rm --hostname clmu-app -v /root/clmu_work/runs_r9lczalb/CA-Sunset/inputfolder:/p/clmuapp -v /root/clmu_work/runs_r9lczalb/CA-Sunset/outputfolder:/p/scratch/CESMDATAROOT/Archive -v /root/clmu_work/runs_r9lczalb/CA-Sunset/logfolder:/p/scratch/CESMDATAROOT/CaseOutputs -v /root/clmu_work/runs_r9lczalb/CA-Sunset/scriptsfolder:/p/scripts envdes/clmu-app:1.1 bash -c 'export CASESRPITS=/p/project/clm5.0/cime/scripts && export USER=root && export PROJECT=/p/project && export SCRATCH=/p/scratch && export CESMDATAROOT=/p/scratch/CESMDATAROOT && export CSMDATA=/p/scratch/CESMDATAROOT/inputdata && export CASESCRIPT=/p/project/clm5.0/cime/scripts && export OMPI_ALLOW_RUN_AS_ROOT_CONFIRM=1 && export OMPI_ALLOW_RUN_AS_ROOT=1 && cd $CSMDATA && bash /p/clmuapp/usp/usp.sh --ATMDOM_FILE domain.nc --SURF 'surfdata.nc' --FORCING_FILE 'forcing.nc' --case_name /p/scripts/g1_CA_Sunset --RUN_STARTDATE '2011-01-01' --START_TOD '0' --hist_type 'GRID' --hist_nhtfrq 1 --hist_mfilt 1000000000 --STOP_OPTION ndays --STOP_N 2192 --START 2011 --END 2017 --RUN_TYPE coldstart --RUN_REFCASE 'None' --RUN_REFDATE 'None' --RUN_REFTOD '00000' --urban_hac 'OFF' '' returned non-zero exit status 125.
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/JP-Yoyogi/inputfolder/usp
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/clmu.py", line 336, in run_command
+
+Traceback (most recent call last):
+Traceback (most recent call last):
+
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/clmu.py", line 336, in run_command
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/clmu.py", line 336, in run_command
+During handling of the above exception, another exception occurred:
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/clmu.py", line 336, in run_command
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+  File "<project>/analysis/review9_2026-11-30/clmu_run_r9.py", line 36, in <module>
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+subprocess.CalledProcessError: Command 'docker run --rm --hostname clmu-app -v /root/clmu_work/runs_r9lczalb/FI-Torni/inputfolder:/p/clmuapp -v /root/clmu_work/runs_r9lczalb/FI-Torni/outputfolder:/p/scratch/CESMDATAROOT/Archive -v /root/clmu_work/runs_r9lczalb/FI-Torni/logfolder:/p/scratch/CESMDATAROOT/CaseOutputs -v /root/clmu_work/runs_r9lczalb/FI-Torni/scriptsfolder:/p/scripts envdes/clmu-app:1.1 bash -c 'export CASESRPITS=/p/project/clm5.0/cime/scripts && export USER=root && export PROJECT=/p/project && export SCRATCH=/p/scratch && export CESMDATAROOT=/p/scratch/CESMDATAROOT && export CSMDATA=/p/scratch/CESMDATAROOT/inputdata && export CASESCRIPT=/p/project/clm5.0/cime/scripts && export OMPI_ALLOW_RUN_AS_ROOT_CONFIRM=1 && export OMPI_ALLOW_RUN_AS_ROOT=1 && cd $CSMDATA && bash /p/clmuapp/usp/usp.sh --ATMDOM_FILE domain.nc --SURF 'surfdata.nc' --FORCING_FILE 'forcing.nc' --case_name /p/scripts/g1_FI_Torni --RUN_STARTDATE '2009-12-31' --START_TOD '81000' --hist_type 'GRID' --hist_nhtfrq 1 --hist_mfilt 1000000000 --STOP_OPTION ndays --STOP_N 1461 --START 2009 --END 2013 --RUN_TYPE coldstart --RUN_REFCASE 'None' --RUN_REFDATE 'None' --RUN_REFTOD '00000' --urban_hac 'OFF' '' returned non-zero exit status 125.
+subprocess.CalledProcessError: Command 'docker run --rm --hostname clmu-app -v /root/clmu_work/runs_r9lczalb/FI-Kumpula/inputfolder:/p/clmuapp -v /root/clmu_work/runs_r9lczalb/FI-Kumpula/outputfolder:/p/scratch/CESMDATAROOT/Archive -v /root/clmu_work/runs_r9lczalb/FI-Kumpula/logfolder:/p/scratch/CESMDATAROOT/CaseOutputs -v /root/clmu_work/runs_r9lczalb/FI-Kumpula/scriptsfolder:/p/scripts envdes/clmu-app:1.1 bash -c 'export CASESRPITS=/p/project/clm5.0/cime/scripts && export USER=root && export PROJECT=/p/project && export SCRATCH=/p/scratch && export CESMDATAROOT=/p/scratch/CESMDATAROOT && export CSMDATA=/p/scratch/CESMDATAROOT/inputdata && export CASESCRIPT=/p/project/clm5.0/cime/scripts && export OMPI_ALLOW_RUN_AS_ROOT_CONFIRM=1 && export OMPI_ALLOW_RUN_AS_ROOT=1 && cd $CSMDATA && bash /p/clmuapp/usp/usp.sh --ATMDOM_FILE domain.nc --SURF 'surfdata.nc' --FORCING_FILE 'forcing.nc' --case_name /p/scripts/g1_FI_Kumpula --RUN_STARTDATE '2009-12-31' --START_TOD '81000' --hist_type 'GRID' --hist_nhtfrq 1 --hist_mfilt 1000000000 --STOP_OPTION ndays --STOP_N 1461 --START 2009 --END 2013 --RUN_TYPE coldstart --RUN_REFCASE 'None' --RUN_REFDATE 'None' --RUN_REFTOD '00000' --urban_hac 'OFF' '' returned non-zero exit status 125.
+  File "<project>/analysis/review9_2026-11-30/clmu_run_r9.py", line 36, in <module>
+
+
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/US-Baltimore/inputfolder/usp
+During handling of the above exception, another exception occurred:
+During handling of the above exception, another exception occurred:
+subprocess.CalledProcessError: Command 'docker run --rm --hostname clmu-app -v /root/clmu_work/runs_r9lczalb/JP-Yoyogi/inputfolder:/p/clmuapp -v /root/clmu_work/runs_r9lczalb/JP-Yoyogi/outputfolder:/p/scratch/CESMDATAROOT/Archive -v /root/clmu_work/runs_r9lczalb/JP-Yoyogi/logfolder:/p/scratch/CESMDATAROOT/CaseOutputs -v /root/clmu_work/runs_r9lczalb/JP-Yoyogi/scriptsfolder:/p/scripts envdes/clmu-app:1.1 bash -c 'export CASESRPITS=/p/project/clm5.0/cime/scripts && export USER=root && export PROJECT=/p/project && export SCRATCH=/p/scratch && export CESMDATAROOT=/p/scratch/CESMDATAROOT && export CSMDATA=/p/scratch/CESMDATAROOT/inputdata && export CASESCRIPT=/p/project/clm5.0/cime/scripts && export OMPI_ALLOW_RUN_AS_ROOT_CONFIRM=1 && export OMPI_ALLOW_RUN_AS_ROOT=1 && cd $CSMDATA && bash /p/clmuapp/usp/usp.sh --ATMDOM_FILE domain.nc --SURF 'surfdata.nc' --FORCING_FILE 'forcing.nc' --case_name /p/scripts/g1_JP_Yoyogi --RUN_STARTDATE '2015-04-01' --START_TOD '54000' --hist_type 'GRID' --hist_nhtfrq 1 --hist_mfilt 1000000000 --STOP_OPTION ndays --STOP_N 1826 --START 2015 --END 2020 --RUN_TYPE coldstart --RUN_REFCASE 'None' --RUN_REFDATE 'None' --RUN_REFTOD '00000' --urban_hac 'OFF' '' returned non-zero exit status 125.
+subprocess.CalledProcessError: Command 'docker run --rm --hostname clmu-app -v /root/clmu_work/runs_r9lczalb/PL-Lipowa/inputfolder:/p/clmuapp -v /root/clmu_work/runs_r9lczalb/PL-Lipowa/outputfolder:/p/scratch/CESMDATAROOT/Archive -v /root/clmu_work/runs_r9lczalb/PL-Lipowa/logfolder:/p/scratch/CESMDATAROOT/CaseOutputs -v /root/clmu_work/runs_r9lczalb/PL-Lipowa/scriptsfolder:/p/scripts envdes/clmu-app:1.1 bash -c 'export CASESRPITS=/p/project/clm5.0/cime/scripts && export USER=root && export PROJECT=/p/project && export SCRATCH=/p/scratch && export CESMDATAROOT=/p/scratch/CESMDATAROOT && export CSMDATA=/p/scratch/CESMDATAROOT/inputdata && export CASESCRIPT=/p/project/clm5.0/cime/scripts && export OMPI_ALLOW_RUN_AS_ROOT_CONFIRM=1 && export OMPI_ALLOW_RUN_AS_ROOT=1 && cd $CSMDATA && bash /p/clmuapp/usp/usp.sh --ATMDOM_FILE domain.nc --SURF 'surfdata.nc' --FORCING_FILE 'forcing.nc' --case_name /p/scripts/g1_PL_Lipowa --RUN_STARTDATE '2007-01-01' --START_TOD '0' --hist_type 'GRID' --hist_nhtfrq 1 --hist_mfilt 1000000000 --STOP_OPTION ndays --STOP_N 2192 --START 2007 --END 2013 --RUN_TYPE coldstart --RUN_REFCASE 'None' --RUN_REFDATE 'None' --RUN_REFTOD '00000' --urban_hac 'OFF' '' returned non-zero exit status 125.
+Traceback (most recent call last):
+subprocess.CalledProcessError: Command 'docker run --rm --hostname clmu-app -v /root/clmu_work/runs_r9lczalb/US-Minneapolis1/inputfolder:/p/clmuapp -v /root/clmu_work/runs_r9lczalb/US-Minneapolis1/outputfolder:/p/scratch/CESMDATAROOT/Archive -v /root/clmu_work/runs_r9lczalb/US-Minneapolis1/logfolder:/p/scratch/CESMDATAROOT/CaseOutputs -v /root/clmu_work/runs_r9lczalb/US-Minneapolis1/scriptsfolder:/p/scripts envdes/clmu-app:1.1 bash -c 'export CASESRPITS=/p/project/clm5.0/cime/scripts && export USER=root && export PROJECT=/p/project && export SCRATCH=/p/scratch && export CESMDATAROOT=/p/scratch/CESMDATAROOT && export CSMDATA=/p/scratch/CESMDATAROOT/inputdata && export CASESCRIPT=/p/project/clm5.0/cime/scripts && export OMPI_ALLOW_RUN_AS_ROOT_CONFIRM=1 && export OMPI_ALLOW_RUN_AS_ROOT=1 && cd $CSMDATA && bash /p/clmuapp/usp/usp.sh --ATMDOM_FILE domain.nc --SURF 'surfdata.nc' --FORCING_FILE 'forcing.nc' --case_name /p/scripts/g1_US_Minneapolis1 --RUN_STARTDATE '2005-06-01' --START_TOD '64800' --hist_type 'GRID' --hist_nhtfrq 1 --hist_mfilt 1000000000 --STOP_OPTION ndays --STOP_N 1458 --START 2005 --END 2009 --RUN_TYPE coldstart --RUN_REFCASE 'None' --RUN_REFDATE 'None' --RUN_REFTOD '00000' --urban_hac 'OFF' '' returned non-zero exit status 125.
+
+
+
+
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/clmu.py", line 336, in run_command
+
+During handling of the above exception, another exception occurred:
+During handling of the above exception, another exception occurred:
+Traceback (most recent call last):
+Traceback (most recent call last):
+During handling of the above exception, another exception occurred:
+
+
+  File "<project>/analysis/review9_2026-11-30/clmu_run_r9.py", line 36, in <module>
+  File "<project>/analysis/review9_2026-11-30/clmu_run_r9.py", line 36, in <module>
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "<project>/analysis/review9_2026-11-30/clmu_run_r9.py", line 36, in <module>
+  File "<project>/analysis/review9_2026-11-30/clmu_run_r9.py", line 36, in <module>
+  File "<project>/analysis/review9_2026-11-30/clmu_run_r9.py", line 36, in <module>
+subprocess.CalledProcessError: Command 'docker run --rm --hostname clmu-app -v /root/clmu_work/runs_r9lczalb/US-Baltimore/inputfolder:/p/clmuapp -v /root/clmu_work/runs_r9lczalb/US-Baltimore/outputfolder:/p/scratch/CESMDATAROOT/Archive -v /root/clmu_work/runs_r9lczalb/US-Baltimore/logfolder:/p/scratch/CESMDATAROOT/CaseOutputs -v /root/clmu_work/runs_r9lczalb/US-Baltimore/scriptsfolder:/p/scripts envdes/clmu-app:1.1 bash -c 'export CASESRPITS=/p/project/clm5.0/cime/scripts && export USER=root && export PROJECT=/p/project && export SCRATCH=/p/scratch && export CESMDATAROOT=/p/scratch/CESMDATAROOT && export CSMDATA=/p/scratch/CESMDATAROOT/inputdata && export CASESCRIPT=/p/project/clm5.0/cime/scripts && export OMPI_ALLOW_RUN_AS_ROOT_CONFIRM=1 && export OMPI_ALLOW_RUN_AS_ROOT=1 && cd $CSMDATA && bash /p/clmuapp/usp/usp.sh --ATMDOM_FILE domain.nc --SURF 'surfdata.nc' --FORCING_FILE 'forcing.nc' --case_name /p/scripts/g1_US_Baltimore --RUN_STARTDATE '2001-01-01' --START_TOD '18000' --hist_type 'GRID' --hist_nhtfrq 1 --hist_mfilt 1000000000 --STOP_OPTION ndays --STOP_N 2191 --START 2001 --END 2007 --RUN_TYPE coldstart --RUN_REFCASE 'None' --RUN_REFDATE 'None' --RUN_REFTOD '00000' --urban_hac 'OFF' '' returned non-zero exit status 125.
+
+During handling of the above exception, another exception occurred:
+    out = usp.run(case_name=case, SURF=f"{indir}/surfdata.nc", FORCING=f"{indir}/forcing.nc",
+    out = usp.run(case_name=case, SURF=f"{indir}/surfdata.nc", FORCING=f"{indir}/forcing.nc",
+
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/usp.py", line 539, in run
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/usp.py", line 539, in run
+  File "<project>/analysis/review9_2026-11-30/clmu_run_r9.py", line 36, in <module>
+    out = usp.run(case_name=case, SURF=f"{indir}/surfdata.nc", FORCING=f"{indir}/forcing.nc",
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/container.py", line 182, in docker
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/container.py", line 182, in docker
+    out = usp.run(case_name=case, SURF=f"{indir}/surfdata.nc", FORCING=f"{indir}/forcing.nc",
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    out = usp.run(case_name=case, SURF=f"{indir}/surfdata.nc", FORCING=f"{indir}/forcing.nc",
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    out = usp.run(case_name=case, SURF=f"{indir}/surfdata.nc", FORCING=f"{indir}/forcing.nc",
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/usp.py", line 539, in run
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/usp.py", line 539, in run
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/clmu.py", line 359, in run_command
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/clmu.py", line 359, in run_command
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    out = usp.run(case_name=case, SURF=f"{indir}/surfdata.nc", FORCING=f"{indir}/forcing.nc",
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/usp.py", line 539, in run
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/usp.py", line 539, in run
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/container.py", line 182, in docker
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/container.py", line 182, in docker
+OSError: [Errno 5] Input/output error: '/root/clmu_work/runs_r9lczalb/PL-Narutowicza/pyclmuapprun.log'
+OSError: [Errno 5] Input/output error: '/root/clmu_work/runs_r9lczalb/CA-Sunset/pyclmuapprun.log'
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/usp.py", line 539, in run
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/clmu.py", line 359, in run_command
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/container.py", line 182, in docker
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/clmu.py", line 359, in run_command
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/container.py", line 182, in docker
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/container.py", line 182, in docker
+    out = usp.run(case_name=case, SURF=f"{indir}/surfdata.nc", FORCING=f"{indir}/forcing.nc",
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 5] Input/output error: '/root/clmu_work/runs_r9lczalb/FI-Kumpula/pyclmuapprun.log'
+OSError: [Errno 5] Input/output error: '/root/clmu_work/runs_r9lczalb/FI-Torni/pyclmuapprun.log'
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/clmu.py", line 359, in run_command
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/clmu.py", line 359, in run_command
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/clmu.py", line 359, in run_command
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/usp.py", line 539, in run
+OSError: [Errno 5] Input/output error: '/root/clmu_work/runs_r9lczalb/PL-Lipowa/pyclmuapprun.log'
+OSError: [Errno 5] Input/output error: '/root/clmu_work/runs_r9lczalb/JP-Yoyogi/pyclmuapprun.log'
+OSError: [Errno 5] Input/output error: '/root/clmu_work/runs_r9lczalb/US-Minneapolis1/pyclmuapprun.log'
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/container.py", line 182, in docker
+  File "/root/clmu_work/venv/lib/python3.12/site-packages/pyclmuapp/clmu.py", line 359, in run_command
+OSError: [Errno 5] Input/output error: '/root/clmu_work/runs_r9lczalb/US-Baltimore/pyclmuapprun.log'
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/FI-Kumpula/inputfolder/usp
+FI-Kumpula OK 258s tapes=1 -> <project>/external/clmu_r9lczalb/FI-Kumpula_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/FI-Torni/inputfolder/usp
+FI-Torni OK 256s tapes=1 -> <project>/external/clmu_r9lczalb/FI-Torni_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/US-Minneapolis2/inputfolder/usp
+US-Minneapolis2 OK 256s tapes=1 -> <project>/external/clmu_r9lczalb/US-Minneapolis2_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/US-Minneapolis1/inputfolder/usp
+US-Minneapolis1 OK 256s tapes=1 -> <project>/external/clmu_r9lczalb/US-Minneapolis1_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/JP-Yoyogi/inputfolder/usp
+JP-Yoyogi OK 309s tapes=1 -> <project>/external/clmu_r9lczalb/JP-Yoyogi_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/UK-Swindon/inputfolder/usp
+UK-Swindon OK 237s tapes=1 -> <project>/external/clmu_r9lczalb/UK-Swindon_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/PL-Narutowicza/inputfolder/usp
+PL-Narutowicza OK 388s tapes=1 -> <project>/external/clmu_r9lczalb/PL-Narutowicza_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/KR-Ochang/inputfolder/usp
+KR-Ochang OK 288s tapes=1 -> <project>/external/clmu_r9lczalb/KR-Ochang_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/CA-Sunset/inputfolder/usp
+CA-Sunset OK 403s tapes=1 -> <project>/external/clmu_r9lczalb/CA-Sunset_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/PL-Lipowa/inputfolder/usp
+PL-Lipowa OK 400s tapes=1 -> <project>/external/clmu_r9lczalb/PL-Lipowa_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/US-Baltimore/inputfolder/usp
+US-Baltimore OK 368s tapes=1 -> <project>/external/clmu_r9lczalb/US-Baltimore_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/KR-Jungnang/inputfolder/usp
+KR-Jungnang OK 331s tapes=1 -> <project>/external/clmu_r9lczalb/KR-Jungnang_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/AU-Preston/inputfolder/usp
+AU-Preston OK 203s tapes=1 -> <project>/external/clmu_r9lczalb/AU-Preston_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/NL-Amsterdam/inputfolder/usp
+NL-Amsterdam OK 231s tapes=1 -> <project>/external/clmu_r9lczalb/NL-Amsterdam_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/UK-KingsCollege/inputfolder/usp
+UK-KingsCollege OK 229s tapes=1 -> <project>/external/clmu_r9lczalb/UK-KingsCollege_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/US-WestPhoenix/inputfolder/usp
+US-WestPhoenix OK 228s tapes=1 -> <project>/external/clmu_r9lczalb/US-WestPhoenix_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/FR-Capitole/inputfolder/usp
+FR-Capitole OK 227s tapes=1 -> <project>/external/clmu_r9lczalb/FR-Capitole_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/GR-HECKOR/inputfolder/usp
+GR-HECKOR OK 227s tapes=1 -> <project>/external/clmu_r9lczalb/GR-HECKOR_r9lczalb.nc
+Copying the file forcing.nc to the /root/clmu_work/runs_r9lczalb/SG-TelokKurau06/inputfolder/usp
+SG-TelokKurau06 OK 209s tapes=1 -> <project>/external/clmu_r9lczalb/SG-TelokKurau06_r9lczalb.nc

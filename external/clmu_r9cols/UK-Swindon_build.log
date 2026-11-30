@@ -1,0 +1,43 @@
+{
+  "site": "UK-Swindon",
+  "RUN_STARTDATE": "2010-05-11",
+  "START_TOD": "68400",
+  "STOP_OPTION": "ndays",
+  "STOP_N": "1080",
+  "zbot": 12.5,
+  "morphology": {
+    "CANYON_HWR": 0.23,
+    "HT_ROOF": 4.5,
+    "WTLUNIT_ROOF": 0.16,
+    "WTROAD_PERV": 0.6071428571428572,
+    "WIND_HGT_CANYON": 2.25
+  },
+  "n_corpus": 34305,
+  "n_spin": 17520,
+  "n_forcing": 51921,
+  "forcing_span": [
+    "2010-05-11 19:00:00",
+    "2013-04-27 11:00:00"
+  ],
+  "eval_night_notpresp": 12859,
+  "surf_changed": [
+    "LATIXY",
+    "LONGXY",
+    "CANYON_HWR",
+    "HT_ROOF",
+    "WTLUNIT_ROOF",
+    "WTROAD_PERV",
+    "WIND_HGT_CANYON"
+  ],
+  "surf_alldiff": [
+    "LONGXY",
+    "LATIXY",
+    "CANYON_HWR",
+    "HT_ROOF",
+    "WIND_HGT_CANYON",
+    "WTLUNIT_ROOF",
+    "WTROAD_PERV"
+  ],
+  "surf_unexpected": []
+}
+OK surfdata audit: only ['LATIXY', 'LONGXY', 'CANYON_HWR', 'HT_ROOF', 'WTLUNIT_ROOF', 'WTROAD_PERV', 'WIND_HGT_CANYON'] changed vs default

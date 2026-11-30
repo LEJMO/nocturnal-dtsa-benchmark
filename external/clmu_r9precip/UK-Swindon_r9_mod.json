@@ -1,0 +1,12 @@
+{
+ "site": "UK-Swindon",
+ "spec": "precip",
+ "surf": {},
+ "forcing": {
+  "native_step_s": 1800,
+  "n_spin": 17520,
+  "old_mm_per_yr_record": 793.1392468171446,
+  "new_mm_per_yr_record": 821.6864666562852,
+  "snow_mm_per_yr": 28.547219839140684
+ }
+}
