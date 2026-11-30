@@ -1,0 +1,17 @@
+# kg1_radiometric.py re-run 2026-11-30 (project copy at 투고가능성평가/재검증_2026-08/scripts/; differs from the archived release copy only in how ROOT and sys.path are set). Source of the emissivity numbers in the GMD manuscript Sects. 3.1 and 4.1 and of the SUEWS slope in Supplement Sect. S2.
+=== KG1(a) EPS SWEEP on OBS dTsa (19 sites) ===
+  eps span_min span_max  r_albedo        p
+ 0.90    -2.51    +6.59    -0.786   0.0001
+ 0.93    -2.83    +6.30    -0.791   0.0001
+ 0.95    -3.04    +6.12    -0.793   0.0001
+ 0.97    -3.25    +5.94    -0.796   0.0000
+ 0.99    -3.44    +5.77    -0.798   0.0000
+
+=== KG1(b) ADVERSARIAL per-site eps (0.90..0.98 assigned by albedo rank) ===
+  eps INCREASES with albedo       : span -3.34..+6.59  r_albedo -0.829 (p=0.0000)
+  eps DECREASES with albedo       : span -2.56..+5.85  r_albedo -0.740 (p=0.0003)
+
+=== KG1(c) MODEL dTsa via IDENTICAL inversion (eps=0.95) ===
+TEB   (n=19): slope=+0.234 r=+0.63  model span +0.72..+3.19 vs obs -3.04..+6.12
+CLMU5 (n=19): slope=+0.105 r=+0.24  model span -2.75..+0.71
+SUEWS-OHM (n=6): slope=+1.281 r=+0.72  model span -9.96..+4.10

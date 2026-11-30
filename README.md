@@ -3,9 +3,17 @@
 Analysis code, model-run configurations and the complete statistics package
 behind
 
-> Lee, J. and Kang, J. (2026). *An albedo-organized gradient in nocturnal
-> surface–air temperature offsets across cities: a flux-tower benchmark for
-> urban canopy schemes.* Submitted to *Urban Climate*.
+> Lee, J. and Kang, J. (2026). *A cross-city flux-tower benchmark for nocturnal
+> surface–air temperature offsets in urban canopy models: application to TEB
+> v4.1.2 and CLM5.0.* Submitted to *Geoscientific Model Development*
+> (manuscript type: methods for assessment of models).
+
+Release v1.0.0 accompanied an earlier version of the manuscript under the
+working title *An albedo-organized gradient in nocturnal surface–air
+temperature offsets across cities: a flux-tower benchmark for urban canopy
+schemes*. The analysis code, the statistics package and every number are the
+same in both releases; v1.1.0 adds the material listed under
+[Release v1.1.0](#release-v110).
 
 The paper derives the nocturnal apparent radiometric surface temperature from
 tower upward and downward longwave radiation at 19 records of the harmonized
@@ -17,8 +25,41 @@ manuscript and its Supplementary Material is produced by the code in this
 repository from `results/paper_stats_v1.json`, which the code also regenerates
 from the observations and the archived model output.
 
-Archived release v1.0.0: <https://doi.org/10.5281/zenodo.23205916>
-(concept DOI for all versions: <https://doi.org/10.5281/zenodo.23205915>).
+Archived releases: v1.1.0 (this version; its DOI is listed on the concept
+record) and v1.0.0 <https://doi.org/10.5281/zenodo.23205916>; concept DOI for
+all versions: <https://doi.org/10.5281/zenodo.23205915>.
+
+## Release v1.1.0
+
+Added to the repository:
+
+* `external/clmu_inputs/<SITE>/` — the CLM-Urban surface dataset, domain file
+  and run parameters actually used for each of the 19 records (v1.0.0 shipped
+  them for six records under `external/clmu_g1/`);
+* `external/suews_g1/` — configuration and scripts of the auxiliary SUEWS runs
+  at the six gate records, reported in Supplement Sect. S2 and not part of the
+  evaluation;
+* `results/kg1_radiometric_rerun_2026-11-30.txt` — re-run output of
+  `kg1_radiometric.py`, the source of the emissivity-sensitivity numbers and of
+  the SUEWS slope quoted in the manuscript.
+
+Added to the Zenodo record as separate files (too large for the repository):
+
+* `model_output_v1.1.0.tar.gz` with `model_output_v1.1.0_manifest.json`
+  (SHA-256 of every file): CLM-Urban history files of the baseline,
+  albedo-constrained and spin-up campaigns at all 19 records with their run
+  logs; the CLM-Urban inputs including forcing; the TEB albedo-constrained and
+  spin-up outputs the analysis reads, with namelists and driver logs; the TEB
+  baseline shortwave and emissivity outputs; the TEB material-probe outputs;
+  and the SUEWS outputs. Unpacked at the repository root it fills the
+  `external/` paths that the Level 3 scripts read.
+* `clmu-app_1.1_docker-image.tar.gz` — `docker save` of the container image
+  `envdes/clmu-app:1.1` (image digest
+  `sha256:16c21b0276a4c865fe32a63ced28470c459f993d69459aa6186bf34bf362482a`;
+  load with `docker load -i`). Its CLM source tree is identical to CTSM tag
+  `release-clm5.0.37` (<https://doi.org/10.5281/zenodo.11176755>). The image
+  is redistributed unchanged for archival; it was built by the pyclmuapp
+  authors (<https://doi.org/10.5281/zenodo.15464059>).
 Software citation: `CITATION.cff`.
 
 ## Contents
@@ -225,8 +266,10 @@ the `clmu_wsl_work` copies, and `W=/root/clmu_work` in the shell scripts, are
 the paths of the machine the runs were made on; set them to your own.
 
 Raw model output is large (about 14 GB for all campaigns) and is not part of
-this repository; the files the analysis reads from it are shipped as listed
-under Level 2.
+this repository. The subset that the scripts read — enough to regenerate
+`results/review5_constrained.json` and `results/review5_run_provenance.json`
+— is in `model_output_v1.1.0.tar.gz` on the Zenodo record (see
+[Release v1.1.0](#release-v110)).
 
 ## Changes relative to the research project
 
@@ -249,8 +292,9 @@ edits are limited to:
 ## Not included
 
 The Urban-PLUMBER observations and the derived corpus (CC-BY-4.0; obtain from
-Zenodo), the TEB source (CeCILL v2.1; obtain from its archive), the CLM-Urban
-container, raw model output, and the manuscript source.
+Zenodo), the TEB source (CeCILL v2.1; obtain from its archive) and the
+manuscript source. The CLM-Urban container and the model output are on the
+Zenodo record, not in the repository.
 
 ## License and citation
 

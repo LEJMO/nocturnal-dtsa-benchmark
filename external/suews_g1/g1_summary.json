@@ -1,0 +1,111 @@
+{
+  "gate": "G1",
+  "instrument": "SUEWS",
+  "supy_version": "2026.6.5",
+  "config": {
+    "netradiationmethod": 3,
+    "storageheatmethod": 1,
+    "emissionsmethod": 0,
+    "QF": "OFF",
+    "snowuse": 0,
+    "timezone": 0.0,
+    "eps_recon": 0.95
+  },
+  "lup_primary": "facet_emission_sum",
+  "sites": {
+    "US-Minneapolis1": {
+      "TEB_bias": 18.74,
+      "lwup_bias_facet_emission_sum": [
+        -12.888344757782342,
+        19723
+      ],
+      "lwup_bias_facet_singleTs": -12.83323373997245,
+      "lwup_bias_bulk_void": 13.979896932006168,
+      "lwup_bias_packaged_NARP_void": 14.282300300422047,
+      "qh_bias": 2.859286729521864,
+      "n_night": 19723,
+      "noct_Tsurf_bulk_minus_Tair": 0.00025175625948696214,
+      "noct_Ts_facet_minus_Tair": -6.484155871098771
+    },
+    "US-Minneapolis2": {
+      "TEB_bias": 18.78,
+      "lwup_bias_facet_emission_sum": [
+        -19.900304469247452,
+        19723
+      ],
+      "lwup_bias_facet_singleTs": -19.676974126145456,
+      "lwup_bias_bulk_void": 13.979874523649626,
+      "lwup_bias_packaged_NARP_void": 13.836714480691551,
+      "qh_bias": 6.1269001502585425,
+      "n_night": 19723,
+      "noct_Tsurf_bulk_minus_Tair": 0.0002469377230892377,
+      "noct_Ts_facet_minus_Tair": -8.194925288498181
+    },
+    "KR-Ochang": {
+      "TEB_bias": 21.48,
+      "lwup_bias_facet_emission_sum": [
+        6.332736724970559,
+        12995
+      ],
+      "lwup_bias_facet_singleTs": 6.7019274821547254,
+      "lwup_bias_bulk_void": 10.319971431039969,
+      "lwup_bias_packaged_NARP_void": 10.748994420478821,
+      "qh_bias": 4.473545201548773,
+      "n_night": 12995,
+      "noct_Tsurf_bulk_minus_Tair": 0.0001982248869319308,
+      "noct_Ts_facet_minus_Tair": -0.9730326800427161
+    },
+    "US-WestPhoenix": {
+      "TEB_bias": 18.26,
+      "lwup_bias_facet_emission_sum": [
+        -45.85274349841073,
+        4701
+      ],
+      "lwup_bias_facet_singleTs": -45.39628577667279,
+      "lwup_bias_bulk_void": 7.296550813773766,
+      "lwup_bias_packaged_NARP_void": 6.253731433105659,
+      "qh_bias": -9.747516269605784,
+      "n_night": 4701,
+      "noct_Tsurf_bulk_minus_Tair": 2.6390927238384066e-05,
+      "noct_Ts_facet_minus_Tair": -9.957190318030271
+    },
+    "PL-Lipowa": {
+      "TEB_bias": -14.51,
+      "lwup_bias_facet_emission_sum": [
+        -10.52565683646783,
+        34463
+      ],
+      "lwup_bias_facet_singleTs": -10.087480522158497,
+      "lwup_bias_bulk_void": -30.242168417624157,
+      "lwup_bias_packaged_NARP_void": -31.375756793741886,
+      "qh_bias": 13.993893928325846,
+      "n_night": 34463,
+      "noct_Tsurf_bulk_minus_Tair": 0.0002557636717360212,
+      "noct_Ts_facet_minus_Tair": 4.059240803343034
+    },
+    "FR-Capitole": {
+      "TEB_bias": 2.63,
+      "lwup_bias_facet_emission_sum": [
+        17.812683989504958,
+        4086
+      ],
+      "lwup_bias_facet_singleTs": 19.64029216566731,
+      "lwup_bias_bulk_void": -2.3222308004232657,
+      "lwup_bias_packaged_NARP_void": -2.217816003026845,
+      "qh_bias": -15.756028558044218,
+      "n_night": 4086,
+      "noct_Tsurf_bulk_minus_Tair": 0.00018860286863947562,
+      "noct_Ts_facet_minus_Tair": 4.095033773143292
+    }
+  },
+  "concordance": {
+    "facet_emission_sum": {
+      "sign_concordance": "2/5",
+      "pearson_r": -0.262
+    },
+    "packaged_NARP_void": {
+      "sign_concordance": "5/5",
+      "pearson_r": 0.969
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "supy_version": "2026.6.5",
+  "netradiationmethod": 3,
+  "storageheatmethod": 1,
+  "emissionsmethod": 0,
+  "qf": "OFF (qf=0, identical)",
+  "snowuse": 0,
+  "eps_recon": 0.95,
+  "primary_surface_temp": "facet",
+  "sfr_surf": [
+    0.337,
+    0.13300000000000003,
+    0.0,
+    0.18400000000000002,
+    0.3330000000000001,
+    0.013000000000000001,
+    0.0
+  ],
+  "emis_surf": [
+    0.95,
+    0.91,
+    0.98,
+    0.98,
+    0.93,
+    0.94,
+    0.95
+  ],
+  "site_specific": {
+    "lat": 36.7197,
+    "lon": 127.4344,
+    "alt": 60.0,
+    "z": 19.0,
+    "timezone": 0.0,
+    "bldgh": 7.384,
+    "treeh": 7.5,
+    "land_cover": {
+      "paved": 0.337,
+      "bldgs": 0.13300000000000003,
+      "evetr": 0.0,
+      "dectr": 0.18400000000000002,
+      "grass": 0.3330000000000001,
+      "bsoil": 0.013000000000000001,
+      "water": 0.0
+    }
+  },
+  "alignment": "SUEWS output END-of-interval, aligned by timestamp equality to corpus steps (no TEB row-offset)",
+  "spinup": "1 recycled year prepended and discarded (whole record recycled once if <1yr)"
+}

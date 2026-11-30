@@ -1,0 +1,363 @@
+{
+ "release": "v1.1.0",
+ "relative_to": "v1.0.0",
+ "note": "Files added or changed in v1.1.0. Code, statistics package and all numbers are unchanged; RELEASE_MANIFEST.json still describes the v1.0.0 file set.",
+ "files": [
+  {
+   "path": "external/clmu_inputs/AU-Preston/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "936c55bcd2b35ad880cc2d443646f53035b65e7918e1272eaa82ad5bcefd7bfc"
+  },
+  {
+   "path": "external/clmu_inputs/AU-Preston/domain.nc",
+   "bytes": 18741,
+   "sha256": "873c83cbd0a7cce76c893cd59fbe1e6b8161f359edc11d5b07387498ded86f1e"
+  },
+  {
+   "path": "external/clmu_inputs/AU-Preston/run_params.json",
+   "bytes": 794,
+   "sha256": "6d5d7f7919c69f1fe41091214dcd3cf0fde907a0d532125ba0ecb74e51b7bf52"
+  },
+  {
+   "path": "external/clmu_inputs/CA-Sunset/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "7bd77cbc321db17f4509c84edc580c77f65a42138779c29c832aed1e72a482ea"
+  },
+  {
+   "path": "external/clmu_inputs/CA-Sunset/domain.nc",
+   "bytes": 18741,
+   "sha256": "1a6a77c845c5c5006f88122a1efb54e3eed68d042e3cd556014ad1336d0c5239"
+  },
+  {
+   "path": "external/clmu_inputs/CA-Sunset/run_params.json",
+   "bytes": 792,
+   "sha256": "9fb084a70d02c640880b9ba8c7baff8d8520a183aa9b5558148e8b7309ba1fc3"
+  },
+  {
+   "path": "external/clmu_inputs/FI-Kumpula/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "5604a7251dff07108e646b325ed92361be98c8fe83e56c1ba22e6454c433f3e3"
+  },
+  {
+   "path": "external/clmu_inputs/FI-Kumpula/domain.nc",
+   "bytes": 18741,
+   "sha256": "4d6ddbbe4411f617fb710764ebe178eb605fab5ca234c66d2beedc317d2ac9ed"
+  },
+  {
+   "path": "external/clmu_inputs/FI-Kumpula/run_params.json",
+   "bytes": 795,
+   "sha256": "b9161c65c8d0c38c0427543cc6889b9b2a0a96a5f8e9ce3dc913c8bb47e41ccf"
+  },
+  {
+   "path": "external/clmu_inputs/FI-Torni/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "96ec5222bcd630df4792dfd7ceaf76ebae33173e42e4d9f0240e8fecb7c0710b"
+  },
+  {
+   "path": "external/clmu_inputs/FI-Torni/domain.nc",
+   "bytes": 18741,
+   "sha256": "9c1b66774490568d84228cbb7feb692f61597c4930152ab2a377c3f291e6e629"
+  },
+  {
+   "path": "external/clmu_inputs/FI-Torni/run_params.json",
+   "bytes": 795,
+   "sha256": "84ce05d35430a48badfec1bfcd46e8d3d9f89b15227538f10fd960253feb4a3c"
+  },
+  {
+   "path": "external/clmu_inputs/FR-Capitole/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "cf735e75e2495d8ab28fe3ef01cc8f723149223453dbd09b259fec7429d771b0"
+  },
+  {
+   "path": "external/clmu_inputs/FR-Capitole/domain.nc",
+   "bytes": 18741,
+   "sha256": "03cd03d406dd8242e201598a18d108f297626d055f443c9681e2e39e390ebfe6"
+  },
+  {
+   "path": "external/clmu_inputs/FR-Capitole/run_params.json",
+   "bytes": 758,
+   "sha256": "f8daabcb5831a43985f58b8367b5626fbd802b08ac830eb06543e92d6787ea6e"
+  },
+  {
+   "path": "external/clmu_inputs/GR-HECKOR/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "adeb0fe7d30eb6d4030f5151354b6402c1c44f787ffc7d14bde0802791e11be2"
+  },
+  {
+   "path": "external/clmu_inputs/GR-HECKOR/domain.nc",
+   "bytes": 18741,
+   "sha256": "4dffea45ee885ff11d717d23b00d1c2734ca92f0265f6f315f10f88bddbc674e"
+  },
+  {
+   "path": "external/clmu_inputs/GR-HECKOR/run_params.json",
+   "bytes": 797,
+   "sha256": "56987143c3ab4b0a10337ae0968058eabc163f388cbfaf05c1173dfd4ca54bb0"
+  },
+  {
+   "path": "external/clmu_inputs/JP-Yoyogi/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "c5d499c629e0958e3155a2370e2d75aa9d4f53b07e9237fe34551b84e75c3105"
+  },
+  {
+   "path": "external/clmu_inputs/JP-Yoyogi/domain.nc",
+   "bytes": 18741,
+   "sha256": "a037b84713026b37f796f6cd896efe0af298d170bb0fc21f5eb2aa06d96f1c80"
+  },
+  {
+   "path": "external/clmu_inputs/JP-Yoyogi/run_params.json",
+   "bytes": 794,
+   "sha256": "51b4abb3dd0e65073a3616e6aaa186f11fc7b55fdf69e0828bfef16e05c19156"
+  },
+  {
+   "path": "external/clmu_inputs/KR-Jungnang/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "74beb959db2207854e917e0b01a02e8eccabd61ab3d3c9aae5f15f27f5d4bc72"
+  },
+  {
+   "path": "external/clmu_inputs/KR-Jungnang/domain.nc",
+   "bytes": 18741,
+   "sha256": "633067482c46a04df39a12639f2d1cbcfce2230d708067f0fb4deadd93e025ef"
+  },
+  {
+   "path": "external/clmu_inputs/KR-Jungnang/run_params.json",
+   "bytes": 801,
+   "sha256": "414443b4fe7c427f1cb231f7669c616fee0000505bfd466a27228ef9886d65c8"
+  },
+  {
+   "path": "external/clmu_inputs/KR-Ochang/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "7e780a6d56514d1924822922ee14a8bf473bfea34348ca4a72b80d7084429dfd"
+  },
+  {
+   "path": "external/clmu_inputs/KR-Ochang/domain.nc",
+   "bytes": 18741,
+   "sha256": "9c1494101dced9a5c298593fafa2b2556fbd831008bf3a558db50d439989a606"
+  },
+  {
+   "path": "external/clmu_inputs/KR-Ochang/run_params.json",
+   "bytes": 799,
+   "sha256": "dad8df454b730f17166adb59c4c9521db6dd5fee87a954d6ee4b59bbd38d4592"
+  },
+  {
+   "path": "external/clmu_inputs/NL-Amsterdam/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "6d74aff2bc7bf41568778e5e60e4bea575ad0ccf111efdaeb78757c7d8032104"
+  },
+  {
+   "path": "external/clmu_inputs/NL-Amsterdam/domain.nc",
+   "bytes": 18741,
+   "sha256": "82dc82708fb06e82422960dc10160e6e51dad87436d59eeb9185401536fe8350"
+  },
+  {
+   "path": "external/clmu_inputs/NL-Amsterdam/run_params.json",
+   "bytes": 794,
+   "sha256": "360705653028c0b83e660c69764a2034bfe4bef329fab0284842e5ba0bc964a0"
+  },
+  {
+   "path": "external/clmu_inputs/PL-Lipowa/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "08cd079aae6abe6f942caa21ab49ac67e825920a50f573ad2a7376b374bf6a3c"
+  },
+  {
+   "path": "external/clmu_inputs/PL-Lipowa/domain.nc",
+   "bytes": 18741,
+   "sha256": "fa5732462683ff3b2ac2a4a4ee583d499c8de2294b13fded0a54c12e32ddeffd"
+  },
+  {
+   "path": "external/clmu_inputs/PL-Lipowa/run_params.json",
+   "bytes": 774,
+   "sha256": "31a5eab027a4e10a80b58d2402599a975788f1f361d2a82d18483b4ffb072f73"
+  },
+  {
+   "path": "external/clmu_inputs/PL-Narutowicza/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "547a878504ddf6a46326a709d5150440d31e6878bf55574b6e5c516c879c0d69"
+  },
+  {
+   "path": "external/clmu_inputs/PL-Narutowicza/domain.nc",
+   "bytes": 18741,
+   "sha256": "8789c1b7432ea3b4df843314d3db11cd84187147a9a7256576030f690b0227ef"
+  },
+  {
+   "path": "external/clmu_inputs/PL-Narutowicza/run_params.json",
+   "bytes": 780,
+   "sha256": "89f156905532b051a62350de5840f48fceb58207bfe105684dd8de1f33113fb9"
+  },
+  {
+   "path": "external/clmu_inputs/SG-TelokKurau06/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "ce196a7adf2e0e39a0fef29d7f6dd58ae63836789058776f14daa416e1764d7a"
+  },
+  {
+   "path": "external/clmu_inputs/SG-TelokKurau06/domain.nc",
+   "bytes": 18741,
+   "sha256": "fb0260f76b541b29fdad1af23d6b69f09f87054fedb8268d3fe596c109e5a539"
+  },
+  {
+   "path": "external/clmu_inputs/SG-TelokKurau06/run_params.json",
+   "bytes": 800,
+   "sha256": "2b9bea525ae83fcff8a5b903fd816d892aa40cfd3ba44fa5a48c39c7e05cd70f"
+  },
+  {
+   "path": "external/clmu_inputs/UK-KingsCollege/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "3301a195a75f284388243d8b16d453072caa69ab645336eafa84b35f0db8496d"
+  },
+  {
+   "path": "external/clmu_inputs/UK-KingsCollege/domain.nc",
+   "bytes": 18741,
+   "sha256": "293174684a181502277f25bc623f2dbce942345db3db31ac7284b27bda23661f"
+  },
+  {
+   "path": "external/clmu_inputs/UK-KingsCollege/run_params.json",
+   "bytes": 784,
+   "sha256": "8de3b60b10fe5e32a94dc50ce82b360807eac79fa5417979db425b6c748f0c67"
+  },
+  {
+   "path": "external/clmu_inputs/UK-Swindon/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "62c15c03f4f5fb9c73fe07ca81bbdfef3021c7f8747d3be1db547b3a3ad7e137"
+  },
+  {
+   "path": "external/clmu_inputs/UK-Swindon/domain.nc",
+   "bytes": 18741,
+   "sha256": "4cc68192381a060aebcb06c8effe62f9bb9ffa2ddf1b5a8ffcc31c14fdb2a71f"
+  },
+  {
+   "path": "external/clmu_inputs/UK-Swindon/run_params.json",
+   "bytes": 796,
+   "sha256": "585d2e93162cf763bbce16c6348ec8470017580ddf9e0e1f8b59737e39bd260c"
+  },
+  {
+   "path": "external/clmu_inputs/US-Baltimore/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "dedbc1edfe8c4018c1e90c89709ceec4d1264f49b0714e5bf13b5e4b0d8d4992"
+  },
+  {
+   "path": "external/clmu_inputs/US-Baltimore/domain.nc",
+   "bytes": 18741,
+   "sha256": "c32dae75d3c0df74c638d346f0f75b23ae40f50883358946406839b34418f4e8"
+  },
+  {
+   "path": "external/clmu_inputs/US-Baltimore/run_params.json",
+   "bytes": 797,
+   "sha256": "1976b8473819458c409b2f8f9e6bf86c553958fe88c03dd84be5008c1020c814"
+  },
+  {
+   "path": "external/clmu_inputs/US-Minneapolis1/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "cf15116569b2da4a6840bda6e7f6a5fdb8d2d5cf0272eb6f1e9006c0f11cc927"
+  },
+  {
+   "path": "external/clmu_inputs/US-Minneapolis1/domain.nc",
+   "bytes": 18741,
+   "sha256": "e530265b3203f5a2cf15a6e17cb3e167f26860a5b0b2426e81bc75a160df88dd"
+  },
+  {
+   "path": "external/clmu_inputs/US-Minneapolis1/run_params.json",
+   "bytes": 803,
+   "sha256": "9db0c0844b6885a9e7407f72ee8c6e2c3df0c34b925fa615a7bf85f681d2f4b6"
+  },
+  {
+   "path": "external/clmu_inputs/US-Minneapolis2/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "934c63fa286e7e9c4ad47c7281f958c74d9101d03654c7d4a59631a21c3db920"
+  },
+  {
+   "path": "external/clmu_inputs/US-Minneapolis2/domain.nc",
+   "bytes": 18741,
+   "sha256": "e530265b3203f5a2cf15a6e17cb3e167f26860a5b0b2426e81bc75a160df88dd"
+  },
+  {
+   "path": "external/clmu_inputs/US-Minneapolis2/run_params.json",
+   "bytes": 803,
+   "sha256": "5a20aedeeb1900d564da030ff70c5be20093775919fff90d109b6ec29160e8e7"
+  },
+  {
+   "path": "external/clmu_inputs/US-WestPhoenix/surfdata.nc",
+   "bytes": 113258,
+   "sha256": "93c5afd26f8c4801bb93dac18cb17dfea76f0f54d3247a6bd85ad15f4ed808d0"
+  },
+  {
+   "path": "external/clmu_inputs/US-WestPhoenix/domain.nc",
+   "bytes": 18741,
+   "sha256": "312d6575e14ba41d815e2defed170b56d64c7ceb273f9f3706f7a4c997ba3ad4"
+  },
+  {
+   "path": "external/clmu_inputs/US-WestPhoenix/run_params.json",
+   "bytes": 797,
+   "sha256": "98b7425fa15cf0210f47551699fa021852aa68ac5cec8df9ce46f670bd42a8d7"
+  },
+  {
+   "path": "external/suews_g1/g1_driver.py",
+   "bytes": 7051,
+   "sha256": "28840b1fcef67b1e59b008bcf9b210eabc7b5df3fb2154fc19aa714deac36163"
+  },
+  {
+   "path": "external/suews_g1/g1_pipeline.py",
+   "bytes": 6299,
+   "sha256": "0342baada6c01b230f8da6d754090fc0be75cac4678a10a851f7bdb4f7500a91"
+  },
+  {
+   "path": "external/suews_g1/g1_post.py",
+   "bytes": 4375,
+   "sha256": "b518fe9060cfaca518ea8adb4f456955d599d31fd6852747a83c277f373e6452"
+  },
+  {
+   "path": "external/suews_g1/g1_run.py",
+   "bytes": 5678,
+   "sha256": "ad6ccad5d1c7e58b7be29606c7b47b77cc7f4a4a9ecec05fc7621ceb66a82b45"
+  },
+  {
+   "path": "external/suews_g1/g1_summary.json",
+   "bytes": 3504,
+   "sha256": "87f922e1c7724111159a3402e555e8e424fa6624936eb7c0cf201972e9981236"
+  },
+  {
+   "path": "external/suews_g1/FR-Capitole/config.json",
+   "bytes": 972,
+   "sha256": "c2ad3eb3a01a3011f3c4de5a3573239ed7a8114dd74bff374d5395b22ce33158"
+  },
+  {
+   "path": "external/suews_g1/KR-Ochang/config.json",
+   "bytes": 1096,
+   "sha256": "a8032a68b3bb1aa2939f8ac3d22c4480ba0de98beaa4d9441f281e7028015f88"
+  },
+  {
+   "path": "external/suews_g1/PL-Lipowa/config.json",
+   "bytes": 1002,
+   "sha256": "4433ded0233e7cea7adcb2b8d2ebb7a46d7932696e1a9d1829347a2674616fcb"
+  },
+  {
+   "path": "external/suews_g1/US-Minneapolis1/config.json",
+   "bytes": 976,
+   "sha256": "32b4bbea8a55fcb011441022950b069bb7dc41d5aadb69bc23c1e30b7766c7d8"
+  },
+  {
+   "path": "external/suews_g1/US-Minneapolis2/config.json",
+   "bytes": 974,
+   "sha256": "beffa99ce4192f9d30c990facdcc2b23be5d6fe0a412940a7635de75c10e95c8"
+  },
+  {
+   "path": "external/suews_g1/US-WestPhoenix/config.json",
+   "bytes": 1002,
+   "sha256": "154073f590410c622b19baa92fa0ab49d24725f6eb6d7ec29e72e312c382ae28"
+  },
+  {
+   "path": "results/kg1_radiometric_rerun_2026-11-30.txt",
+   "bytes": 1119,
+   "sha256": "b16987b12c2598b129e80d6c4e46344576608e91d61fa998295763bb70a8f388"
+  },
+  {
+   "path": "README.md",
+   "bytes": 18111,
+   "sha256": "b804b2e2e6631d285c454d53e4ccb4c1074699edaece4cd9d45646b714f5c016"
+  },
+  {
+   "path": "CITATION.cff",
+   "bytes": 1931,
+   "sha256": "bb9198c8b9cea3a7075f875a4ffaddccb2aeeb657f2df514e3980dc550509d1a"
+  }
+ ],
+ "edits": "external/suews_g1/g1_driver.py, g1_post.py, g1_pipeline.py: the absolute project path on the authors' machine replaced by a path resolved relative to the file (Path(__file__)), as for every script in v1.0.0; no computation changed."
+}
