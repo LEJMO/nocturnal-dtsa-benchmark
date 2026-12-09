@@ -26,8 +26,8 @@ manuscript and its Supplementary Material is produced by the code in this
 repository from `results/paper_stats_v1.json`, which the code also regenerates
 from the observations and the archived model output.
 
-Archived releases: v1.2.0 (this version; its DOI is listed on the concept
-record) and v1.0.0 <https://doi.org/10.5281/zenodo.23205916>; concept DOI for
+Archived releases: v1.2.0 <https://doi.org/10.5281/zenodo.24994592> (this version; the two large
+files of that record are split into parts, see `REASSEMBLE_SPLIT_FILES.txt` there) and v1.0.0 <https://doi.org/10.5281/zenodo.23205916>; concept DOI for
 all versions: <https://doi.org/10.5281/zenodo.23205915>. v1.1.0 exists as a Git
 tag only and was not deposited separately.
 
