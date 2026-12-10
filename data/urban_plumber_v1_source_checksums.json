@@ -1,0 +1,542 @@
+{
+ "_about": "Checksums of the Urban-PLUMBER observational collection v1 (Lipson et al., doi:10.5281/zenodo.7104984, CC-BY-4.0) as used by this analysis. The two archives are the Zenodo files (MD5 equal to the values Zenodo publishes); per_site lists the NetCDF and CSV files unpacked from Urban-PLUMBER_FullCollection_v1.zip (plots and HTML pages omitted). The collection is not redistributed here.",
+ "archives": {
+  "Urban-PLUMBER_FullCollection_v1.zip": {
+   "bytes": 684314514,
+   "sha256": "a33a9655b2d700840693c2cd542696ccfa03070cb841988b54c8445c94fb74ce",
+   "md5": "b8253cae3563884c288c29f1ac4d329d"
+  },
+  "Urban-PLUMBER_obs_only_v1.zip": {
+   "bytes": 41559845,
+   "sha256": "0fffb0c267ec9a22c4f6618561498c5c6b9d5b8bf3b4b7de40a6d59200f65e4c",
+   "md5": "d2ae78e433b0ef4c1425c5429db0e869"
+  }
+ },
+ "per_site": {
+  "AU-Preston/AU-Preston_sitedata_v1.csv": {
+   "bytes": 3338,
+   "sha256": "ff6b23d78a8c695426c4b0368af43d89755711bb680b93360d19729fc27b6d8d",
+   "md5": "245add7c1a017dd0c45a701db63157c2"
+  },
+  "AU-Preston/timeseries/AU-Preston_clean_observations_v1.nc": {
+   "bytes": 627993,
+   "sha256": "a08c4af74a44a482436a84c8b53cbfc92b2057ac94a0efdbbb70bfedc82c00f6",
+   "md5": "607a5af0df28f3127fe66fedd1d13d2c"
+  },
+  "AU-Preston/timeseries/AU-Preston_era5_corrected_v1.nc": {
+   "bytes": 6331767,
+   "sha256": "cb8b60088c0f9cf5f5158263fbb16a7fdbf2be50857663f09075a7940c3c8e7e",
+   "md5": "85d4580afd69b0b3a089e87137fa91f0"
+  },
+  "AU-Preston/timeseries/AU-Preston_metforcing_v1.nc": {
+   "bytes": 3996201,
+   "sha256": "3030f2bcdde7a63030d43b4de6e5d30cedc7010f075e8e911197d7b40deba905",
+   "md5": "301458f24082d7473096a9a8a22e3f2f"
+  },
+  "AU-Preston/timeseries/AU-Preston_raw_observations_v1.nc": {
+   "bytes": 640437,
+   "sha256": "9e7d7c645485e727b5b95889a300157e668ade0c22ca6d9fc61f3450fd4224bb",
+   "md5": "1948eccdcfa1e7d4851566285a737fff"
+  },
+  "AU-SurreyHills/AU-SurreyHills_sitedata_v1.csv": {
+   "bytes": 3218,
+   "sha256": "fc1c093949a352ad050ea39e0eb1b3e816bc81c0011aed139e16bfa7b3cc69a8",
+   "md5": "819f76d28d4b489462e2923abf040b0b"
+  },
+  "AU-SurreyHills/timeseries/AU-SurreyHills_clean_observations_v1.nc": {
+   "bytes": 310191,
+   "sha256": "aa94e774decb62c54f5d2b439641f8ea55e17977adc0d648dbf51e6a917e8a9a",
+   "md5": "908fb3db49e39e30b7917c6d9f39e176"
+  },
+  "AU-SurreyHills/timeseries/AU-SurreyHills_era5_corrected_v1.nc": {
+   "bytes": 6330337,
+   "sha256": "5eaddb6ca05765a161823d76805f4aa08ff6c81010196c0d1fb7ec42cc6981cd",
+   "md5": "028745b1f7ad63e4d9daf118f9723e18"
+  },
+  "AU-SurreyHills/timeseries/AU-SurreyHills_metforcing_v1.nc": {
+   "bytes": 3601888,
+   "sha256": "503643043c64aa0e0fc5742ea170b1fab6b72b1ea571436b8a732b1049cf7897",
+   "md5": "6b04feb6f0d1c031695ba5e2e266facd"
+  },
+  "AU-SurreyHills/timeseries/AU-SurreyHills_raw_observations_v1.nc": {
+   "bytes": 328894,
+   "sha256": "3fc6e5d6eabb6690e4b271e9e17a107ca3de726f167b343078aa7ab9e6816701",
+   "md5": "37bbd21bc6722dd321a5f0774df24683"
+  },
+  "CA-Sunset/CA-Sunset_sitedata_v1.csv": {
+   "bytes": 3998,
+   "sha256": "6b6ea340f021f00b03f7fc97e75a043a00892f494d629ab492a39aab08f54af4",
+   "md5": "7e8854bc729851b02c4afa5211f5ad76"
+  },
+  "CA-Sunset/timeseries/CA-Sunset_clean_observations_v1.nc": {
+   "bytes": 2712042,
+   "sha256": "1fe1364ccc544cb9fcb97bb030bf0e17b505c5c78af699aad5492175b70a553a",
+   "md5": "4032089c03cc68202a856e2b8f979ff8"
+  },
+  "CA-Sunset/timeseries/CA-Sunset_era5_corrected_v1.nc": {
+   "bytes": 6562146,
+   "sha256": "f2f556b81e8ae1e0637888c50795b9988eb01b7e79f214d6ea01f79c5a93e8ee",
+   "md5": "71847ee87c0b75e0e9bd100b03436095"
+  },
+  "CA-Sunset/timeseries/CA-Sunset_metforcing_v1.nc": {
+   "bytes": 5087671,
+   "sha256": "cdb9aaa1533b8b78075913c23fa9bd5b3a34e22de309615e32a0b8f411013df1",
+   "md5": "798f6547dba087190c36e513cd2b00e3"
+  },
+  "CA-Sunset/timeseries/CA-Sunset_raw_observations_v1.nc": {
+   "bytes": 2757265,
+   "sha256": "06a042b5a14bb0486be0fd39a36fcddcd72cfa9a12386d5652d398face98ff51",
+   "md5": "43273a3989dab11612ab0e103d1106d7"
+  },
+  "FI-Kumpula/FI-Kumpula_sitedata_v1.csv": {
+   "bytes": 3438,
+   "sha256": "b6b54cba27f05d0bbaed62bd8495345baba521e3f2b430556efee383a2a366ea",
+   "md5": "07c0824be24f617539b47edfadf95789"
+  },
+  "FI-Kumpula/timeseries/FI-Kumpula_clean_observations_v1.nc": {
+   "bytes": 1208363,
+   "sha256": "9f23ce2231c0102cccf51fc050b51539f2cd24a9d4670cd70e1206affe353a7c",
+   "md5": "8423e695ac465081f38011cbfbba645d"
+  },
+  "FI-Kumpula/timeseries/FI-Kumpula_era5_corrected_v1.nc": {
+   "bytes": 6672113,
+   "sha256": "be65711c12da455da5ddb7be02473b0c755c31b1993e9794b160d746a5f70d8e",
+   "md5": "deb55304d68650590eb7cb87564cce6e"
+  },
+  "FI-Kumpula/timeseries/FI-Kumpula_metforcing_v1.nc": {
+   "bytes": 4852213,
+   "sha256": "9b7839f74a16675ad01df5f560fb6b6ae76b8228e7b62d17caf866faf1e79752",
+   "md5": "3dc9b96481eb87188381a874c83c8a51"
+  },
+  "FI-Kumpula/timeseries/FI-Kumpula_raw_observations_v1.nc": {
+   "bytes": 1208280,
+   "sha256": "1015fd7afbfefd71d9281893de9663e8c9020ee1a687b660d38d59cf0d01eb9e",
+   "md5": "eff207af0ea3a4075b0845993c71dd30"
+  },
+  "FI-Torni/FI-Torni_sitedata_v1.csv": {
+   "bytes": 3708,
+   "sha256": "a7ced8a293b2817e11a84a9a1b96a6c699840fddfd756f63807564326629660f",
+   "md5": "63fcbeffdfbfaa018617e81861e9f579"
+  },
+  "FI-Torni/timeseries/FI-Torni_clean_observations_v1.nc": {
+   "bytes": 1312957,
+   "sha256": "7a0c995d9763f534d7c855dfb59b1aefab67b2aa3e90b36ffb98ab05c84e16d3",
+   "md5": "7169897f3a98d69bb900c3cac7eff001"
+  },
+  "FI-Torni/timeseries/FI-Torni_era5_corrected_v1.nc": {
+   "bytes": 6671991,
+   "sha256": "1f48da0c24d6ec164002324dbd17d2926383603e5184b629d8f140ba1718d397",
+   "md5": "3af495f2f2bf349390164c30868a71c5"
+  },
+  "FI-Torni/timeseries/FI-Torni_metforcing_v1.nc": {
+   "bytes": 4885789,
+   "sha256": "3c365aa0a21eb4e6a97bbf52158c5fa21a765177437d278c951e82887907f48a",
+   "md5": "35bd40d29c54d417be36bf12ad62a474"
+  },
+  "FI-Torni/timeseries/FI-Torni_raw_observations_v1.nc": {
+   "bytes": 1314853,
+   "sha256": "eaa7d056fb1ab943706944b96c35b8d4bf912855792ce1197ed22c397be7023b",
+   "md5": "f330f61676235dc2b2167330a87ca80f"
+  },
+  "FR-Capitole/FR-Capitole_sitedata_v1.csv": {
+   "bytes": 3082,
+   "sha256": "458caf9fc9ab3bf67208c5e9d15e0abd18a5e9cb9cfa37ba9f38704da59b70af",
+   "md5": "d4a930889feae3d30a8d29cb940f1c92"
+  },
+  "FR-Capitole/timeseries/FR-Capitole_clean_observations_v1.nc": {
+   "bytes": 638937,
+   "sha256": "48d5a8fa0136a26d346ff5abd53cb5069b3e7ae8760bf3b348f1a840c16421f5",
+   "md5": "1628f686bd0d1623388e95ec27b2009a"
+  },
+  "FR-Capitole/timeseries/FR-Capitole_era5_corrected_v1.nc": {
+   "bytes": 6359536,
+   "sha256": "35003a278644dab2f9760835b74e22863523a59f336ddd4d41906133b24ad8f1",
+   "md5": "ea9bc8706e0e793c93b15d17963960c1"
+  },
+  "FR-Capitole/timeseries/FR-Capitole_metforcing_v1.nc": {
+   "bytes": 3834316,
+   "sha256": "1e119d574c413a2c96ac751c0739cb1442aef3632c6f3885a108154d3a3c2118",
+   "md5": "86ffb56552c7f8a3ac0375ec90e62c74"
+  },
+  "FR-Capitole/timeseries/FR-Capitole_raw_observations_v1.nc": {
+   "bytes": 675663,
+   "sha256": "3af9d8df31ca11e5732f46b8307e954c6098a3a900e5b89a8564cae1d77a4a25",
+   "md5": "f42feb07cc93dd6b4a4bbb3082a3eb9f"
+  },
+  "GR-HECKOR/GR-HECKOR_sitedata_v1.csv": {
+   "bytes": 3386,
+   "sha256": "f898c8143a4746e8a94a91837d011deb4becab372287ce021005d4937111a825",
+   "md5": "aa7546c1d0b68e5f0075364a93073aa9"
+  },
+  "GR-HECKOR/timeseries/GR-HECKOR_clean_observations_v1.nc": {
+   "bytes": 650490,
+   "sha256": "e9b02be122c49ce00357a669104d702f7ae339d829776410bd69ede715931a89",
+   "md5": "4dfd0b3484608130f7f2fa063ced65df"
+  },
+  "GR-HECKOR/timeseries/GR-HECKOR_era5_corrected_v1.nc": {
+   "bytes": 6169801,
+   "sha256": "40e69096f87e92c1ada07229d48c6b7e9ed80f99df5ad3f1f6a4c7caf7c65777",
+   "md5": "53bf91d9ec413cae6d09e9ac8a25c742"
+  },
+  "GR-HECKOR/timeseries/GR-HECKOR_metforcing_v1.nc": {
+   "bytes": 3848850,
+   "sha256": "309c6261f874ed62ef41c9490f8f4cde8adc51e36ddb66d1aac3161bad8db13e",
+   "md5": "f0e83b2f285c7b7c1b9e3c7c32b97da1"
+  },
+  "GR-HECKOR/timeseries/GR-HECKOR_raw_observations_v1.nc": {
+   "bytes": 692886,
+   "sha256": "d8318f01efadb8dad82e1aef5ab8b497cd23e0b468d6081781319aa8ccd0e01f",
+   "md5": "78785c2f28a1ce5372b06b772b0703bb"
+  },
+  "JP-Yoyogi/JP-Yoyogi_sitedata_v1.csv": {
+   "bytes": 3496,
+   "sha256": "7ff310d8201b4a3ac3b16835c320a5d8cc41675fda8fbf62f48d5dba2cbb85a2",
+   "md5": "5d6cf742d2e3059fadca8f77456ee938"
+  },
+  "JP-Yoyogi/timeseries/JP-Yoyogi_clean_observations_v1.nc": {
+   "bytes": 1055469,
+   "sha256": "2ee98542cd529fdcda04f81efe52d4cd2442b6eb955dc2d4c6765bde3f2ca62d",
+   "md5": "4585647e493d882bef9849ce70d6a0cc"
+  },
+  "JP-Yoyogi/timeseries/JP-Yoyogi_era5_corrected_v1.nc": {
+   "bytes": 6432515,
+   "sha256": "436906a1c2a64dfd10dd79e3f4b2335008c20b056e2af673c7b220baf348a728",
+   "md5": "5ad071ba7857d4bb3f96ff3f7af43bc5"
+  },
+  "JP-Yoyogi/timeseries/JP-Yoyogi_metforcing_v1.nc": {
+   "bytes": 2671761,
+   "sha256": "a5a28eb8a488566cddd44d1f09f8580237929cb00c2b5d10caa8e047d58d6d59",
+   "md5": "c7d9fd30a73c4ddbad0c60a4bfaf1178"
+  },
+  "JP-Yoyogi/timeseries/JP-Yoyogi_raw_observations_v1.nc": {
+   "bytes": 1093802,
+   "sha256": "bae1cdd40e1a084818856e86722bf08b28c2f83e4e5df24bf19ae1d1b612ec19",
+   "md5": "66e8cc8dc109b149fff41466a9beeacd"
+  },
+  "KR-Jungnang/KR-Jungnang_sitedata_v1.csv": {
+   "bytes": 2941,
+   "sha256": "4e8b06f55406f536c2aebac6c344f893e185c8a0ecb3c38dc73248cb45fe8983",
+   "md5": "c20a3b3956b2bd7df99543d83f963edf"
+  },
+  "KR-Jungnang/timeseries/KR-Jungnang_clean_observations_v1.nc": {
+   "bytes": 1113229,
+   "sha256": "e403ca81acdc6ab7781929d3c3e751b002eca36b3969a278ced5ebee3fa252df",
+   "md5": "555d9874e1f0220fca7b7dcbed7b1932"
+  },
+  "KR-Jungnang/timeseries/KR-Jungnang_era5_corrected_v1.nc": {
+   "bytes": 6310502,
+   "sha256": "0c506a5696e5c63d41e3c0a385b7992be55a68842e242bc39a55551e9ce1124d",
+   "md5": "0705756f8b9849784436ecfb2c2ccd23"
+  },
+  "KR-Jungnang/timeseries/KR-Jungnang_metforcing_v1.nc": {
+   "bytes": 4162153,
+   "sha256": "cedaae5dc38f11e8540a13fb8c1cae8273e16e891ef5aab877f6e48530348446",
+   "md5": "4b12f6f32184326643f65b2b0b2d0edc"
+  },
+  "KR-Jungnang/timeseries/KR-Jungnang_raw_observations_v1.nc": {
+   "bytes": 1227572,
+   "sha256": "a940cd71e37b331c42c54ebf32175f972159310ee5b79a17ffc5a7a2602a324c",
+   "md5": "47373ac36b25bf4849a76187e2397bed"
+  },
+  "KR-Ochang/KR-Ochang_sitedata_v1.csv": {
+   "bytes": 3076,
+   "sha256": "3d78d561f544cf8218bdfdb1b4b7cdbd96ba6cd25aefc9cf965f33aad295b4aa",
+   "md5": "f2d089ac67fe1e2bb8c03fac03b86e8f"
+  },
+  "KR-Ochang/timeseries/KR-Ochang_clean_observations_v1.nc": {
+   "bytes": 936903,
+   "sha256": "eca43a0d853b708e48d3cb3d1469670a6abc48f990064b9a135d5f6a54f5a341",
+   "md5": "fc7a89436152e73a9e28b0387efd7990"
+  },
+  "KR-Ochang/timeseries/KR-Ochang_era5_corrected_v1.nc": {
+   "bytes": 6335111,
+   "sha256": "672d85aab013a5712965d1a4365b4734bed065fcbb4ea03a50faf1053b260cf1",
+   "md5": "60831f12db340998de541e8bc7265690"
+  },
+  "KR-Ochang/timeseries/KR-Ochang_metforcing_v1.nc": {
+   "bytes": 4277929,
+   "sha256": "50a180ff9ad7af4d0f9beabdf0e3d188756b91f677786e758dec7bbb4b5e12cc",
+   "md5": "813dce9e756a7156c946aa2700799afe"
+  },
+  "KR-Ochang/timeseries/KR-Ochang_raw_observations_v1.nc": {
+   "bytes": 1025686,
+   "sha256": "c28b8b34923f14e7756ac40afcc96a6f5ae9881a506e7f23800e55fa49bceba6",
+   "md5": "7c456b40e973885a0f8cfc715df23d29"
+  },
+  "MX-Escandon/MX-Escandon_sitedata_v1.csv": {
+   "bytes": 3535,
+   "sha256": "fc302d6a6c8f288628d6a9107d71edb70289cb57236585f5ab0400bf3e3eafea",
+   "md5": "3dbc8805d0cb76838a3fa9f3a7b38ff0"
+  },
+  "MX-Escandon/timeseries/MX-Escandon_clean_observations_v1.nc": {
+   "bytes": 619066,
+   "sha256": "3b3e07b0adcc207c158b8f0b32933e79b0369f1cc9e5790452458dad025fcff1",
+   "md5": "79ac77f90a2bd5cdf4270b76b0ca021e"
+  },
+  "MX-Escandon/timeseries/MX-Escandon_era5_corrected_v1.nc": {
+   "bytes": 6471102,
+   "sha256": "0a4dd221fe545dea29f4e62bb619788443dceec0368da2f9c3c7a0323ba96370",
+   "md5": "32aab97bb7e45d27a5474c37ed52e3fe"
+  },
+  "MX-Escandon/timeseries/MX-Escandon_metforcing_v1.nc": {
+   "bytes": 4037065,
+   "sha256": "62ab49e8e1320d5fba419f60ad7f96dd5b0eb5f027c3007c2a17a4e11a5e9993",
+   "md5": "1c4217c180ba58592485a3640e12ae8b"
+  },
+  "MX-Escandon/timeseries/MX-Escandon_raw_observations_v1.nc": {
+   "bytes": 660757,
+   "sha256": "503426648cd999b796acff2bbed7ff79f90b9cc175c45305758e631574643f29",
+   "md5": "cefa07ae4d219e47a13d2cd4783b8f2b"
+  },
+  "NL-Amsterdam/NL-Amsterdam_sitedata_v1.csv": {
+   "bytes": 3027,
+   "sha256": "04a14de69de448d70c3e0a7a89311f510a6d87bac3c259215e129a9d75150947",
+   "md5": "a314e078c7e386857e33af77e7df4576"
+  },
+  "NL-Amsterdam/timeseries/NL-Amsterdam_clean_observations_v1.nc": {
+   "bytes": 963993,
+   "sha256": "ac6c061fda31c7b3db51ebd5dd1a8b9fdf1e7c3be1012eaad43cf3e49e7c5ffc",
+   "md5": "54d7b7742933d3998bff9aac0a6d9101"
+  },
+  "NL-Amsterdam/timeseries/NL-Amsterdam_era5_corrected_v1.nc": {
+   "bytes": 6465434,
+   "sha256": "87b70b2fe139a00deb663ae8f5c2adcd25e92eea349e230bd8558c68181fb391",
+   "md5": "6355c8246fa189c0d317f7a2e2d43b12"
+  },
+  "NL-Amsterdam/timeseries/NL-Amsterdam_metforcing_v1.nc": {
+   "bytes": 4067822,
+   "sha256": "4a50b0b9f344ad477f7aae2b51b5922a8e733d24e512b2396680bd0e4b7e8aad",
+   "md5": "2610aaa8ae29c24e45789fcc2cc7a993"
+  },
+  "NL-Amsterdam/timeseries/NL-Amsterdam_raw_observations_v1.nc": {
+   "bytes": 1022558,
+   "sha256": "a46d2bf96dec68d883651d85de5150520e45ad8faeb82d0cdd44efccebb076da",
+   "md5": "6e9d1fb6a10e75077b3fc372974c7985"
+  },
+  "PL-Lipowa/PL-Lipowa_sitedata_v1.csv": {
+   "bytes": 3599,
+   "sha256": "42debbc4ca29eff8fdd523bc4ef421bef684930a3cfbd7de767234f6525b85f8",
+   "md5": "f6346346fbf63f8293d05c44e37732ae"
+  },
+  "PL-Lipowa/timeseries/PL-Lipowa_clean_observations_v1.nc": {
+   "bytes": 1189888,
+   "sha256": "0b70a2dfe44c2f68a0c16771591f5ca91961eb32e7162bc52f1a124e9ebe768f",
+   "md5": "888fd3a05bab85e61776d4b568c005cc"
+  },
+  "PL-Lipowa/timeseries/PL-Lipowa_era5_corrected_v1.nc": {
+   "bytes": 6556451,
+   "sha256": "51cdc8e150c29a1f4821766f65f5bba1b6814849ab62c949c3d9b6a9391492db",
+   "md5": "96fc0ff7dcd300178829faf029a9c412"
+  },
+  "PL-Lipowa/timeseries/PL-Lipowa_metforcing_v1.nc": {
+   "bytes": 2802087,
+   "sha256": "9cbc2e3f2b7db7748da85cfc248a1e95924a45f65065de66418442223e1eb4eb",
+   "md5": "e45185879a0cb615483f1b5d8edc3c7c"
+  },
+  "PL-Lipowa/timeseries/PL-Lipowa_raw_observations_v1.nc": {
+   "bytes": 1260231,
+   "sha256": "bf6f730b26fa710d7107363bbbd2a247e4b3100585093c4e303d026efe7c13a8",
+   "md5": "262e14d4146224fb2da7ad644123a5c4"
+  },
+  "PL-Narutowicza/PL-Narutowicza_sitedata_v1.csv": {
+   "bytes": 3304,
+   "sha256": "ca64a695f03a16b383e68a87574510996f297af6195f7512e3f6c84c438d9217",
+   "md5": "95a495b5df9e17a4135f932344aec93b"
+  },
+  "PL-Narutowicza/timeseries/PL-Narutowicza_clean_observations_v1.nc": {
+   "bytes": 1193969,
+   "sha256": "5aedfd4328dfaa9222923fb18a97dc44c5ab4593c1ca5c924f0ce48a4194bbe3",
+   "md5": "714d6dc3763893e89783e1cd794d8ad1"
+  },
+  "PL-Narutowicza/timeseries/PL-Narutowicza_era5_corrected_v1.nc": {
+   "bytes": 6564240,
+   "sha256": "de8b58277a7499fe037255beba163e34884bf5378dd8c733bff7ec2486b6b870",
+   "md5": "81406735478923d2b91baf540f17be8d"
+  },
+  "PL-Narutowicza/timeseries/PL-Narutowicza_metforcing_v1.nc": {
+   "bytes": 2810462,
+   "sha256": "343a3a383fb586a1a787b40fad83556d69369ae90ee573f7b83d6758ef673bcd",
+   "md5": "9f9d5bb448909d7721916006dbfcb6cb"
+  },
+  "PL-Narutowicza/timeseries/PL-Narutowicza_raw_observations_v1.nc": {
+   "bytes": 1273838,
+   "sha256": "ed422cce079360465567f8a7c7181c282e8723d0b35efda8779bb23fe6ab5087",
+   "md5": "81cc7e68b3d2cc6acc02a3e500cf0273"
+  },
+  "SG-TelokKurau06/SG-TelokKurau06_sitedata_v1.csv": {
+   "bytes": 3087,
+   "sha256": "26f866f365644bb93e262ccbe6268e0cf8c217d208233e2c9e35dae1f1968784",
+   "md5": "ae3aaffe488a729c7afc7b79bec43948"
+  },
+  "SG-TelokKurau06/timeseries/SG-TelokKurau06_clean_observations_v1.nc": {
+   "bytes": 451012,
+   "sha256": "a3c608462686bd0238d8f2e9cee39773b587b183ae74fbc4266e341953de5862",
+   "md5": "bbc75ec451d341288d9b00dbaa43d905"
+  },
+  "SG-TelokKurau06/timeseries/SG-TelokKurau06_era5_corrected_v1.nc": {
+   "bytes": 6554102,
+   "sha256": "510cc587a0f48d757a591d2eaa191576db6b3ed85b9f1834dd486494c26b6fd4",
+   "md5": "a0aba84d5b6e5d316322998b9e38771b"
+  },
+  "SG-TelokKurau06/timeseries/SG-TelokKurau06_metforcing_v1.nc": {
+   "bytes": 3971082,
+   "sha256": "a1cf3e49911f14c8e21bfdb6de6cf62ed2438071a97a79358b863bd4ffbe9392",
+   "md5": "2bca03fbc5c5992c7f64eaf6583d3ee2"
+  },
+  "SG-TelokKurau06/timeseries/SG-TelokKurau06_raw_observations_v1.nc": {
+   "bytes": 482851,
+   "sha256": "5dd4a0239a5d348a936b3c264155f11a54a929eb0637526f366227c665889721",
+   "md5": "1267c08251afeb65c893067a140e0555"
+  },
+  "UK-KingsCollege/UK-KingsCollege_sitedata_v1.csv": {
+   "bytes": 3875,
+   "sha256": "bc387be272be0011b01cb56518c003f49926f687e9afcfa0f381b51fb634691c",
+   "md5": "0bae25bf8e0cd69165bea01c4bc93530"
+  },
+  "UK-KingsCollege/timeseries/UK-KingsCollege_clean_observations_v1.nc": {
+   "bytes": 917277,
+   "sha256": "a04e377cd883afb1477abcd5da249b9b578bd241c256efa4316cf79206faaa65",
+   "md5": "b40d5f6bb28413217f94eb9c3c7dffb4"
+  },
+  "UK-KingsCollege/timeseries/UK-KingsCollege_era5_corrected_v1.nc": {
+   "bytes": 6409415,
+   "sha256": "1697ee8d70bb1439589589da82c9fc8062ef84e9b977c5441c1d0f3134b8a49d",
+   "md5": "defe8de10d797b83b6428db6397558a9"
+  },
+  "UK-KingsCollege/timeseries/UK-KingsCollege_metforcing_v1.nc": {
+   "bytes": 4071086,
+   "sha256": "3455c6161a7835a35358f6fca807eddb9e9c98b2888d2a784ad1c46f59f75154",
+   "md5": "b81a176ffea3bb53190f0d502e23b950"
+  },
+  "UK-KingsCollege/timeseries/UK-KingsCollege_raw_observations_v1.nc": {
+   "bytes": 934074,
+   "sha256": "c26040e64ef318a106419c9d069963012279438010536c081dab6eb474680b97",
+   "md5": "138c99d0b9788f099ecbafe74b1cca40"
+  },
+  "UK-Swindon/UK-Swindon_sitedata_v1.csv": {
+   "bytes": 3675,
+   "sha256": "e5d5049f19c4dc6b71dc980a66e8d6243b022b081ca2eb5ac9c0a51aed189ed8",
+   "md5": "b55b249fc839ec3986b7edb51b1221e3"
+  },
+  "UK-Swindon/timeseries/UK-Swindon_clean_observations_v1.nc": {
+   "bytes": 1066811,
+   "sha256": "bc3f1d3a37432e25a89335ed5c262730e51115ba1eeb97ab1ca920c1724c0c9e",
+   "md5": "7f53c32acddf056412d8ec9adfc7d811"
+  },
+  "UK-Swindon/timeseries/UK-Swindon_era5_corrected_v1.nc": {
+   "bytes": 6454577,
+   "sha256": "b24c0220523d0535ed4b2fa503250fb0218c63a207765180f8c70ebe0bc208e8",
+   "md5": "7d3b87c072ac2aface842ac77c808ee4"
+  },
+  "UK-Swindon/timeseries/UK-Swindon_metforcing_v1.nc": {
+   "bytes": 4183175,
+   "sha256": "01bad4149df419ce410f0c9fd7488b9b1ddaeeff0608b8f6c1525bebcf200ff8",
+   "md5": "586f2601ec2d0ec43de8c2cf62b242fe"
+  },
+  "UK-Swindon/timeseries/UK-Swindon_raw_observations_v1.nc": {
+   "bytes": 1105227,
+   "sha256": "1774f873fbd78fde768bb5deea4089827233feffbbe0877cc9bae8edf16db480",
+   "md5": "88981a1e378c6be7a53e4d44725b7ce5"
+  },
+  "US-Baltimore/US-Baltimore_sitedata_v1.csv": {
+   "bytes": 3519,
+   "sha256": "c8ba1d3fde42c2d14ae664c54827a4c0ddd16704b547028f24906e1485a82b9b",
+   "md5": "55ac05dac8e70dcd14dc96cb9fc3aee1"
+  },
+  "US-Baltimore/timeseries/US-Baltimore_clean_observations_v1.nc": {
+   "bytes": 1435113,
+   "sha256": "81889e670f2d35dd518121694f92c5db117c13f319be38d941e0cd3cc641a3c8",
+   "md5": "826c5d99b63e4ccd32a6cc68ec18cf61"
+  },
+  "US-Baltimore/timeseries/US-Baltimore_era5_corrected_v1.nc": {
+   "bytes": 6358905,
+   "sha256": "657309eda7dffcb66c4c639f738d0190fe5438cc901ea18d971f0e73fddd77f4",
+   "md5": "fb307e0f7115800dabc5e23d5c8458eb"
+  },
+  "US-Baltimore/timeseries/US-Baltimore_metforcing_v1.nc": {
+   "bytes": 2780752,
+   "sha256": "bcacf27cf53b426d4ada88d8d6d43d280bdd3abe4fe27ce13a77ac445138fe3c",
+   "md5": "aef1fa9b4ef8674e365b7b1dfaa101cb"
+  },
+  "US-Baltimore/timeseries/US-Baltimore_raw_observations_v1.nc": {
+   "bytes": 1437522,
+   "sha256": "2cac8e526015e5c63fbe341ebc998c0db823dfa9a13e9b68db6d7d896307cf74",
+   "md5": "893d88ab7ef51706560a4403a2a7057c"
+  },
+  "US-Minneapolis1/US-Minneapolis1_sitedata_v1.csv": {
+   "bytes": 3725,
+   "sha256": "58a59732a074903c25c545638f4d1f2e258b2e184c556f5a28c8f290955acc34",
+   "md5": "740a6b83395a91e57d73ff5baff21ea2"
+  },
+  "US-Minneapolis1/timeseries/US-Minneapolis1_clean_observations_v1.nc": {
+   "bytes": 1242489,
+   "sha256": "2315ac5699aec6224f9259778c1b66861018a7cf71621286f963471f84de2b66",
+   "md5": "deb9233cbcc127a5c4058173d9e5d313"
+  },
+  "US-Minneapolis1/timeseries/US-Minneapolis1_era5_corrected_v1.nc": {
+   "bytes": 6529297,
+   "sha256": "98595cb8923a32c3a38a51c54a12bb21dfac106a255b231de19c6aae0fc8206a",
+   "md5": "60f33186f16b88f3493e4b0b32b3cfb8"
+  },
+  "US-Minneapolis1/timeseries/US-Minneapolis1_metforcing_v1.nc": {
+   "bytes": 4517039,
+   "sha256": "2b4d2d9cfd9a58dc791f4ad7f3770595bed0fdb0d69f78ffc9930d09d116b9af",
+   "md5": "28025abb934658aa88f4aedaa1f1adbb"
+  },
+  "US-Minneapolis1/timeseries/US-Minneapolis1_raw_observations_v1.nc": {
+   "bytes": 1283680,
+   "sha256": "09c47614897c2b05abf94c6a68939aad429245637170db48830ad29d72b88ed1",
+   "md5": "3e5a7be49ba039f74bf2188b9dca2029"
+  },
+  "US-Minneapolis2/US-Minneapolis2_sitedata_v1.csv": {
+   "bytes": 3706,
+   "sha256": "be2d9479384247950e4326bdb509aa9f13e689c1f32f72243c1d7fb469777f3d",
+   "md5": "866b2f9540f485c025c10588d91f98e8"
+  },
+  "US-Minneapolis2/timeseries/US-Minneapolis2_clean_observations_v1.nc": {
+   "bytes": 1177430,
+   "sha256": "815983611ffc18e899a181e90047fa78a556d95a409862ac8e3f939710a2f15a",
+   "md5": "789e20d14eeb91328f6c4d6da39ba450"
+  },
+  "US-Minneapolis2/timeseries/US-Minneapolis2_era5_corrected_v1.nc": {
+   "bytes": 6529306,
+   "sha256": "cc697399f563034483903717fb37c60dafad8431a70bd9e00fb014770ab138e1",
+   "md5": "1fae6c4cec59b5bab177843f0c601bc4"
+  },
+  "US-Minneapolis2/timeseries/US-Minneapolis2_metforcing_v1.nc": {
+   "bytes": 4516982,
+   "sha256": "ad58a8b3a6c1db15bee0efe257aa688a5c94e6d0610c726fa966ec06281e966d",
+   "md5": "8ddb491d0ed2bba376de97c7c66a0ebd"
+  },
+  "US-Minneapolis2/timeseries/US-Minneapolis2_raw_observations_v1.nc": {
+   "bytes": 1218574,
+   "sha256": "26092c4297a9d8e31de94ace665bd1bed08db453b17650ee3711649b80044c6b",
+   "md5": "a6e94c8a4795fc7ca93bd3afeac38f91"
+  },
+  "US-WestPhoenix/US-WestPhoenix_sitedata_v1.csv": {
+   "bytes": 3058,
+   "sha256": "33e96205ecfe04aea6d819d4c998c568c37150b06c61140397ebc96a21e5d549",
+   "md5": "fb78daf005566502999da112bae9d6f8"
+  },
+  "US-WestPhoenix/timeseries/US-WestPhoenix_clean_observations_v1.nc": {
+   "bytes": 628738,
+   "sha256": "cb14f8fd651764c3574fbbcbc5191f91328e0bd1300b211d150ab2fb52cacba0",
+   "md5": "93d144aedf0841ac56c0ca7869e54f58"
+  },
+  "US-WestPhoenix/timeseries/US-WestPhoenix_era5_corrected_v1.nc": {
+   "bytes": 6080226,
+   "sha256": "de5ff2372d37611e0c3bc2cb650e9b5349afc2b5fb8feed02ec01d304631fa48",
+   "md5": "cfe8b210b646b0a193a1b7398122d295"
+  },
+  "US-WestPhoenix/timeseries/US-WestPhoenix_metforcing_v1.nc": {
+   "bytes": 3939521,
+   "sha256": "c34a9c9971b8d28ee29ace7efa95c6cad5cc19b971ac9558634429389c736b48",
+   "md5": "056cc6d93d87644e3243779dcefadd59"
+  },
+  "US-WestPhoenix/timeseries/US-WestPhoenix_raw_observations_v1.nc": {
+   "bytes": 627111,
+   "sha256": "d504d239b8fc1901c81252d1c14c2126270e408d3d201a548d51c5095fc23782",
+   "md5": "6abe1bf40a7691e10c17aa1d6e510bfb"
+  }
+ }
+}

@@ -1,6 +1,6 @@
 {
-  "title": "Analysis code and statistics package for: An albedo-organized gradient in nocturnal surface-air temperature offsets across cities: a flux-tower benchmark for urban canopy schemes",
-  "description": "<p>Analysis code, model-run configurations and the complete statistics package underlying every number, table and figure of the manuscript submitted to <em>Urban Climate</em>. The nocturnal apparent radiometric surface temperature is derived from tower upward and downward longwave radiation at 19 records of the harmonized Urban-PLUMBER collection through one inversion applied identically to observations and model output, and its offset from tower air temperature is compared across sites against offline runs of two urban canopy schemes, TEB v4.1.2 and CLM-Urban (CLM5.0/CLMU).</p><p>Contents: the generator chain from processed model output to the published tables (single-source-of-truth statistics file plus its companion packages: city-block permutation inference, paired scheme-difference bootstrap, observation-error propagation, temporal and seasonal sampling, constrained-configuration experiments, metric-family comparison, albedo and sky-emissivity check, material perturbations); the run tooling for both schemes; the differentiable single-layer probe; and the figure and table generators.</p><p>This deposit contains our own analysis code only. The TEB source (CeCILL v2.1) is referenced by its own software archive and the Urban-PLUMBER observations (CC-BY-4.0) by their versioned data record; neither is redistributed here. See THIRD_PARTY_NOTICES.md.</p>",
+  "title": "nocturnal-dtsa-benchmark v1.2.1: analysis code, run configurations, model output and statistics package for a cross-city flux-tower benchmark of nocturnal surface-air temperature offsets in urban canopy models",
+  "description": "<p>Analysis code, model-run configurations and inputs, run-control and post-processing scripts, figure and table generators and the complete statistics package underlying every number, table and figure of the manuscript \"A cross-city flux-tower benchmark for nocturnal surface-air temperature offsets in urban canopy models: application to TEB v4.1.2 and CLM5.0\" (Lee and Kang), submitted to Geoscientific Model Development. See README.md and THIRD_PARTY_NOTICES.md.</p>",
   "creators": [
     {
       "name": "Lee, Junmo",
@@ -26,7 +26,7 @@
   "upload_type": "software",
   "access_right": "open",
   "language": "eng",
-  "version": "1.0.0",
+  "version": "1.2.1",
   "related_identifiers": [
     {
       "relation": "isDerivedFrom",
@@ -46,5 +46,5 @@
     "Masson, V. (2000). A physically-based scheme for the urban energy budget in atmospheric models. Boundary-Layer Meteorology, 94, 357-397.",
     "Oleson, K. W., Bonan, G. B. and Feddema, J. (2010). Effects of white roofs on urban temperature in a global climate model. Geophysical Research Letters, 37, L03701. https://doi.org/10.1029/2009GL042194"
   ],
-  "notes": "Funding: National Research Foundation of Korea (NRF) grant funded by the Korea government (MSIT), RS-2023-00259403; Knowledge-based Environmental Specialized Graduate Program through the Korea Environment Industry & Technology Institute (KEITI), funded by the Ministry of Climate, Energy, and Environment (MCEE). Reproduction order and environment: see README.md. The isSupplementTo relation to the article DOI is added on Zenodo after acceptance."
+  "notes": "Funding: National Research Foundation of Korea (NRF) grant funded by the Korea government (MSIT), RS-2023-00259403. Reproduction order and environment: see README.md. The isSupplementTo relation to the article DOI is added on Zenodo after acceptance."
 }

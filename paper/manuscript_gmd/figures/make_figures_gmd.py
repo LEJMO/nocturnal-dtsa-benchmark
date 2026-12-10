@@ -81,11 +81,18 @@ def panel(ax, letter, x=-0.13, y=1.02):
 
 def save(fig, stem: str):
     for ext in ("pdf", "png"):
-        fig.savefig(FIGDIR / f"{stem}.{ext}", dpi=300, bbox_inches="tight")
+        # 2026-12-10: no creation date in the PDF, so a re-run gives the same bytes
+        fig.savefig(FIGDIR / f"{stem}.{ext}", dpi=300, bbox_inches="tight",
+                    metadata={"CreationDate": None} if ext == "pdf" else None)
     plt.close(fig)
 
 
 ps.apply()
+# GMD figure rules (2026-12-09 figure check): one font family per figure, so the math text is set in
+# Arial as well (pubstyle keeps DejaVu math for the other manuscripts). No fallback font: a glyph
+# missing from Arial must fail loudly rather than pull a second family into the PDF.
+plt.rcParams.update({"mathtext.fontset": "custom", "mathtext.rm": "Arial", "mathtext.it": "Arial:italic",
+                     "mathtext.bf": "Arial:bold", "mathtext.sf": "Arial", "mathtext.fallback": None})
 
 C = ps.C
 COL_OBS = C["dark"]
@@ -124,28 +131,28 @@ def fig1():
     ax.set_yticks(y)
     ax.set_yticklabels([short(s) for s in order])
     ax.set_ylim(-0.7, len(order) - 0.3)
-    ax.set_xlabel("Nocturnal surface–air temperature offset  "
-                  r"$\overline{\Delta T_{s-a}}$  (K)")
+    ax.set_xlabel("Nocturnal surface–air temperature offset "
+                  r"$\overline{\Delta T_{s-a}}$ (K)")
 
-    # annotations
+    # annotations (2026-12-09: placed in the empty right-hand field so no text crosses a bar)
     li = order.index("PL-Lipowa")
-    ax.annotate("PL-Lipowa: roof-canyon FOV composition caveat",
+    ax.annotate("PL-Lipowa: radiometer view is a\nroof–canyon composite",
                 xy=(PS["PL-Lipowa"]["dtsa_std"], li),
-                xytext=(3.1, li - 2.2), fontsize=7.4, va="center", color=C["dark"],
+                xytext=(3.1, li - 2.4), fontsize=7.2, va="center", color=C["dark"],
                 arrowprops=dict(arrowstyle="-", color=C["dark"], lw=0.5))
-    m1 = order.index("US-Minneapolis1")
-    ax.annotate("Minneapolis pair: radiometer 2 m vs $T_{air}$ 40 m (height-mismatch flag)",
-                xy=(PS["US-Minneapolis1"]["dtsa_std"], m1),
-                xytext=(-3.0, m1 + 3.0), fontsize=7.4, va="center", color=COL_FLAG,
-                arrowprops=dict(arrowstyle="-", color=COL_FLAG, lw=0.5))
+    m1, m2 = order.index("US-Minneapolis1"), order.index("US-Minneapolis2")
+    ym = (m1 + m2) / 2
+    ax.annotate("Minneapolis pair: radiometer at 2 m,\n$T_a$ at 40 m (height-mismatch flag)",
+                xy=(0.06, ym), xytext=(1.45, ym), fontsize=7.2, va="center", ha="left",
+                color=COL_FLAG, arrowprops=dict(arrowstyle="-", color=COL_FLAG, lw=0.6))
     ax.text(3.1, len(order) * 0.45,
-            f"conservative core span\n{core_lo:+.2f} to {core_hi:+.2f} K (n=16)".replace("-", "−"),
-            fontsize=7.4, va="center", ha="left", color=C["dark"])
+            f"Shaded: conservative core\n(16 records), {core_lo:+.2f} to {core_hi:+.2f} K".replace("-", "−"),
+            fontsize=7.2, va="center", ha="left", color=C["dark"])
 
     for sp in ("top", "right"):
         ax.spines[sp].set_visible(False)
     fig.tight_layout()
-    save(fig, "fig1_dtsa_ranked")
+    save(fig, "f02_dtsa_ranked")
 
 
 # ============================================================================
@@ -169,9 +176,11 @@ def _fan(ax, xs, ys, slope0p1, ci0p1, color):
 def fig2():
     fig, axes = plt.subplots(1, 2, figsize=(ps.W_DOUBLE, 2.7), sharey=True)
 
+    # 2026-12-10 (review 10, R3): panel (a) is the conservative core of 16 records whose statistics
+    # the text quotes (r = -0.77, -2.7 K per 0.1 albedo); panel (b) is all 19 records with the flags.
     variants = [
-        ("all", axes[0], SITES),
-        ("excl_mpls", axes[1], [s for s in SITES if s not in HMISS]),
+        ("excl_mpls_lipowa", axes[0], [s for s in SITES if s not in HMISS and s != "PL-Lipowa"]),
+        ("all", axes[1], SITES),
     ]
     for vkey, ax, site_list in variants:
         V = S["headline_obs"]["variants"][vkey]
@@ -199,7 +208,7 @@ def fig2():
         ax.set_xlabel("Observed midday albedo")
         r = V["pearson_r"]
         pperm = S["cluster_permutation"].get(vkey, {}).get("p_perm")
-        txt = f"r = {r:+.2f}"
+        txt = f"$r$ = {r:+.2f}"
         if pperm is not None:
             txt += f"\n$p_{{perm}}$ = {pperm:.1e}"
         txt += f"\nslope {V['slope_K_per_0p1_albedo']:.2f} K per 0.1 albedo"
@@ -207,35 +216,44 @@ def fig2():
                 va="top", ha="right", color=C["dark"])
         n = V["n_sites"]
         cl = V["n_clusters"]
-        ax.text(0.04, 0.04, f"n={n} records / {cl} city clusters",
+        ax.text(0.04, 0.04, f"n = {n} records, {cl} city clusters",
                 transform=ax.transAxes, fontsize=7.2, va="bottom", ha="left",
                 color=C["grey"])
+        ax.set_xlim(0.068, 0.232)          # same albedo range in both panels
         for sp in ("top", "right"):
             ax.spines[sp].set_visible(False)
 
-    axes[0].set_ylabel(r"$\overline{\Delta T_{s-a}}$  (K)")
+    axes[0].set_ylabel(r"$\overline{\Delta T_{s-a}}$ (K)")
     # legend for markers (shared)
     handles = [
         plt.Line2D([], [], marker="o", ls="none", color=C["dark"], ms=5,
-                   label="unflagged record"),
+                   label="Unflagged record"),
         plt.Line2D([], [], marker="o", ls="none", mfc="none",
                    mec=COL_FLAG, mew=1.1, ms=5,
-                   label="Minneapolis (height-mismatch flag)"),
+                   label="Minneapolis pair, height-mismatch flag"),
         plt.Line2D([], [], marker="o", ls="none", mfc="none",
-                   mec=C["dark"], mew=1.0, ms=5, label="PL-Lipowa (FOV caveat)"),
+                   mec=C["dark"], mew=1.0, ms=5, label="PL-Lipowa, roof–canyon radiometer view"),
     ]
-    axes[0].legend(handles=handles, loc="lower left", fontsize=7.0,
-                   bbox_to_anchor=(0.0, 1.02), ncol=1)
+    # 2026-12-09: figure-level legend above both panels (an axes legend widened the layout)
+    fig.legend(handles=handles, loc="upper left", fontsize=7.0, ncol=2, frameon=False,
+               bbox_to_anchor=(0.07, 1.0), columnspacing=1.6)
     panel(axes[0], "a", x=-0.20, y=1.0); panel(axes[1], "b", x=-0.06, y=1.0)
-    fig.tight_layout()
-    save(fig, "fig2_core_albedo")
+    fig.tight_layout(rect=(0, 0, 1, 0.86))
+    save(fig, "f03_core_albedo")
 
 
 # ============================================================================
 # F3 - model vs obs dTsa (1:1), TEB + CLMU5 clouds
 # ============================================================================
 def fig3():
-    fig, ax = plt.subplots(figsize=(ps.W_SINGLE + 0.4, ps.W_SINGLE + 0.2))
+    # 2026-12-09: the slope table and the legend sit beside the square scatter (they used to sit inside
+    # and below it in a monospace font), so the figure prints at full text width with one font family.
+    FW, FH = 5.9, 3.15
+    fig = plt.figure(figsize=(FW, FH))
+    side = 2.45                                            # inches, square data area
+    ax = fig.add_axes([0.50 / FW, 0.42 / FH, side / FW, side / FH])
+    axT = fig.add_axes([3.25 / FW, 0.08 / FH, (FW - 3.30) / FW, (FH - 0.16) / FH])
+    axT.axis("off"); axT.set_xlim(0, 1); axT.set_ylim(0, 1)
 
     obs = np.array([PS[s]["dtsa_std"] for s in SITES])
     teb = np.array([PS[s]["teb_dtsa"] for s in SITES])
@@ -260,7 +278,7 @@ def fig3():
     ax.scatter([], [], s=30, marker="^", color=COL_CLMU, label="CLM-Urban")
     ax.scatter([], [], s=30, marker="o", facecolors="none",
                edgecolors=COL_TEB, linewidths=1.0,
-               label="TEB, flagged record (Sect. 2.1)")
+               label="TEB, flagged record")
     ax.scatter([], [], s=30, marker="^", facecolors="none",
                edgecolors=COL_CLMU, linewidths=1.0,
                label="CLM-Urban, flagged record")
@@ -268,18 +286,34 @@ def fig3():
     # Report the slope in ALL THREE record sets, not just the full sample: the
     # full-sample CLM-Urban value is the one driven by the flagged Minneapolis
     # pair, and foregrounding it alone overstates the scheme difference.
-    VAR = S["model_evaluation"]["variants"]
     # v27: the conservative core leads (supervisor A-5); SUEWS removed (A-4).
     AOD = S["amplitude_ordering_decomposition"]
     HV = S["headline_obs"]["variants"]
-    lines = ["slope (r)        TEB          CLM-Urban    ref."]
-    for lab, key, hk in (("core (16)", "core16", "excl_mpls_lipowa"), ("excl. Mpls (17)", "excl_mpls17", "excl_mpls"), ("all 19", "all19", "all")):
+    # table beside the scatter: three rules, proportional Arial, columns right-aligned
+    fs = 6.8
+    xL, xT, xC, xR = 0.0, 0.585, 0.805, 1.0
+    yy = 0.985
+    axT.text(xL, yy, "Observed-aligned slope ($r$)", fontsize=fs, va="top", ha="left", color=C["dark"], transform=axT.transAxes)
+    yy -= 0.085
+    axT.plot([0, 1], [yy, yy], color=C["dark"], lw=0.6, transform=axT.transAxes, clip_on=False)
+    yy -= 0.02
+    for x_, s_, ha_ in ((xT, "TEB", "right"), (xC, "CLM-Urban", "right"), (xR, "$r$²($o$, $a$)", "right")):
+        axT.text(x_, yy, s_, fontsize=fs, va="top", ha=ha_, color=C["dark"], transform=axT.transAxes)
+    yy -= 0.075
+    axT.plot([0, 1], [yy, yy], color=C["dark"], lw=0.4, transform=axT.transAxes, clip_on=False)
+    for lab, key, hk in (("Core (16)", "core16", "excl_mpls_lipowa"),
+                         ("Excl. Minneapolis (17)", "excl_mpls17", "excl_mpls"),
+                         ("All 19", "all19", "all")):
         t, c = AOD[key]["TEB"], AOD[key]["CLMU5"]
-        lines.append(f"{lab:<16s}{t['slope']:.2f} ({t['r']:.2f})"
-                     f"  {c['slope']:.2f} ({c['r']:.2f})  {HV[hk]['pearson_r']**2:.2f}")
-    ax.text(0.04, 0.96, "\n".join(lines),
-            transform=ax.transAxes, fontsize=6.4, va="top", ha="left",
-            color=C["dark"], family="monospace")
+        yy -= 0.02
+        axT.text(xL, yy, lab, fontsize=fs, va="top", ha="left", color=C["dark"], transform=axT.transAxes)
+        axT.text(xT, yy, f"{t['slope']:.2f} ({t['r']:.2f})", fontsize=fs, va="top", ha="right", color=C["dark"], transform=axT.transAxes)
+        axT.text(xC, yy, f"{c['slope']:.2f} ({c['r']:.2f})", fontsize=fs, va="top", ha="right", color=C["dark"], transform=axT.transAxes)
+        axT.text(xR, yy, f"{HV[hk]['pearson_r']**2:.2f}", fontsize=fs, va="top", ha="right", color=C["dark"], transform=axT.transAxes)
+        yy -= 0.062
+    yy -= 0.012
+    axT.plot([0, 1], [yy, yy], color=C["dark"], lw=0.6, transform=axT.transAxes, clip_on=False)
+    y_table_bottom = yy
     core = [s for s in SITES if s not in HMISS and s != "PL-Lipowa"]
     oc = np.array([PS[s]["dtsa_std"] for s in core])
     xg = np.linspace(oc.min(), oc.max(), 20)
@@ -291,19 +325,19 @@ def fig3():
     ax.plot(xg, oc.mean() + lam * (xg - oc.mean()), color=C["dark"], lw=1.0, ls=":", zorder=3)
     ax.plot([], [], color=COL_TEB, lw=1.3, label="TEB, core-16 fit")
     ax.plot([], [], color=COL_CLMU, lw=1.3, label="CLM-Urban, core-16 fit")
-    ax.plot([], [], color=C["dark"], lw=1.0, ls=":", label=f"perfect-model reference, core (slope {lam:.2f})")
+    ax.plot([], [], color=C["dark"], lw=1.0, ls=":", label=f"Perfect-model reference, core (slope {lam:.2f})")
     ax.plot([], [], color=C["grey"], lw=0.9, ls="--", label="1:1")
 
     ax.set_xlim(lims)
     ax.set_ylim(lims)
-    ax.set_aspect("equal")
-    ax.set_xlabel(r"Observed $\overline{\Delta T_{s-a}}$  (K)")
-    ax.set_ylabel(r"Model $\overline{\Delta T_{s-a}}$  (K)")
-    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.19), ncol=2, fontsize=6.4, columnspacing=1.0)
+    ax.set_xlabel(r"Observed $\overline{\Delta T_{s-a}}$ (K)")
+    ax.set_ylabel(r"Modelled $\overline{\Delta T_{s-a}}$ (K)")
+    hnd, lab = ax.get_legend_handles_labels()
+    axT.legend(hnd, lab, loc="upper left", bbox_to_anchor=(0.0, y_table_bottom - 0.04), ncol=1,
+               fontsize=fs, handlelength=2.2, borderaxespad=0.0, labelspacing=0.55)
     for sp in ("top", "right"):
         ax.spines[sp].set_visible(False)
-    fig.tight_layout()
-    save(fig, "fig3_model_vs_obs")
+    save(fig, "f04_model_vs_obs")
 
 
 # ============================================================================
@@ -331,20 +365,22 @@ def fig4():
     ax.set_yticks(y)
     ax.set_yticklabels([short(s) for s in order])
     ax.set_ylim(-0.8, len(order) - 0.2)
-    ax.set_xlabel(r"Nocturnal LW$\uparrow$ bias  (model $-$ obs, W m$^{-2}$)")
+    ax.set_xlabel(r"Nocturnal LW$_\uparrow$ bias (model $-$ observation, $\mathrm{W\,m^{-2}}$)")
     handles = [
         mpatches.Patch(color=COL_TEB, label="TEB"),
         mpatches.Patch(color=COL_CLMU, label="CLM-Urban"),
         mpatches.Patch(facecolor="white", edgecolor=COL_FLAG, hatch="////",
-                       label="height-mismatch flag"),
+                       label="Minneapolis pair, height-mismatch flag"),
         mpatches.Patch(facecolor="white", edgecolor=C["dark"],
-                       label="PL-Lipowa (FOV caveat)"),
+                       label="PL-Lipowa, roof–canyon radiometer view"),
     ]
-    ax.legend(handles=handles, loc="lower right", fontsize=7.4)
+    # 2026-12-09: legend below the axis so it cannot cover any bar
+    fig.legend(handles=handles, loc="lower center", ncol=2, fontsize=7.2, frameon=False,
+               bbox_to_anchor=(0.55, 0.0), columnspacing=1.6)
     for sp in ("top", "right"):
         ax.spines[sp].set_visible(False)
-    fig.tight_layout()
-    save(fig, "fig4_lwup_bias_paired")
+    fig.tight_layout(rect=(0, 0.075, 1, 1))
+    save(fig, "f05_lwup_bias")
 
 
 # ============================================================================
@@ -357,9 +393,9 @@ def fig5():
     against the observed offset. All values READ from results/review9_*_campaigns.json."""
     T = json.load(open(ROOT / "results" / "review9_teb_campaigns.json", encoding="utf-8"))
     Cl = json.load(open(ROOT / "results" / "review9_clmu_campaigns.json", encoding="utf-8"))
-    cfg = [("baseline", "baseline", "baseline (default materials)"),
-           ("albedo", "albedo", "observed albedo"),
-           ("precip", "r9precip", "complete precipitation"),
+    cfg = [("baseline", "baseline", "Baseline (default materials)"),
+           ("albedo", "albedo", "Observed albedo"),
+           ("precip", "r9precip", "Complete precipitation"),
            ("lcz", "r9lcz", "LCZ materials"),
            ("lcz_alb", "r9lczalb", "LCZ materials + albedo"),
            ("lcz_alb_precip", "r9best", "LCZ + albedo + precipitation")]
@@ -383,11 +419,12 @@ def fig5():
     axA.axvline(1.0, color=C["grey"], lw=0.9, ls="--", zorder=1)
     axA.axvline(0.0, color=C["dark"], lw=0.5, zorder=1)
     axA.set_yticks(list(y) + [-0.86])
-    axA.set_yticklabels([c[2] for c in cfg] + ["uniform perturbations (range)"])
+    axA.set_yticklabels([c[2] for c in cfg] + ["Uniform perturbations (range)"])
     axA.set_ylim(-1.4, len(cfg) + 0.25)
-    axA.set_xlabel(r"observed-aligned slope $\hat\beta_{m|o}$, core (16 records)")
-    axA.text(lam - 0.02, len(cfg) - 0.62, f"perfect-model\nreference {lam:.2f}", fontsize=6.6,
+    axA.set_xlabel(r"Observed-aligned slope $\hat\beta_{m|o}$, core (16 records)")
+    axA.text(lam - 0.02, len(cfg) - 0.62, f"Perfect-model\nreference {lam:.2f}", fontsize=6.8,
              color=C["dark"], va="bottom", ha="right")
+    axA.text(1.0 - 0.02, len(cfg) - 0.62, "1:1", fontsize=6.8, color=C["grey"], va="bottom", ha="right")
     # (b) per-record change under LCZ materials
     core = [s for s in SITES if s not in HMISS and s != "PL-Lipowa"]
     for blk, base, col, mk in ((T.get("lcz"), T["baseline"]["per_site_dtsa"], COL_TEB, "o"),
@@ -402,12 +439,12 @@ def fig5():
             axB.scatter(PS[s]["dtsa_std"], dd, s=24, marker=mk, facecolors=("none" if flagged else col),
                         edgecolors=col, linewidths=(1.0 if flagged else 0.0), zorder=4)
     axB.axhline(0.0, color=C["dark"], lw=0.5, zorder=1)
-    axB.set_xlabel(r"Observed $\overline{\Delta T_{s-a}}$  (K)")
-    axB.set_ylabel(r"LCZ materials $-$ baseline  (K)")
+    axB.set_xlabel(r"Observed $\overline{\Delta T_{s-a}}$ (K)")
+    axB.set_ylabel(r"LCZ materials $-$ baseline (K)")
     hd = [plt.Line2D([], [], marker="o", ls="none", color=COL_TEB, ms=5, label="TEB"),
           plt.Line2D([], [], marker="^", ls="none", color=COL_CLMU, ms=5, label="CLM-Urban"),
           plt.Line2D([], [], marker="o", ls="none", mfc="none", mec=C["dark"], mew=1.0, ms=5,
-                     label="flagged record (outside core), panel (b)")]
+                     label="Flagged record, outside the core (panel b)")]
     fig.legend(handles=hd, loc="lower center", ncol=3, fontsize=6.8, frameon=False,
                bbox_to_anchor=(0.5, 0.0))
     for a_ in (axA, axB):
@@ -415,7 +452,7 @@ def fig5():
             a_.spines[sp].set_visible(False)
     panel(axA, "a", x=-0.62, y=1.0); panel(axB, "b", x=-0.20, y=1.0)
     fig.tight_layout(rect=(0, 0.07, 1, 1))
-    save(fig, "fig5_elimination")
+    save(fig, "f07_protocol")
 
 
 # ============================================================================
@@ -432,9 +469,9 @@ def fig6():
         x = np.arange(2)
         w = 0.26
         for k, (mkey, col, lab) in enumerate([
-                ("raw_mae_K", C["grey"], "no correction"),
-                ("intercept_only_locomae_K", "#b8b8b8", "intercept-only LOCO"),
-                ("albedo_locomae_K", COL_TEB, "albedo-conditioned LOCO")]):
+                ("raw_mae_K", C["grey"], "No correction"),
+                ("intercept_only_locomae_K", "#b8b8b8", "Intercept-only correction"),
+                ("albedo_locomae_K", COL_TEB, "Albedo-conditioned correction")]):
             vals = [row["TEB"][mkey], row["CLMU5"][mkey]]
             ax.bar(x + (k - 1) * w, vals, width=w, color=col, zorder=3,
                    label=lab if vkey == "all19" else None)
@@ -442,25 +479,27 @@ def fig6():
             r = row[sch]
             lo, hi = r["mae_improvement_ci95_cluster"]
             ax.text(i, max(r["raw_mae_K"], 2.0) + 0.10,
-                    f"$R^2_{{LOCO}}$={r['r2_loco']:.2f}\n"
-                    f"$\\Delta$MAE CI [{lo:.2f},{hi:.2f}]".replace("-", "−"),
-                    ha="center", va="bottom", fontsize=7.4, color=C["dark"])
-        ax.axhline(clim, color=COL_FLAG, lw=1.2, ls="--", zorder=4)
-        ax.text(1.45, clim + 0.03, "no-model albedo\nclimatology",
-                fontsize=7.4, color=COL_FLAG, va="bottom", ha="right")
+                    (f"$R^2_{{\\mathrm{{LOCO}}}}$ = {r['r2_loco']:.2f}\n"
+                     f"$\\Delta$MAE 95 % CI\n[{lo:.2f}, {hi:.2f}] K").replace("-", "−"),
+                    ha="center", va="bottom", fontsize=7.0, color=C["dark"], linespacing=1.25)
+        # 2026-12-09: the climatology line is named in the legend, not by text over the bars
+        ax.axhline(clim, color=COL_FLAG, lw=1.2, ls="--", zorder=4,
+                   label="No-model albedo climatology" if vkey == "all19" else None)
         ax.set_xticks(x)
         ax.set_xticklabels(["TEB", "CLM-Urban"])
         ps.ygrid(ax)
         for sp in ("top", "right"):
             ax.spines[sp].set_visible(False)
-    axes[0].set_ylabel(r"LOCO mean |$\overline{\Delta T_{s-a}}$ error|  (K)")
-    axes[0].set_ylim(0, 2.75)
+    axes[0].set_ylabel(r"Held-out MAE of $\overline{\Delta T_{s-a}}$ (K)")
+    axes[0].set_ylim(0, 2.95)
     hnd, lab = axes[0].get_legend_handles_labels()
-    fig.legend(hnd, lab, loc="upper center", ncol=3, fontsize=7.2,
-               frameon=False, bbox_to_anchor=(0.5, 1.06))
+    k = lab.index("No-model albedo climatology")             # bars first, reference line last
+    hnd, lab = hnd[:k] + hnd[k + 1:] + [hnd[k]], lab[:k] + lab[k + 1:] + [lab[k]]
+    fig.legend(hnd, lab, loc="upper center", ncol=2, fontsize=7.2,
+               frameon=False, bbox_to_anchor=(0.5, 1.10), columnspacing=2.0)
     panel(axes[0], "a", x=-0.16, y=1.0); panel(axes[1], "b", x=-0.06, y=1.0)
     fig.tight_layout(rect=(0, 0, 1, 0.97))
-    save(fig, "fig6_prescription")
+    save(fig, "fS1_prescription")
 
 
 # ============================================================================
@@ -469,7 +508,7 @@ def fig6():
 def fig7():
     OE = S["review5_additions"]["obs_error_propagated_to_model"]
     base = OE["baseline"]
-    fig, axes = plt.subplots(1, 2, figsize=(ps.W_DOUBLE, 2.8), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(ps.W_DOUBLE, 3.25), sharey=True)
     SETS = [("core16", "core (16)", 1.0, "-"), ("all19", "all 19", 0.45, "--")]
     # left: albedo-aligned +/-B step field (deterministic; 100 000 cluster resamples)
     ax = axes[0]
@@ -485,12 +524,9 @@ def fig7():
                     label=f"{'TEB' if sch=='TEB' else 'CLM-Urban'}, {vlab}", zorder=3)
             if vk == "core16":
                 ax.fill_between(Bs, lo, hi, color=col, alpha=0.13, lw=0, zorder=2)
-    ax.axhline(1.0, color=C["dark"], lw=0.7, ls=":", zorder=1)
-    ax.text(1.0, 1.03, "unity slope (1:1)", fontsize=6.8, color=C["dark"], va="bottom", ha="right")
-    ax.set_xlabel("albedo-aligned bias amplitude $B$  (K)")
-    ax.set_ylabel(r"observed-aligned slope $\hat\beta_{m|o}$")
+    ax.set_xlabel("Albedo-aligned bias amplitude $B$ (K)")
+    ax.set_ylabel(r"Observed-aligned slope $\hat\beta_{m|o}$")
     ax.set_xticks([0, 0.25, 0.5, 0.75, 1.0])
-    ax.legend(fontsize=6.6, loc="lower left", frameon=False, ncol=2)
     # right: independent random error (error-only draws; medians of 50 000)
     ax = axes[1]
     rn = OE["scenarios"]["random_independent"]["variants"]
@@ -504,22 +540,34 @@ def fig7():
             ax.plot(sig, med, color=col, marker=mk, ms=3.5, lw=1.1, ls=ls, alpha=alpha, zorder=3)
             if vk == "core16":
                 ax.fill_between(sig, lo, hi, color=col, alpha=0.13, lw=0, zorder=2)
-    ax.axhline(1.0, color=C["dark"], lw=0.7, ls=":", zorder=1)
-    ax.set_xlabel(r"random LW$\uparrow$ error $\sigma_E$  (W m$^{-2}$)")
-    ax.set_xticks([0, 2, 4, 5, 10])
+    ax.set_xlabel(r"Random LW$_\uparrow$ error $\sigma_E$ ($\mathrm{W\,m^{-2}}$)")
+    ax.set_xticks([0, 2, 4, 6, 8, 10])
     for a_ in axes:
         for sp in ("top", "right"):
             a_.spines[sp].set_visible(False)
         ps.ygrid(a_)
+    # 2026-12-09: same line code as Figs. 4 and 7 (reference dotted, 1:1 dashed grey), and every line
+    # is named in one legend below the panels instead of in the caption or over the shading
     lam = S["headline_obs"]["variants"]["excl_mpls_lipowa"]["pearson_r"] ** 2
     for a_ in axes:
-        a_.axhline(lam, color=C["dark"], lw=0.8, ls="--", zorder=1)
-    axes[1].text(9.8, lam + 0.03, f"perfect-model reference, core ({lam:.2f})", fontsize=6.8,
-                 color=C["dark"], va="bottom", ha="right")
+        a_.axhline(lam, color=C["dark"], lw=1.0, ls=":", zorder=1)
+        a_.axhline(1.0, color=C["grey"], lw=0.9, ls="--", zorder=1)
     axes[0].set_ylim(-0.6, 1.4)
+    L2 = plt.Line2D
+    hd = [L2([], [], color=COL_TEB, marker="o", ms=3.5, lw=1.1, label="TEB, core (16)"),
+          L2([], [], color=COL_CLMU, marker="^", ms=3.5, lw=1.1, label="CLM-Urban, core (16)"),
+          L2([], [], color=COL_TEB, marker="o", ms=3.5, lw=1.1, ls="--", alpha=0.45, label="TEB, all 19"),
+          L2([], [], color=COL_CLMU, marker="^", ms=3.5, lw=1.1, ls="--", alpha=0.45, label="CLM-Urban, all 19"),
+          # 2026-12-10 (review 10): one swatch per scheme, in the band's own colour and alpha
+          mpatches.Patch(facecolor=COL_TEB, alpha=0.13, lw=0, label="TEB 95 % interval, core"),
+          mpatches.Patch(facecolor=COL_CLMU, alpha=0.13, lw=0, label="CLM-Urban 95 % interval, core"),
+          L2([], [], color=C["dark"], lw=1.0, ls=":", label=f"Perfect-model reference, core ({lam:.2f})"),
+          L2([], [], color=C["grey"], lw=0.9, ls="--", label="1:1")]
+    fig.legend(handles=hd, loc="lower center", ncol=4, fontsize=6.8, frameon=False,
+               bbox_to_anchor=(0.5, 0.0), handlelength=1.8, columnspacing=1.2)
     panel(axes[0], "a", x=-0.16, y=1.0); panel(axes[1], "b", x=-0.06, y=1.0)
-    fig.tight_layout()
-    save(fig, "fig7_scenarios")
+    fig.tight_layout(rect=(0, 0.13, 1, 1))
+    save(fig, "f06_scenarios")
 
 
 if __name__ == "__main__":
@@ -530,4 +578,4 @@ if __name__ == "__main__":
     fig5()
     fig6()
     fig7()
-    print("wrote:", sorted(p.name for p in FIGDIR.glob("fig*.p*")))
+    print("wrote:", sorted(p.name for p in FIGDIR.glob("f[0S]*.p*")))

@@ -1,0 +1,25 @@
+TEB   baseline         core b 0.228 P fixed 0.0248 joint 0.0768 | WCR bound 0.022 central(0.41) 0.183 | 17 joint 0.046 18 joint 0.014 19 joint 0.013
+TEB   albedo           core b 0.254 P fixed 0.0507 joint 0.1050 | WCR bound 0.042 central(0.41) 0.219 | 17 joint 0.062 18 joint 0.023 19 joint 0.020
+TEB   precip           core b 0.174 P fixed 0.0131 joint 0.0480 | WCR bound 0.012 central(0.41) 0.102 | 17 joint 0.028 18 joint 0.008 19 joint 0.008
+TEB   lcz              core b 0.395 P fixed 0.1805 joint 0.2079 | WCR bound 0.217 central(0.41) 0.467 | 17 joint 0.123 18 joint 0.044 19 joint 0.041
+TEB   lcz_alb          core b 0.427 P fixed 0.2380 joint 0.2568 | WCR bound 0.260 central(0.41) 0.520 | 17 joint 0.156 18 joint 0.063 19 joint 0.054
+TEB   lcz_alb_precip   core b 0.380 P fixed 0.1729 joint 0.1977 | WCR bound 0.198 central(0.41) 0.439 | 17 joint 0.121 18 joint 0.044 19 joint 0.040
+TEB   probe_TC_half    core b 0.268 P fixed 0.0247 joint 0.0699 | WCR bound 0.038 central(0.41) 0.226 | 17 joint 0.044 18 joint 0.013 19 joint 0.013
+TEB   probe_TC_double  core b 0.209 P fixed 0.0375 joint 0.0881 | WCR bound 0.031 central(0.41) 0.179 | 17 joint 0.051 18 joint 0.019 19 joint 0.016
+TEB   probe_TI_half    core b 0.297 P fixed 0.0496 joint 0.0931 | WCR bound 0.063 central(0.41) 0.296 | 17 joint 0.056 18 joint 0.017 19 joint 0.017
+TEB   probe_TI_double  core b 0.189 P fixed 0.0251 joint 0.0750 | WCR bound 0.019 central(0.41) 0.137 | 17 joint 0.044 18 joint 0.015 19 joint 0.013
+TEB   probe_ROOF_light core b 0.309 P fixed 0.1023 joint 0.1284 | WCR bound 0.150 central(0.41) 0.338 | 17 joint 0.070 18 joint 0.022 19 joint 0.022
+TEB   probe_EMIS_low   core b 0.232 P fixed 0.0251 joint 0.0787 | WCR bound 0.023 central(0.41) 0.200 | 17 joint 0.048 18 joint 0.015 19 joint 0.014
+CLMU5 baseline         core b 0.182 P fixed 0.0521 joint 0.0556 | WCR bound 0.098 central(0.41) 0.239 | 17 joint 0.025 18 joint 0.007 19 joint 0.007
+CLMU5 albedo           core b 0.222 P fixed 0.0664 joint 0.0699 | WCR bound 0.118 central(0.41) 0.266 | 17 joint 0.031 18 joint 0.009 19 joint 0.009
+CLMU5 r9precip         core b 0.129 P fixed 0.0301 joint 0.0322 | WCR bound 0.067 central(0.41) 0.189 | 17 joint 0.015 18 joint 0.004 19 joint 0.004
+CLMU5 r9lcz            core b 0.140 P fixed 0.0073 joint 0.0349 | WCR bound 0.006 central(0.41) 0.104 | 17 joint 0.016 18 joint 0.004 19 joint 0.004
+CLMU5 r9lczalb         core b 0.190 P fixed 0.0157 joint 0.0462 | WCR bound 0.015 central(0.41) 0.150 | 17 joint 0.022 18 joint 0.006 19 joint 0.006
+CLMU5 r9best           core b 0.130 P fixed 0.0100 joint 0.0325 | WCR bound 0.007 central(0.41) 0.077 | 17 joint 0.015 18 joint 0.004 19 joint 0.004
+CLMU5 r9cols           core b 0.182 P fixed 0.0521 joint 0.0556 | WCR bound 0.098 central(0.41) 0.239 | 17 joint 0.025 18 joint 0.007 19 joint 0.007
+CLMU5 r9p_TK_half      core b 0.189 P fixed 0.0570 joint 0.0569 | WCR bound 0.105 central(0.41) 0.246 | 17 joint 0.026 18 joint 0.007 19 joint 0.007
+CLMU5 r9p_TK_double    core b 0.177 P fixed 0.0481 joint 0.0554 | WCR bound 0.094 central(0.41) 0.232 | 17 joint 0.024 18 joint 0.007 19 joint 0.007
+CLMU5 r9p_CV_half      core b 0.207 P fixed 0.0706 joint 0.0641 | WCR bound 0.123 central(0.41) 0.260 | 17 joint 0.030 18 joint 0.008 19 joint 0.008
+CLMU5 r9p_CV_double    core b 0.133 P fixed 0.0261 joint 0.0438 | WCR bound 0.058 central(0.41) 0.184 | 17 joint 0.019 18 joint 0.005 19 joint 0.005
+CLMU5 r9p_EMIS_low     core b 0.209 P fixed 0.0645 joint 0.0692 | WCR bound 0.117 central(0.41) 0.261 | 17 joint 0.032 18 joint 0.009 19 joint 0.009
+wrote results/review10_lambda_joint.json

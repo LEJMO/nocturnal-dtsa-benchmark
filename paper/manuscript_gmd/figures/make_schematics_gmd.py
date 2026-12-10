@@ -26,6 +26,9 @@ HERE = Path(__file__).resolve(); FIGDIR = HERE.parent; ROOT = HERE.parents[3]
 sys.path.insert(0, str(ROOT / "scripts"))
 import pubstyle as ps  # noqa: E402
 ps.apply()
+# GMD: one font family per figure (2026-12-09) -> math in Arial, no fallback family
+plt.rcParams.update({"mathtext.fontset": "custom", "mathtext.rm": "Arial", "mathtext.it": "Arial:italic",
+                     "mathtext.bf": "Arial:bold", "mathtext.sf": "Arial", "mathtext.fallback": None})
 C = ps.C
 COL_OBS, COL_TEB, COL_CLMU, COL_FLAG = C["dark"], C["hero"], C["orange"], C["verm"]
 NAVY = "#1F4E79"
@@ -65,7 +68,7 @@ def txt(ax, x, y, s, size=5.8, weight="normal", ha="left", va="top", color=C["da
     return ax.text(x, y, s, fontsize=size, fontweight=weight, ha=ha, va=va, color=color, zorder=5, **kw)
 def panel(ax, x, y, letter, label, size=6.8):
     t = txt(ax, x, y, f"({letter})", size, "bold", va="center")
-    txt(ax, x + 4.2, y, label.upper(), size - 0.6, "bold", va="center", color="#444444")
+    txt(ax, x + 4.2, y, label, size, "bold", va="center", color="#444444")   # sentence case (Copernicus)
 def badge(ax, x, y, n, s=4.2):
     ax.add_patch(Rectangle((x, y - s), s, s, fc=NAVY, ec="none", zorder=4))
     txt(ax, x + s / 2, y - s / 2, str(n), 7.0, "bold", ha="center", va="center", color="white")
@@ -78,7 +81,7 @@ def scatter_obs_albedo(axi, label_size=5.2, ms=9, ticks=True):
     axi.scatter(alb[flag], obs[flag], s=ms, facecolors="none", edgecolors=COL_FLAG, lw=0.7, zorder=3)
     xx = np.array([alb.min() - 0.005, alb.max() + 0.005]); axi.plot(xx, a_alb + b_alb * xx, color=COL_TEB, lw=0.9, zorder=2)
     axi.axhline(0, color=EDGE, lw=0.4, zorder=1)
-    axi.set_xlabel("observed midday albedo", fontsize=label_size, labelpad=1.5)
+    axi.set_xlabel("Midday albedo", fontsize=label_size, labelpad=1.5)
     axi.set_ylabel(r"$\overline{\Delta T_{s-a}}$ (K)", fontsize=label_size, labelpad=1.5)
     axi.tick_params(labelsize=label_size - 0.4, length=1.5, width=0.4, pad=1)
     if not ticks: axi.set_xticks([]); axi.set_yticks([])
@@ -114,8 +117,9 @@ def pict_crosssite(axi):
     for arr, col, mk in ((teb, COL_TEB, "o"), (clmu, COL_CLMU, "^")):
         axi.scatter(obs[~flag], arr[~flag], s=5, marker=mk, color=col, lw=0, zorder=3)
     axi.set_xlim(lim); axi.set_ylim(lim); axi.set_aspect("equal"); axi.set_xticks([]); axi.set_yticks([]); thin(axi)
-    axi.text(0.97, 0.03, "obs", transform=axi.transAxes, fontsize=4.2, ha="right", va="bottom", color=C["grey"])
-    axi.text(0.03, 0.97, "model", transform=axi.transAxes, fontsize=4.2, ha="left", va="top", color=C["grey"])
+    # axis words sit in the empty bottom-right corner and the empty left strip, clear of the points
+    axi.text(0.97, 0.03, "obs.", transform=axi.transAxes, fontsize=5.0, ha="right", va="bottom", color=C["grey"])
+    axi.set_ylabel("model", fontsize=5.0, labelpad=1.0, color=C["grey"])
 
 # ============================================================================= Figure 1
 def elbow(ax, pts, color=NAVY, lw=0.9, ls="-", z=3):
@@ -136,25 +140,31 @@ def fig_design():
     panel(ax, XA, 96.5, "a", "Inputs")
     box(ax, XA, 71, WA, 21.5, F1_DATA, edge=NAVY, r=0.8)
     txt(ax, XA + 1.8, 90.5, "Observations", H, "bold")
-    txt(ax, XA + 1.8, 85, "Urban-PLUMBER\n19 records · 18 towers · 16 cities\n30-min LW↑, LW↓, $T_a$\nalbedo · geometry", B, linespacing=LS)
+    txt(ax, XA + 1.8, 85, "Urban-PLUMBER\n19 records · 18 towers · 16 cities\n30-min LW$_\\uparrow$, LW$_\\downarrow$, $T_a$\nalbedo · geometry", B, linespacing=LS)
     box(ax, XA, 48, WA, 19.5, F1_DATA, edge=NAVY, r=0.8)
     txt(ax, XA + 1.8, 65.5, "Simulations", H, "bold")
     txt(ax, XA + 1.8, 60, "TEB 4.1.2 · CLM-Urban (CLM5.0)\noffline · shared forcing\ndefault materials", B, linespacing=LS)
     box(ax, XA, 21, WA, 23, F1_METHOD, edge=F1_EDGE, r=0.8)
     txt(ax, XA + 1.8, 42, "Observed association", H, "bold")
-    axi = fig.add_axes([0.04, 0.235, 0.105, 0.13]); scatter_obs_albedo(axi, label_size=4.3, ms=5, ticks=False)
-    txt(ax, 16.5, 37, f"albedo vs. mean $\\Delta T_{{s-a}}$\n$r={r_alb:.2f}$ (core 16)\n${b_alb/10:.1f}$ K per 0.1 albedo\nassociation only", SM, linespacing=LS)
+    axi = fig.add_axes([0.052, 0.235, 0.093, 0.13]); scatter_obs_albedo(axi, label_size=5.0, ms=5, ticks=False)
+    rr, bb = f"{r_alb:.2f}".replace("-", "−"), f"{b_alb/10:.1f}".replace("-", "−")   # text minus, no math spacing
+    txt(ax, 15.6, 37, f"albedo vs. mean offset\n$r$ = {rr} (core 16)\n{bb} K per 0.1 albedo\nassociation only", SM, linespacing=LS)
 
     # -- (b) common processing ------------------------------------------------------
     panel(ax, XB, 96.5, "b", "Common processing")
     box(ax, XB, 74, WB, 18.5, F1_METHOD, edge=F1_EDGE, r=0.8)
     txt(ax, XB + 1.8, 90.5, "Matched nocturnal data", H, "bold")
-    txt(ax, XB + 1.8, 85, "observed & simulated LW↑\none sampling mask", B, linespacing=LS)
+    txt(ax, XB + 1.8, 85, "observed and simulated LW$_\\uparrow$\none sampling mask", B, linespacing=LS)
     box(ax, XB, 30, WB, 37, F1_METHOD, edge=F1_EDGE, r=0.8)
     xm = XB + WB / 2
     txt(ax, XB + 1.8, 65, "Radiometric diagnostic", H, "bold")
-    txt(ax, xm, 56.5, r"$T_s=\left[\dfrac{\mathrm{LW}_\uparrow-(1-\varepsilon)\,\mathrm{LW}_\downarrow}{\varepsilon\sigma}\right]^{1/4}$",
+    # stacked fraction with plain brackets drawn as lines: \left[ \right] would pull in a sized-delimiter font
+    txt(ax, xm + 1.2, 56.5, r"$\dfrac{\mathrm{LW}_\uparrow-(1-\varepsilon)\,\mathrm{LW}_\downarrow}{\varepsilon\sigma}$",
         5.8, ha="center", va="center")
+    txt(ax, xm - 10.2, 56.5, r"$T_s=$", 5.8, ha="left", va="center")
+    for xb, sgn in ((xm - 7.0, 1), (xm + 9.4, -1)):               # tall square brackets
+        ax.plot([xb + sgn * 0.6, xb, xb, xb + sgn * 0.6], [60.2, 60.2, 52.8, 52.8], color=C["dark"], lw=0.5, zorder=5)
+    txt(ax, xm + 9.7, 60.6, r"$1/4$", 4.6, ha="left", va="center")
     txt(ax, xm, 48.5, r"$\varepsilon=0.95$", 5.8, ha="center", va="center")
     ax.plot([XB + 2.5, XB + WB - 2.5], [45, 45], color=F1_EDGE, lw=0.5, zorder=2)
     txt(ax, XB + 1.8, 42.5, "Record-mean offset", B, "bold")
@@ -163,8 +173,8 @@ def fig_design():
 
     # -- (c) evaluation --------------------------------------------------------------
     panel(ax, XC, 96.5, "c", "Evaluation")
-    rows = [(74, 1, "Temporal skill", "LW↑ time series\n$r$ · cRMSE · agreement", pict_timeseries),
-            (52, 2, "Bias & benchmarks", "mean bias · MAE\nREG2 · KM3\nleave-one-city-out", pict_bars),
+    rows = [(74, 1, "Temporal skill", "LW$_\\uparrow$ time series\n$r$ · cRMSE · agreement", pict_timeseries),
+            (52, 2, "Bias and benchmarks", "mean bias · MAE\nREG2 · KM3\nleave-one-city-out", pict_bars),
             (30, 3, "Cross-site gradient", "spread $s_m/s_o$ · ordering $r$\nslope $\\hat\\beta=r\\,(s_m/s_o)$\n1:1 reference", pict_crosssite)]
     for y0, n, head, body, pict in rows:
         box(ax, XC, y0, WC, 18.5, F1_AXES, edge=F1_EDGE, r=0.8)
@@ -182,7 +192,7 @@ def fig_design():
     panel(ax, XA + 1.8, 15, "d", "Targeted robustness checks", size=6.4)
     cols = [(XA + 1.8, "Observation uncertainty", "random · placement · error budget\nalbedo-aligned · radiometer view"),
             (37, "Sampling", "city clusters · seasons\nepochs · record sets"),
-            (70, "Model settings", "uniform & LCZ materials · albedo\nprecipitation · spin-up · probe")]
+            (70, "Model settings", "uniform and LCZ materials · albedo\nprecipitation · spin-up · probe")]
     for x0, head, body in cols:
         txt(ax, x0, 11, head, B, "bold"); txt(ax, x0, 7.6, body, SM, linespacing=LS)
     for xd in (34.5, 67.5): ax.plot([xd, xd], [4, 12.5], color=F1_EDGE, lw=0.5)
@@ -240,10 +250,12 @@ def graphical_abstract():
 
 if __name__ == "__main__":
     f = fig_design()
-    f.savefig(FIGDIR / "fig0_design.pdf", bbox_inches="tight"); f.savefig(FIGDIR / "fig0_design.png", dpi=300, bbox_inches="tight")
+    f.savefig(FIGDIR / "f01_design.pdf", bbox_inches="tight", metadata={"CreationDate": None}); f.savefig(FIGDIR / "f01_design.png", dpi=300, bbox_inches="tight")
+    if "--ga" not in sys.argv:          # GMD has no graphical abstract; the Elsevier one is opt-in
+        print("wrote f01_design.{pdf,png}"); raise SystemExit(0)
     g = graphical_abstract()
     g.savefig(FIGDIR / "graphical_abstract.pdf"); g.savefig(FIGDIR / "graphical_abstract.png", dpi=300)
     g.savefig(FIGDIR / "graphical_abstract_600dpi.tiff", dpi=600, pil_kwargs={"compression": "tiff_lzw"})
     from PIL import Image
     im = Image.open(FIGDIR / "graphical_abstract.png"); print("GA png px:", im.size, "(min 1328x531)")
-    print("wrote fig0_design.{pdf,png}, graphical_abstract.{pdf,png,tiff}")
+    print("wrote f01_design.{pdf,png}, graphical_abstract.{pdf,png,tiff}")

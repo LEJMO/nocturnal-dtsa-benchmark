@@ -17,7 +17,7 @@ import numpy as np
 import xarray as xr
 
 ROOT = Path(__file__).resolve().parents[2]
-SCR = ROOT / "투고가능성평가/재검증_2026-08/scripts"
+SCR = ROOT / "analysis/revalidation_2026-08/scripts"
 SIG, EPS = 5.67e-8, 0.95
 SEED = 20260916
 

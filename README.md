@@ -13,23 +13,57 @@ working title *An albedo-organized gradient in nocturnal surface–air
 temperature offsets across cities: a flux-tower benchmark for urban canopy
 schemes*. The analysis code, the statistics package and every number carried
 over from v1.0.0 are unchanged; v1.1.0 adds the material listed under
-[Release v1.1.0](#release-v110), and v1.2.0 adds the protocol experiments and
-re-analyses of the GMD manuscript listed under [Release v1.2.0](#release-v120).
+[Release v1.1.0](#release-v110), v1.2.0 adds the protocol experiments and
+re-analyses of the GMD manuscript listed under [Release v1.2.0](#release-v120),
+and v1.2.1 is the exact version behind the submitted figures and tables
+([Release v1.2.1](#release-v121)).
 
 The paper derives the nocturnal apparent radiometric surface temperature from
 tower upward and downward longwave radiation at 19 records of the harmonized
 Urban-PLUMBER collection, shows that its offset from tower air temperature
-forms an albedo-organized cross-site gradient, and tests whether two urban
+forms a cross-site gradient associated with observed albedo, and tests whether two urban
 canopy schemes run offline with default materials, TEB v4.1.2 and CLM-Urban
 (CLM5.0/CLMU), reproduce that gradient. Every number, table and figure in the
 manuscript and its Supplementary Material is produced by the code in this
 repository from `results/paper_stats_v1.json`, which the code also regenerates
 from the observations and the archived model output.
 
-Archived releases: v1.2.0 <https://doi.org/10.5281/zenodo.24994592> (this version; the two large
-files of that record are split into parts, see `REASSEMBLE_SPLIT_FILES.txt` there) and v1.0.0 <https://doi.org/10.5281/zenodo.23205916>; concept DOI for
+Archived releases: v1.2.1 <https://doi.org/10.5281/zenodo.25035714> (this version), v1.2.0
+<https://doi.org/10.5281/zenodo.24994592> (the two large files of these records are split into
+parts, see `REASSEMBLE_SPLIT_FILES.txt` there) and v1.0.0 <https://doi.org/10.5281/zenodo.23205916>; concept DOI for
 all versions: <https://doi.org/10.5281/zenodo.23205915>. v1.1.0 exists as a Git
 tag only and was not deposited separately.
+
+## Release v1.2.1
+
+The exact version of the code behind the figures and tables of the submitted GMD manuscript
+(v1.2.0 was tagged before the final figure and table edits).
+
+* `paper/manuscript_gmd/figures/` — the submitted figures, now named after their figure numbers
+  (`f01_design` … `f07_protocol`, `fS1_prescription`; see Level 1), and their generators
+  `make_figures_gmd.py` and `make_schematics_gmd.py`. Regenerating them in this tree gives the
+  submitted PNG and PDF figures.
+* `paper/manuscript_gmd/tables/` — the submitted tables. Eight are written byte for byte, by
+  `analysis/review9_2026-11-30/make_tables_r9.py` (Tables 7, S5–S8), the Level 1 generators
+  (Tables 2 and S1) and `analysis/review10_2026-12-10/make_table_s9.py` (Table S9); the other eight were carried over from the manuscript_dtsa generator output and differ
+  from it only in typography. `verify_tables_gmd.py` checks that those eight carry exactly the
+  numbers their generators write.
+* `analysis/review10_2026-12-10/lambda_joint_inference.py` and `results/review10_lambda_joint.json`
+  — the perfect-model reference r²(o, albedo) resampled jointly with the model metrics in the
+  city-cluster bootstrap, and the restricted wild cluster bootstrap test at the data bound and at
+  the central level of the error budget, for every protocol experiment and record set.
+* `data/urban_plumber_v1_source_checksums.json` — SHA-256 and MD5 of the two Urban-PLUMBER v1
+  archives the analysis reads (`Urban-PLUMBER_FullCollection_v1.zip`,
+  `Urban-PLUMBER_obs_only_v1.zip`; MD5 equal to Zenodo's) and of the per-site NetCDF and CSV files.
+* `analysis/review9_2026-11-30/r9common.py` now points at the renamed `analysis/revalidation_2026-08/scripts`; in v1.2.0 it still named the project folder, so the review-9 scripts that import it did not start in this tree.
+* README, `CITATION.cff`, `.zenodo.json` and `THIRD_PARTY_NOTICES.md` corrected (Level 1 now documents
+  the GMD generators; the stale SUEWS note is removed; funding is the NRF grant only; licence and
+  platform of the container image).
+
+The Zenodo record of v1.2.1 carries the model output bundle and the container image of v1.2.0
+unchanged (`model_output_v1.2.0.tar.gz` and `clmu-app_1.1_docker-image.tar.gz`, split into parts)
+and the new source archive. `RELEASE_MANIFEST_v1.2.1_additions.json` lists every file that differs
+from v1.2.0.
 
 ## Release v1.2.0
 
@@ -51,7 +85,8 @@ Added to the repository:
   logs of each new campaign; `external/clmu_r9*/` — CLM-Urban run parameters,
   modification logs and build and run logs.
 * `paper/manuscript_gmd/figures/` and `paper/manuscript_gmd/tables/` — figure
-  generators, figures and tables of the GMD manuscript.
+  generators, figures and tables of the GMD manuscript as of 30 November 2026
+  (superseded by v1.2.1).
 
 Added to the Zenodo record: `model_output_v1.2.0.tar.gz` with its manifest
 (everything of `model_output_v1.1.0.tar.gz` below, plus the TEB outputs and
@@ -73,11 +108,11 @@ Added to the repository:
   and run parameters actually used for each of the 19 records (v1.0.0 shipped
   them for six records under `external/clmu_g1/`);
 * `external/suews_g1/` — configuration and scripts of the auxiliary SUEWS runs
-  at the six gate records, reported in Supplement Sect. S2 and not part of the
-  evaluation;
+  at the six gate records, mentioned in Supplement Sect. S2; no SUEWS result is
+  used in the manuscript;
 * `results/kg1_radiometric_rerun_2026-11-30.txt` — re-run output of
-  `kg1_radiometric.py`, the source of the emissivity-sensitivity numbers and of
-  the SUEWS slope quoted in the manuscript.
+  `kg1_radiometric.py`, the source of the emissivity-sensitivity numbers (it also
+  prints a slope for the auxiliary SUEWS runs, which the manuscript does not use).
 
 Prepared for the Zenodo record as separate files (too large for the repository; v1.1.0 was not deposited, and the v1.2.0 files contain these):
 
@@ -90,12 +125,18 @@ Prepared for the Zenodo record as separate files (too large for the repository; 
   and the SUEWS outputs. Unpacked at the repository root it fills the
   `external/` paths that the Level 3 scripts read.
 * `clmu-app_1.1_docker-image.tar.gz` — `docker save` of the container image
-  `envdes/clmu-app:1.1` (image digest
+  `envdes/clmu-app:1.1` (index digest
   `sha256:16c21b0276a4c865fe32a63ced28470c459f993d69459aa6186bf34bf362482a`;
+  the saved copy is the linux/amd64 image, manifest digest
+  `sha256:903cc16b692782a4cb6ae72c4f5d71ce0ec4bccb7ebba6cca269445ad9e77569`,
+  config `sha256:0591b2e43e2def1600bba50e7de77513e1c981b319d1817fbe1c7b6b624c353d`;
   load with `docker load -i`). Its CLM source tree is identical to CTSM tag
   `release-clm5.0.37` (<https://doi.org/10.5281/zenodo.11176755>). The image
-  is redistributed unchanged for archival; it was built by the pyclmuapp
-  authors (<https://doi.org/10.5281/zenodo.15464059>).
+  is redistributed unchanged for reproducibility; it was built by the pyclmuapp
+  authors (<https://doi.org/10.5281/zenodo.15464059>). Its CLM source is under
+  the CTSM licence of UCAR and pyclmuapp under the MIT licence, both of which
+  permit redistribution with their notices (`THIRD_PARTY_NOTICES.md`); the
+  operating-system packages keep their own open-source licences.
 Software citation: `CITATION.cff`.
 
 ## Contents
@@ -112,10 +153,12 @@ external/         archived model-run configurations and the outputs the chain re
                   TEB namelists and baseline LW-up output per record, TEB/CLM-Urban
                   campaign summaries, CLM-Urban per-record results and surface data,
                   probe summaries, the CLM-Urban runner scripts
-paper/manuscript_dtsa/figures/   figure generators and the figures as submitted
+paper/manuscript_gmd/figures/    GMD figure generators and the submitted figures (f01-f07, fS1)
+paper/manuscript_gmd/tables/     the submitted GMD tables and verify_tables_gmd.py
+paper/manuscript_dtsa/figures/   figure generators of the earlier manuscript (v1.0.0)
 paper/manuscript_dtsa/tables/    table generators' output (LaTeX) and the site master table
 scripts/          corpus builder, TEB input builder, shared figure style
-src/              corpus loader and the differentiable single-layer probe model
+src/              corpus loader and the minimal single-layer model dSLUCM (Supplement Sect. S1)
 patches/          local modifications to TEB v4.1.2 (CeCILL-licensed, see patches/README.md)
 data/             where the Urban-PLUMBER collection goes (not redistributed; data/README.md)
 RELEASE_MANIFEST.json   SHA-256 of every file, source path in the research project,
@@ -149,8 +192,9 @@ with the image `envdes/clmu-app:1.1` for CLM-Urban.
 ### Level 1: tables and figures from the shipped statistics (no data needed)
 
 ```
-python paper/manuscript_dtsa/figures/make_figures.py       # Figs. 2-7 and S1
-python paper/manuscript_dtsa/figures/make_schematics.py    # Fig. 1 and the graphical abstract
+python paper/manuscript_gmd/figures/make_figures_gmd.py     # Figs. 2-7 and S1 (f02-f07, fS1)
+python paper/manuscript_gmd/figures/make_schematics_gmd.py  # Fig. 1 (f01_design)
+python analysis/review9_2026-11-30/make_tables_r9.py        # Tables 7, S5, S6, S7, S8 (GMD layout)
 python analysis/revalidation_2026-08/scripts/review5_table1_rebuild.py          # Table 1 (table1_sites.tex)
 python analysis/revalidation_2026-08/scripts/v10_metatable.py                   # Table 2 (table3_geometry.tex; needs data/, see below)
 python analysis/revalidation_2026-08/scripts/review5_provenance_table.py        # Table 3 (table4_provenance.tex)
@@ -160,21 +204,25 @@ python analysis/revalidation_2026-08/scripts/review7_table_metric_families.py   
 python analysis/revalidation_2026-08/scripts/review7_table_benchmark_protocols.py  # Table S1 (tableA1_benchmark_protocols.tex)
 python analysis/revalidation_2026-08/scripts/review8_table_b1.py                # Table S3
 python analysis/revalidation_2026-08/scripts/review8_table_material_K.py        # Table S4
+python paper/manuscript_gmd/tables/verify_tables_gmd.py     # GMD Tables 1, 3-6, S2-S4 carry the generators' numbers
 ```
 
+The `revalidation_2026-08` table generators write the earlier layout to
+`paper/manuscript_dtsa/tables/`; the GMD versions of those eight tables in
+`paper/manuscript_gmd/tables/` differ from that output only in typography
+(math minus signs, thin spaces before per cent signs, "CLM-Urban" for "CLMU5",
+powers of ten, captions), which `verify_tables_gmd.py` checks number by number.
 Table numbers follow the order of appearance in the manuscript, which differs
-from the historical file names given in parentheses. Figure files map to the
-manuscript as follows: `fig0_design` → Fig. 1, `fig1_dtsa_ranked` → Fig. 2,
-`fig2_core_albedo` → Fig. 3, `fig3_model_vs_obs` → Fig. 4,
-`fig4_lwup_bias_paired` → Fig. 5, `fig7_scenarios` → Fig. 6,
-`fig5_elimination` → Fig. 7, `fig6_prescription` → Fig. S1,
-`graphical_abstract` → graphical abstract.
+from the historical file names given in parentheses. The figure files are named
+after their figure numbers (`f01_design` = Fig. 1 … `f07_protocol` = Fig. 7,
+`fS1_prescription` = Fig. S1).
 
-Checked for this release: regenerating all nine PNG figures inside this tree
-gives files identical pixel for pixel to the submitted figures, and eight of
-the nine table generators rewrite the shipped LaTeX tables byte for byte.
-`v10_metatable.py` (Table 2) additionally reads the site-metadata CSVs of the
-raw collection and therefore needs step 1 of Level 2.
+Checked for release v1.2.1: regenerating the eight GMD figures inside this tree
+gives PNG and PDF files identical byte for byte to the submitted figures (the PDFs carry no creation date);
+`make_tables_r9.py` rewrites its five tables byte for byte; and
+`verify_tables_gmd.py` passes for the other eight. `v10_metatable.py` (Table 2)
+additionally reads the site-metadata CSVs of the raw collection and therefore
+needs step 1 of Level 2.
 
 ### Level 2: the statistics package from observations and archived model output
 
@@ -253,8 +301,9 @@ Shipped as archived artifacts because no committed script writes them:
 `evidence/probe_rows.csv` (TEB material-perturbation envelope, produced from
 the runs described in `evidence/probe_invocation_notes.md` whose namelists are
 under `external/teb_probe/`). Two further results files are regenerated only
-from raw model output that is not redistributed (Level 3):
-`results/review5_constrained.json` and `results/review5_run_provenance.json`.
+from raw model output (Level 3):
+`results/review5_constrained.json` and `results/review5_run_provenance.json`
+(the subset of raw output they need is in the Zenodo model-output bundle).
 `results/review5_obs_error_ordering.json` is written by
 `review5_obs_error_into_model_ordering.py` and is quoted in the Supplement
 directly; it is not folded into `paper_stats_v1.json`.
@@ -267,7 +316,7 @@ the masking and alignment convention was copied verbatim into the others.
 are the outputs of the two campaign evaluators and are kept for reference;
 the chain takes the campaign numbers from `review5_constrained_experiments.py`.
 
-The differentiable single-layer probe of Supplementary Sect. S1 is
+The minimal single-layer model dSLUCM of Supplement Sect. S1 is
 `src/models/dslucm_forward.py` with the structural variants in
 `analysis/revalidation_2026-08/scripts/dslucm_surgery.py`, which writes
 `external/dslucm_surgery/results.json` (requires JAX and Equinox).
@@ -307,6 +356,20 @@ this repository. The subset that the scripts read — enough to regenerate
 — is in `model_output_v1.2.0.tar.gz` on the Zenodo record (see
 [Release v1.2.0](#release-v120)).
 
+Not archived: the perturbed surface datasets of the earlier five-site CLM-Urban
+perturbation study (Supplement Sect. S9; its per-run summaries are under
+`external/clmu_probe/`, and the 19-record perturbation experiments of v1.2.0
+supersede it), and the driver logs of the TEB baseline runs (their output is
+archived under `external/teb_runs/` and a fresh build reproduces it bit for bit,
+Supplement Sect. S2).
+
+The perfect-model reference with its own sampling uncertainty (review 10):
+
+```
+python analysis/review10_2026-12-10/lambda_joint_inference.py   # results/review10_lambda_joint.json
+python analysis/review10_2026-12-10/make_table_s9.py            # Table S9 (tableS9_lambda_joint.tex)
+```
+
 ## Changes relative to the research project
 
 The code was copied from the authors' research project without touching any
@@ -341,10 +404,7 @@ article and the archived software release (`CITATION.cff`).
 ## Funding
 
 National Research Foundation of Korea (NRF) grant funded by the Korea
-government (MSIT), RS-2023-00259403; Knowledge-based Environmental
-Specialized Graduate Program through the Korea Environment Industry &
-Technology Institute (KEITI), funded by the Ministry of Climate, Energy, and
-Environment (MCEE).
+government (MSIT), RS-2023-00259403.
 
 ## Contact
 

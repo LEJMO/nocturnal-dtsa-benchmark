@@ -1,0 +1,41 @@
+\begin{table}[!tbp]
+\centering
+\caption{Slope of every protocol experiment tested against the perfect-model reference, with the reference's own sampling uncertainty.}
+\label{tab:lambdajoint}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccccccc}
+\toprule
+ & \multicolumn{5}{c}{Conservative core (16 records)} & \multicolumn{5}{c}{All 19 records} \\
+Configuration & $\hat\beta_{m|o}$ & $P$ & $P_{\mathrm{joint}}$ & $p_{\mathrm{bound}}$ & $p_{\mathrm{central}}$ & $\hat\beta_{m|o}$ & $P$ & $P_{\mathrm{joint}}$ & $p_{\mathrm{bound}}$ & $p_{\mathrm{central}}$ \\
+\midrule
+\multicolumn{11}{l}{\emph{TEB}} \\
+Default materials & 0.23 & 0.025 & 0.077 & 0.022 & 0.183 & 0.23 & 0.002 & 0.013 & 0.004 & 0.001 \\
+Observed albedo & 0.25 & 0.051 & 0.105 & 0.042 & 0.219 & 0.27 & 0.006 & 0.020 & 0.007 & 0.002 \\
+Complete precipitation & 0.17 & 0.013 & 0.048 & 0.012 & 0.102 & 0.22 & 0.001 & 0.008 & 0.005 & 0.001 \\
+LCZ materials & 0.40 & 0.181 & 0.208 & 0.217 & 0.467 & 0.32 & 0.018 & 0.041 & 0.027 & 0.004 \\
+LCZ + albedo & 0.43 & 0.238 & 0.257 & 0.260 & 0.520 & 0.36 & 0.031 & 0.054 & 0.033 & 0.006 \\
+LCZ + albedo + precipitation & 0.38 & 0.173 & 0.198 & 0.198 & 0.439 & 0.33 & 0.018 & 0.040 & 0.022 & 0.004 \\
+Conductivity $\times0.5$ & 0.27 & 0.025 & 0.070 & 0.038 & 0.226 & 0.20 & 0.002 & 0.013 & 0.020 & 0.004 \\
+Conductivity $\times2$ & 0.21 & 0.038 & 0.088 & 0.031 & 0.179 & 0.27 & 0.004 & 0.016 & 0.008 & 0.002 \\
+Heat capacity $\times0.5$ & 0.30 & 0.050 & 0.093 & 0.063 & 0.296 & 0.23 & 0.005 & 0.017 & 0.022 & 0.005 \\
+Heat capacity $\times2$ & 0.19 & 0.025 & 0.075 & 0.019 & 0.137 & 0.24 & 0.002 & 0.013 & 0.004 & 0.001 \\
+Lightweight roof & 0.31 & 0.102 & 0.128 & 0.150 & 0.338 & 0.23 & 0.009 & 0.022 & 0.049 & 0.014 \\
+Emissivity $-0.03$ & 0.23 & 0.025 & 0.079 & 0.023 & 0.200 & 0.23 & 0.002 & 0.014 & 0.005 & 0.001 \\
+\multicolumn{11}{l}{\emph{CLM-Urban}} \\
+Default materials & 0.18 & 0.052 & 0.056 & 0.098 & 0.239 & 0.11 & 0.002 & 0.007 & 0.078 & 0.055 \\
+Observed albedo & 0.22 & 0.066 & 0.070 & 0.118 & 0.266 & 0.15 & 0.003 & 0.009 & 0.073 & 0.046 \\
+Complete precipitation & 0.13 & 0.030 & 0.032 & 0.067 & 0.189 & 0.15 & 0.001 & 0.004 & 0.060 & 0.030 \\
+LCZ materials & 0.14 & 0.007 & 0.035 & 0.006 & 0.104 & 0.15 & $<$0.001 & 0.004 & 0.029 & 0.009 \\
+LCZ + albedo & 0.19 & 0.016 & 0.046 & 0.015 & 0.150 & 0.21 & $<$0.001 & 0.006 & 0.010 & 0.002 \\
+LCZ + albedo + precipitation & 0.13 & 0.010 & 0.032 & 0.007 & 0.077 & 0.24 & $<$0.001 & 0.004 & 0.004 & 0.002 \\
+Conductivity $\times0.5$ & 0.19 & 0.057 & 0.057 & 0.105 & 0.246 & 0.10 & 0.003 & 0.007 & 0.080 & 0.058 \\
+Conductivity $\times2$ & 0.18 & 0.048 & 0.055 & 0.094 & 0.232 & 0.11 & 0.002 & 0.007 & 0.075 & 0.051 \\
+Heat capacity $\times0.5$ & 0.21 & 0.071 & 0.064 & 0.123 & 0.260 & 0.09 & 0.004 & 0.008 & 0.083 & 0.064 \\
+Heat capacity $\times2$ & 0.13 & 0.026 & 0.044 & 0.058 & 0.184 & 0.12 & 0.001 & 0.005 & 0.066 & 0.036 \\
+Emissivity $-0.03$ & 0.21 & 0.065 & 0.069 & 0.117 & 0.261 & 0.13 & 0.003 & 0.009 & 0.078 & 0.054 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\raggedright
+$P$: city-cluster bootstrap frequency (100\,000 draws) of $\hat\beta_{m|o}\ge r^2(o,a)$ with the bound fixed at its point estimate (0.60 in the core, 0.63 on all 19 records); $P_{\mathrm{joint}}$: the same with $r^2(o,a)$ recomputed in every resample (95\,\% interval of the bound [0.28, 0.84] in the core, [0.39, 0.88] on all 19 records); $p_{\mathrm{bound}}$ and $p_{\mathrm{central}}$: one-sided restricted wild cluster bootstrap $p$ for $\hat\beta_{m|o}<\lambda$ at the bound and at the central level of the error budget ($\hat\lambda=0.41$ in the core, 0.84 on all 19 records; Table~\ref{tab:budget}). The 17- and 18-record sets are in the archived results file.
+\end{table}

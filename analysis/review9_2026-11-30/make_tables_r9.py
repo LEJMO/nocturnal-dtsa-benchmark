@@ -103,13 +103,20 @@ def table_s6():
     for s, v in d["sites"].items():
         by.setdefault(v["dominant_lcz"], []).append((s, v["dominant_pct"]))
     rows = []
+    # 2026-12-09: the site lists are wrapped at three records per line; one line per class ran
+    # up to 272 pt past the text width and pushed the last column off the page.
+    PER_LINE = 3
     for k in sorted(by):
         i = k - 1
-        sites = ", ".join(f"{s} ({p:.0f}\\,\\%)" for s, p in sorted(by[k]))
+        items = [f"{s} ({p:.0f}\\,\\%)" for s, p in sorted(by[k])]
+        chunks = [items[j:j + PER_LINE] for j in range(0, len(items), PER_LINE)]
+        site_rows = "\n".join(
+            f"\\multicolumn{{9}}{{l}}{{\\quad {', '.join(c)}{',' if n < len(chunks) - 1 else ''}}} \\\\"
+            for n, c in enumerate(chunks))
         rows.append(f"LCZ {k} ({names[k]}) & {T['TK_ROOF'][i]:.2f} & {T['CV_ROOF_MJ'][i]:.2f} & {T['THICK_ROOF'][i]:.2f} & "
                     f"{T['TK_WALL'][i]:.2f} & {T['CV_WALL_MJ'][i]:.2f} & {T['THICK_WALL'][i]:.2f} & "
                     f"{T['EM_ROOF'][i]:.2f}/{T['EM_WALL'][i]:.2f}/{T['EM_IMPROAD'][i]:.2f} & {T['NLEV_IMPROAD_tableA3'][i]} \\\\\n"
-                    f"\\multicolumn{{9}}{{l}}{{\\quad {sites}}} \\\\")
+                    + site_rows)
     tex = r"""\begin{table}[!tbp]
 \centering\footnotesize
 \caption{Dominant local climate zone of each record and the facet materials assigned in the site-specific-material experiment.}
@@ -148,11 +155,13 @@ def table_s7():
 \centering\footnotesize
 \caption{Radiometer-view reconstruction of the modelled nocturnal offset at each record's radiometer height.}
 \label{tab:view}
-\setlength{\tabcolsep}{3pt}
+\setlength{\tabcolsep}{2.2pt}
 \begin{tabular}{lrrcccccc}
 \toprule
  & & & \multicolumn{3}{c}{TEB} & \multicolumn{3}{c}{CLM-Urban} \\
-Record & $z/H$ & $f_{\mathrm{roof}}$ & $w$ range & Roof$-$canyon (K) & $\Delta$ (K) & $w$ range & Roof$-$canyon (K) & $\Delta$ (K) \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+ & & & $w$ & Roof$-$canyon & $\Delta$ & $w$ & Roof$-$canyon & $\Delta$ \\
+Record & $z/H$ & $f_{\mathrm{roof}}$ & range & (K) & (K) & range & (K) & (K) \\
 \midrule
 """ + "\n".join(rows) + r"""
 \bottomrule
